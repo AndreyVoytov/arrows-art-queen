@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "room9_keepsake": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 273,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 273,
+        "h": 248
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room9_0ccb50b8.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 248
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room9"
+  }
+}

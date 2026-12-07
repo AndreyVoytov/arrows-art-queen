@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "ambassador_neutral": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 502
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 502
+      },
+      "sourceSize": {
+        "w": 337,
+        "h": 502
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_ambassador_b4a0a0ea.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 502
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/ambassador"
+  }
+}

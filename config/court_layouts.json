@@ -1,0 +1,614 @@
+{
+  "choice": {
+    "width": 1080,
+    "height": 2180,
+    "parts": {
+      "panel_bg": {
+        "x": 15.0,
+        "y": 1146.0,
+        "w": 1051.5,
+        "h": 637.5,
+        "art": {
+          "atlasKey": "ui_choice",
+          "frame": "panel_bg"
+        }
+      },
+      "button": {
+        "x": 358.5,
+        "y": 1388.5,
+        "w": 663.0,
+        "h": 207.0,
+        "art": {
+          "atlasKey": "ui_choice",
+          "frame": "button"
+        }
+      },
+      "header": {
+        "x": -32,
+        "y": 370,
+        "w": 1097,
+        "h": 1377
+      },
+      "title": {
+        "x": 302,
+        "y": 467,
+        "w": 490,
+        "h": 58
+      },
+      "queen": {
+        "x": -94,
+        "y": 1298,
+        "w": 585,
+        "h": 882
+      },
+      "close": {
+        "x": 917,
+        "y": 459,
+        "w": 78,
+        "h": 79
+      },
+      "question": {
+        "x": 327,
+        "y": 1218,
+        "w": 649,
+        "h": 152
+      },
+      "next_answer": {
+        "x": 371,
+        "y": 1546,
+        "w": 639,
+        "h": 204
+      },
+      "answer_text": {
+        "x": 422,
+        "y": 1479,
+        "w": 394,
+        "h": 37
+      },
+      "award": {
+        "x": 883,
+        "y": 1439,
+        "w": 78,
+        "h": 95
+      }
+    },
+    "headers": {
+      "room1_choice1": {
+        "x": 12.0,
+        "y": 370.0,
+        "w": 1053.0,
+        "h": 820.0
+      },
+      "room1_choice2": {
+        "x": 12.0,
+        "y": 370.0,
+        "w": 1053.0,
+        "h": 820.0
+      },
+      "room1_choice3": {
+        "x": 12.0,
+        "y": 370.0,
+        "w": 1053.0,
+        "h": 820.0
+      }
+    }
+  },
+  "gift_shop": {
+    "width": 1455,
+    "height": 1800,
+    "parts": {
+      "gift_shop_bg": {
+        "x": 124.00000000000001,
+        "y": 356.0,
+        "w": 1206.4375,
+        "h": 1293.3333333333333,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_shop_bg"
+        }
+      },
+      "gift_shop_panel": {
+        "x": 208.0,
+        "y": 609.0,
+        "w": 315.25,
+        "h": 369.8125,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_shop_panel"
+        }
+      },
+      "gift_shop_inactive_panel": {
+        "x": 563.6041666666667,
+        "y": 1016.625,
+        "w": 327.375,
+        "h": 375.875,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_shop_inactive_panel"
+        }
+      },
+      "gift_shop_big": {
+        "x": 561.0,
+        "y": 75.00000000000001,
+        "w": 331.41666666666663,
+        "h": 353.6458333333333,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_shop_big"
+        }
+      },
+      "close": {
+        "x": 1180,
+        "y": 402,
+        "w": 109,
+        "h": 110
+      },
+      "title": {
+        "x": 387,
+        "y": 433,
+        "w": 681,
+        "h": 61
+      },
+      "next_col": {
+        "x": 569,
+        "y": 604,
+        "w": 316,
+        "h": 370
+      },
+      "next_row": {
+        "x": 202,
+        "y": 1020,
+        "w": 316,
+        "h": 370
+      },
+      "timer": {
+        "x": 428,
+        "y": 1551,
+        "w": 640,
+        "h": 42
+      },
+      "gift": {
+        "x": 272,
+        "y": 662,
+        "w": 182,
+        "h": 192
+      }
+    }
+  },
+  "characters_list": {
+    "width": 1080,
+    "height": 1700,
+    "parts": {
+      "char_card": {
+        "x": 0.0,
+        "y": 156.99999999999994,
+        "w": 1039.5,
+        "h": 457.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_card"
+        }
+      },
+      "char_card copy": {
+        "x": 0.0,
+        "y": 1267.0,
+        "w": 1039.5,
+        "h": 433.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_card_copy"
+        }
+      },
+      "locked_portrait": {
+        "x": 88.5,
+        "y": 1352.0,
+        "w": 283.5,
+        "h": 298.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "locked_portrait"
+        }
+      },
+      "lock_small": {
+        "x": 383.0,
+        "y": 1539.9999999999998,
+        "w": 70.5,
+        "h": 91.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "lock_small"
+        }
+      },
+      "check_small": {
+        "x": 383.0,
+        "y": 1450.0,
+        "w": 78.0,
+        "h": 78.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "check_small"
+        }
+      },
+      "to_character_button": {
+        "x": 778.9999999999999,
+        "y": 437.0,
+        "w": 192.0,
+        "h": 118.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "to_character_button"
+        }
+      },
+      "top_panel": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 1080.0,
+        "h": 180.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "top_panel"
+        }
+      },
+      "close_button_big": {
+        "x": 958.0,
+        "y": 42.0,
+        "w": 88.5,
+        "h": 88.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "close_button_big"
+        }
+      },
+      "gift_shop_icon": {
+        "x": 15.0,
+        "y": 12.999999999999996,
+        "w": 142.5,
+        "h": 151.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_shop_icon"
+        }
+      },
+      "portrait": {
+        "x": 91,
+        "y": 246,
+        "w": 279,
+        "h": 291
+      },
+      "name": {
+        "x": 385,
+        "y": 268,
+        "w": 245,
+        "h": 36
+      },
+      "detail": {
+        "x": 390,
+        "y": 333,
+        "w": 440,
+        "h": 103
+      },
+      "level": {
+        "x": 31,
+        "y": 199,
+        "w": 134,
+        "h": 124
+      },
+      "favorite": {
+        "x": 666,
+        "y": 424,
+        "w": 103,
+        "h": 108
+      },
+      "prefers": {
+        "x": 394,
+        "y": 468,
+        "w": 265,
+        "h": 30
+      },
+      "title": {
+        "x": 295,
+        "y": 59,
+        "w": 489,
+        "h": 72
+      },
+      "unknown": {
+        "x": 386,
+        "y": 1378,
+        "w": 74,
+        "h": 35
+      },
+      "room_requirement": {
+        "x": 484,
+        "y": 1478,
+        "w": 409,
+        "h": 31
+      },
+      "level_requirement": {
+        "x": 493,
+        "y": 1555,
+        "w": 376,
+        "h": 69
+      }
+    }
+  },
+  "character_panel": {
+    "width": 1080,
+    "height": 2580,
+    "parts": {
+      "char_panel_bg_middle": {
+        "x": 0.0,
+        "y": 2051.0,
+        "w": 1080.0,
+        "h": 9.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_panel_bg_middle"
+        }
+      },
+      "char_exp_bg": {
+        "x": 90.99999999999999,
+        "y": 269.0,
+        "w": 303.0,
+        "h": 94.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_exp_bg"
+        }
+      },
+      "char_exp_progress": {
+        "x": 99.0,
+        "y": 295.0,
+        "w": 286.5,
+        "h": 49.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_exp_progress"
+        }
+      },
+      "char_vertical_progress copy": {
+        "x": 229.99999999999997,
+        "y": 1449.9999999999998,
+        "w": 94.5,
+        "h": 448.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_vertical_progress_copy"
+        }
+      },
+      "level_bg": {
+        "x": 18.0,
+        "y": 234.0,
+        "w": 133.5,
+        "h": 124.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "level_bg"
+        }
+      },
+      "level_bg_inactive": {
+        "x": 210.0,
+        "y": 2119.0,
+        "w": 133.5,
+        "h": 124.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "level_bg_inactive"
+        }
+      },
+      "gifts_bar": {
+        "x": 0.0,
+        "y": 985.5,
+        "w": 1080.0,
+        "h": 594.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gifts_bar"
+        }
+      },
+      "gift_button": {
+        "x": 781.0,
+        "y": 1227.0,
+        "w": 265.5,
+        "h": 108.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_button"
+        }
+      },
+      "character_reward_bg": {
+        "x": 365.0,
+        "y": 2036.4999999999998,
+        "w": 666.0,
+        "h": 262.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "character_reward_bg"
+        }
+      },
+      "char_award_check": {
+        "x": 838.0,
+        "y": 1539.0,
+        "w": 154.5,
+        "h": 136.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_award_check"
+        }
+      },
+      "char_vertical_progress_bg": {
+        "x": 229.99999999999997,
+        "y": 1450.0,
+        "w": 94.5,
+        "h": 39.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_vertical_progress_bg"
+        }
+      },
+      "char_vertical_progress": {
+        "x": 229.99999999999997,
+        "y": 1450.0,
+        "w": 94.5,
+        "h": 39.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "char_vertical_progress"
+        }
+      },
+      "gift_button_inactive": {
+        "x": 778.0,
+        "y": 1236.0,
+        "w": 265.5,
+        "h": 108.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_button_inactive"
+        }
+      },
+      "gift_slot": {
+        "x": 43.99999999999999,
+        "y": 1189.0,
+        "w": 177.0,
+        "h": 183.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_slot"
+        }
+      },
+      "gift_slot_selected": {
+        "x": 205.0,
+        "y": 1173.0,
+        "w": 213.0,
+        "h": 213.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_slot_selected"
+        }
+      },
+      "gifts_bar_bottom": {
+        "x": 0.0,
+        "y": 2367.0,
+        "w": 1080.0,
+        "h": 213.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gifts_bar_bottom"
+        }
+      },
+      "gift_counter_bg": {
+        "x": 156.0,
+        "y": 1310.0,
+        "w": 66.0,
+        "h": 64.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_counter_bg"
+        }
+      },
+      "favorite_mark": {
+        "x": 15.499999999999993,
+        "y": 1178.5,
+        "w": 102.0,
+        "h": 93.0,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "favorite_mark"
+        }
+      },
+      "gift_shop_icon": {
+        "x": 847.9999999999999,
+        "y": 942.0,
+        "w": 142.5,
+        "h": 151.5,
+        "art": {
+          "atlasKey": "ui_relations",
+          "frame": "gift_shop_icon_2"
+        }
+      },
+      "portrait": {
+        "x": 40,
+        "y": 452,
+        "w": 500,
+        "h": 756
+      },
+      "scenery": {
+        "x": 0,
+        "y": -41,
+        "w": 1080,
+        "h": 1223
+      },
+      "close": {
+        "x": 972,
+        "y": 251,
+        "w": 78,
+        "h": 79
+      },
+      "name": {
+        "x": 97,
+        "y": 361,
+        "w": 233,
+        "h": 38
+      },
+      "progress": {
+        "x": 205,
+        "y": 303,
+        "w": 90,
+        "h": 35
+      },
+      "slot_one": {
+        "x": 44,
+        "y": 1189,
+        "w": 177,
+        "h": 183
+      },
+      "slot_two": {
+        "x": 224,
+        "y": 1189,
+        "w": 177,
+        "h": 183
+      },
+      "first_level": {
+        "x": 209,
+        "y": 1544,
+        "w": 134,
+        "h": 124
+      },
+      "second_level": {
+        "x": 210,
+        "y": 1826,
+        "w": 134,
+        "h": 124
+      },
+      "reward_plate": {
+        "x": 365,
+        "y": 1759,
+        "w": 612,
+        "h": 257
+      },
+      "reward_icon": {
+        "x": 590,
+        "y": 1839,
+        "w": 110,
+        "h": 96
+      },
+      "reward_count": {
+        "x": 720,
+        "y": 1864,
+        "w": 54,
+        "h": 40
+      },
+      "claim_button": {
+        "x": 578,
+        "y": 1949,
+        "w": 265,
+        "h": 108
+      },
+      "caption": {
+        "x": 135,
+        "y": 1388,
+        "w": 809,
+        "h": 34
+      }
+    }
+  }
+}

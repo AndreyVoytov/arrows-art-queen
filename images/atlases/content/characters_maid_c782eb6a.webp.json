@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "maid_neutral": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 505
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 505
+      },
+      "sourceSize": {
+        "w": 337,
+        "h": 505
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_maid_c782eb6a.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 505
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/maid"
+  }
+}

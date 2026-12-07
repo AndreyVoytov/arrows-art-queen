@@ -1,0 +1,336 @@
+{
+  "frames": {
+    "room9_clear_eight": {
+      "frame": {
+        "x": 1585,
+        "y": 0,
+        "w": 87,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 87,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 87,
+        "h": 94
+      }
+    },
+    "room9_clear_eleven": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 201
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 201
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 201
+      }
+    },
+    "room9_clear_fifteen": {
+      "frame": {
+        "x": 242,
+        "y": 0,
+        "w": 87,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 87,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 87,
+        "h": 163
+      }
+    },
+    "room9_clear_five": {
+      "frame": {
+        "x": 1898,
+        "y": 0,
+        "w": 92,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 90
+      }
+    },
+    "room9_clear_four": {
+      "frame": {
+        "x": 767,
+        "y": 0,
+        "w": 207,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 207,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 207,
+        "h": 144
+      }
+    },
+    "room9_clear_fourteen": {
+      "frame": {
+        "x": 1674,
+        "y": 0,
+        "w": 103,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 91
+      }
+    },
+    "room9_clear_nine": {
+      "frame": {
+        "x": 1779,
+        "y": 0,
+        "w": 117,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 117,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 117,
+        "h": 90
+      }
+    },
+    "room9_clear_seven": {
+      "frame": {
+        "x": 624,
+        "y": 0,
+        "w": 141,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 141,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 141,
+        "h": 151
+      }
+    },
+    "room9_clear_six": {
+      "frame": {
+        "x": 331,
+        "y": 0,
+        "w": 127,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 162
+      }
+    },
+    "room9_clear_sixteen": {
+      "frame": {
+        "x": 0,
+        "y": 203,
+        "w": 78,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 78,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 78,
+        "h": 78
+      }
+    },
+    "room9_clear_ten": {
+      "frame": {
+        "x": 976,
+        "y": 0,
+        "w": 149,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 135
+      }
+    },
+    "room9_clear_thirteen": {
+      "frame": {
+        "x": 1127,
+        "y": 0,
+        "w": 100,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 130
+      }
+    },
+    "room9_clear_twelve": {
+      "frame": {
+        "x": 1333,
+        "y": 0,
+        "w": 127,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 106
+      }
+    },
+    "room9_debris_one": {
+      "frame": {
+        "x": 460,
+        "y": 0,
+        "w": 162,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 162,
+        "h": 153
+      }
+    },
+    "room9_debris_three": {
+      "frame": {
+        "x": 1462,
+        "y": 0,
+        "w": 121,
+        "h": 105
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 121,
+        "h": 105
+      },
+      "sourceSize": {
+        "w": 121,
+        "h": 105
+      }
+    },
+    "room9_debris_two": {
+      "frame": {
+        "x": 1229,
+        "y": 0,
+        "w": 102,
+        "h": 107
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 107
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 107
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room9-repair_123d527c.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 281
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room9-repair"
+  }
+}

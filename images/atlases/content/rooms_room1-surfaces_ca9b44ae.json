@@ -1,0 +1,56 @@
+{
+  "frames": {
+    "room1_room_bg": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1920
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1920
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 1920
+      }
+    },
+    "room1_stonework": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 714,
+        "h": 952
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 714,
+        "h": 952
+      },
+      "sourceSize": {
+        "w": 714,
+        "h": 952
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room1-surfaces_ca9b44ae.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1920
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room1-surfaces"
+  }
+}

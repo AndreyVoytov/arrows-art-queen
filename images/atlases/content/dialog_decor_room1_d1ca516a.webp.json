@@ -1,0 +1,136 @@
+{
+  "frames": {
+    "room1_choice1": {
+      "frame": {
+        "x": 0,
+        "y": 549,
+        "w": 702,
+        "h": 547
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 702,
+        "h": 547
+      },
+      "sourceSize": {
+        "w": 702,
+        "h": 547
+      }
+    },
+    "room1_choice2": {
+      "frame": {
+        "x": 704,
+        "y": 0,
+        "w": 702,
+        "h": 547
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 702,
+        "h": 547
+      },
+      "sourceSize": {
+        "w": 702,
+        "h": 547
+      }
+    },
+    "room1_choice3": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 702,
+        "h": 547
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 702,
+        "h": 547
+      },
+      "sourceSize": {
+        "w": 702,
+        "h": 547
+      }
+    },
+    "room1_kings_letter": {
+      "frame": {
+        "x": 1218,
+        "y": 549,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    },
+    "room1_missing_king": {
+      "frame": {
+        "x": 704,
+        "y": 549,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    },
+    "room1_sun_emblem": {
+      "frame": {
+        "x": 1408,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room1_d1ca516a.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1096
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room1"
+  }
+}

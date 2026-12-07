@@ -1,0 +1,56 @@
+{
+  "frames": {
+    "button": {
+      "frame": {
+        "x": 703,
+        "y": 0,
+        "w": 442,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 442,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 442,
+        "h": 138
+      }
+    },
+    "panel_bg": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 701,
+        "h": 425
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 701,
+        "h": 425
+      },
+      "sourceSize": {
+        "w": 701,
+        "h": 425
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "ui_choice_dfe12ef0.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 425
+    },
+    "scale": "1",
+    "sourceDir": "images/ui/choice"
+  }
+}

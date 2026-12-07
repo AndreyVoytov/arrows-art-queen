@@ -1,0 +1,207 @@
+{
+  "key": "room8",
+  "background": "room8_room_bg",
+  "backgroundAtlasKey": "rooms_room8-surfaces",
+  "atlases": [
+    "rooms_room8-surfaces",
+    "dialog_decor_room8",
+    "characters_scholar",
+    "characters_queen",
+    "characters_king",
+    "characters_ambassador"
+  ],
+  "content": {
+    "actionPointOrder": [
+      "room8_pay_dialogue1",
+      "room8_pay_dialogue2",
+      "room8_pay_dialogue3",
+      "room8_pay_dialogue4"
+    ]
+  },
+  "allActionPoints": [
+    {
+      "key": "room8_pay_dialogue1",
+      "type": "dialog",
+      "dialogId": "room8_scene1",
+      "multiobject": "",
+      "price": 0,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "weight": 3,
+      "name_key": "room8_pay_dialogue1_loc"
+    },
+    {
+      "key": "room8_pay_dialogue2",
+      "type": "dialog",
+      "dialogId": "room8_scene2",
+      "multiobject": "",
+      "price": 65,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "weight": 3,
+      "name_key": "room8_pay_dialogue2_loc"
+    },
+    {
+      "key": "room8_pay_dialogue3",
+      "type": "dialog",
+      "dialogId": "room8_scene3",
+      "multiobject": "",
+      "price": 65,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "weight": 3,
+      "name_key": "room8_pay_dialogue3_loc"
+    },
+    {
+      "key": "room8_pay_dialogue4",
+      "type": "dialog",
+      "dialogId": "room8_scene4",
+      "multiobject": "",
+      "price": 65,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "weight": 3,
+      "name_key": "room8_pay_dialogue4_loc"
+    }
+  ],
+  "allMultiobjects": [],
+  "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer.",
+  "allParts": [],
+  "award": 50,
+  "hasRepair": false,
+  "sourcePsdRevision": "181dbd449b69a901bfaad041b78ca522e9836179e9b311a1ca07ded064d57a0e",
+  "dialogs": [
+    {
+      "id": "room8_scene1",
+      "roomId": "room8",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room8_pay_dialogue1"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room8_scene1_r1",
+          "char_key": "scholar",
+          "char_state": "scholar_neutral",
+          "position": "right",
+          "text_key": "room8_scene1_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room8_scene1_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room8_scene1_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room8_scene2",
+      "roomId": "room8",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room8_pay_dialogue2"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room8_scene2_r1",
+          "char_key": "king",
+          "char_state": "king_neutral",
+          "position": "right",
+          "text_key": "room8_scene2_r1_loc",
+          "decor_key": "room8_keepsake",
+          "dialog_decor_atlas": "dialog_decor_room8"
+        },
+        {
+          "id": "room8_scene2_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room8_scene2_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room8_scene3",
+      "roomId": "room8",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room8_pay_dialogue3"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room8_scene3_r1",
+          "char_key": "scholar",
+          "char_state": "scholar_neutral",
+          "position": "right",
+          "text_key": "room8_scene3_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room8_scene3_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room8_scene3_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room8_scene4",
+      "roomId": "room8",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room8_pay_dialogue4"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room8_scene4_r1",
+          "char_key": "ambassador",
+          "char_state": "ambassador_neutral",
+          "position": "right",
+          "text_key": "room8_scene4_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room8_scene4_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room8_scene4_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    }
+  ]
+}

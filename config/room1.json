@@ -1,0 +1,1382 @@
+{
+  "key": "room1",
+  "background": "room1_room_bg",
+  "backgroundAtlasKey": "rooms_room1-surfaces",
+  "atlases": [
+    "rooms_room1-repair",
+    "rooms_room1-surfaces",
+    "rooms_room1-decor",
+    "dialog_decor_room1",
+    "characters_queen",
+    "characters_commander",
+    "characters_advisor",
+    "characters_scholar",
+    "characters_seamstress"
+  ],
+  "content": {
+    "actionPointOrder": [
+      "room1_broken_procession_carpet",
+      "room1_broken_throne_dais_mat",
+      "room1_broken_heraldic_tapestry",
+      "room1_broken_council_screen",
+      "room1_broken_masonry_rubble",
+      "room1_broken_masonry_foreground_rubble",
+      "room1_broken_masonry_dais_rubble",
+      "room1_broken_broken_timber",
+      "room1_pay_dialogue1",
+      "room1_broken_stained_glass_shards",
+      "room1_broken_rose_urn",
+      "room1_broken_sun_throne",
+      "room1_broken_crown_stand",
+      "room1_broken_petitioners_bench",
+      "room1_broken_royal_seal_table",
+      "room1_broken_floor_candelabrum",
+      "room1_broken_charter_chest",
+      "room1_stonework",
+      "room1_pay_dialogue2",
+      "room1_procession_carpet",
+      "room1_throne_dais_mat",
+      "room1_heraldic_tapestry",
+      "room1_council_screen",
+      "room1_rose_urn",
+      "room1_sun_throne",
+      "room1_pay_dialogue3",
+      "room1_crown_stand",
+      "room1_petitioners_bench",
+      "room1_royal_seal_table",
+      "room1_pay_dialogue4",
+      "room1_floor_candelabrum",
+      "room1_charter_chest"
+    ]
+  },
+  "allActionPoints": [
+    {
+      "key": "room1_broken_procession_carpet",
+      "type": "repair",
+      "name_key": "room1_broken_procession_carpet_loc",
+      "multiobjects": [
+        "room1_broken_procession_carpet"
+      ],
+      "x": 347,
+      "y": 713,
+      "price": 0,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_throne_dais_mat",
+      "type": "repair",
+      "name_key": "room1_broken_throne_dais_mat_loc",
+      "multiobjects": [
+        "room1_broken_throne_dais_mat"
+      ],
+      "x": 531,
+      "y": 481,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_heraldic_tapestry",
+      "type": "repair",
+      "name_key": "room1_broken_heraldic_tapestry_loc",
+      "multiobjects": [
+        "room1_broken_heraldic_tapestry"
+      ],
+      "x": 486.5,
+      "y": 307.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_council_screen",
+      "type": "repair",
+      "name_key": "room1_broken_council_screen_loc",
+      "multiobjects": [
+        "room1_broken_council_screen"
+      ],
+      "x": 132.5,
+      "y": 520.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_masonry_rubble",
+      "type": "repair",
+      "name_key": "room1_broken_masonry_rubble_loc",
+      "multiobjects": [
+        "room1_broken_masonry_rubble"
+      ],
+      "x": 286.5,
+      "y": 492.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_masonry_foreground_rubble",
+      "type": "repair",
+      "name_key": "room1_broken_masonry_foreground_rubble_loc",
+      "multiobjects": [
+        "room1_broken_masonry_foreground_rubble"
+      ],
+      "x": 390.5,
+      "y": 649.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_masonry_dais_rubble",
+      "type": "repair",
+      "name_key": "room1_broken_masonry_dais_rubble_loc",
+      "multiobjects": [
+        "room1_broken_masonry_dais_rubble"
+      ],
+      "x": 592.5,
+      "y": 551,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_broken_timber",
+      "type": "repair",
+      "name_key": "room1_broken_broken_timber_loc",
+      "multiobjects": [
+        "room1_broken_broken_timber"
+      ],
+      "x": 200,
+      "y": 674.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_stained_glass_shards",
+      "type": "repair",
+      "name_key": "room1_broken_stained_glass_shards_loc",
+      "multiobjects": [
+        "room1_broken_stained_glass_shards"
+      ],
+      "x": 254.5,
+      "y": 569.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_rose_urn",
+      "type": "repair",
+      "name_key": "room1_broken_rose_urn_loc",
+      "multiobjects": [
+        "room1_broken_rose_urn"
+      ],
+      "x": 289.5,
+      "y": 456.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_sun_throne",
+      "type": "repair",
+      "name_key": "room1_broken_sun_throne_loc",
+      "multiobjects": [
+        "room1_broken_sun_throne"
+      ],
+      "x": 553.5,
+      "y": 387,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_crown_stand",
+      "type": "repair",
+      "name_key": "room1_broken_crown_stand_loc",
+      "multiobjects": [
+        "room1_broken_crown_stand"
+      ],
+      "x": 600,
+      "y": 534.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_petitioners_bench",
+      "type": "repair",
+      "name_key": "room1_broken_petitioners_bench_loc",
+      "multiobjects": [
+        "room1_broken_petitioners_bench"
+      ],
+      "x": 139.5,
+      "y": 670,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_royal_seal_table",
+      "type": "repair",
+      "name_key": "room1_broken_royal_seal_table_loc",
+      "multiobjects": [
+        "room1_broken_royal_seal_table"
+      ],
+      "x": 281.5,
+      "y": 595.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_floor_candelabrum",
+      "type": "repair",
+      "name_key": "room1_broken_floor_candelabrum_loc",
+      "multiobjects": [
+        "room1_broken_floor_candelabrum"
+      ],
+      "x": 596.5,
+      "y": 550,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_broken_charter_chest",
+      "type": "repair",
+      "name_key": "room1_broken_charter_chest_loc",
+      "multiobjects": [
+        "room1_broken_charter_chest"
+      ],
+      "x": 500,
+      "y": 678.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_stonework",
+      "type": "decor",
+      "name_key": "room1_stonework_loc",
+      "multiobjects": [
+        "room1_stonework"
+      ],
+      "x": 362,
+      "y": 484
+    },
+    {
+      "key": "room1_procession_carpet",
+      "type": "decor",
+      "name_key": "room1_procession_carpet_loc",
+      "multiobjects": [
+        "room1_procession_carpet",
+        "room1_procession_carpet_variant_2",
+        "room1_procession_carpet_variant_3"
+      ],
+      "x": 450,
+      "y": 600
+    },
+    {
+      "key": "room1_throne_dais_mat",
+      "type": "decor",
+      "name_key": "room1_throne_dais_mat_loc",
+      "multiobjects": [
+        "room1_throne_dais_mat"
+      ],
+      "x": 530,
+      "y": 479.5
+    },
+    {
+      "key": "room1_heraldic_tapestry",
+      "type": "decor",
+      "name_key": "room1_heraldic_tapestry_loc",
+      "multiobjects": [
+        "room1_heraldic_tapestry"
+      ],
+      "x": 489,
+      "y": 305.5
+    },
+    {
+      "key": "room1_council_screen",
+      "type": "decor",
+      "name_key": "room1_council_screen_loc",
+      "multiobjects": [
+        "room1_council_screen"
+      ],
+      "x": 100,
+      "y": 501.5
+    },
+    {
+      "key": "room1_rose_urn",
+      "type": "decor",
+      "name_key": "room1_rose_urn_loc",
+      "multiobjects": [
+        "room1_rose_urn",
+        "room1_rose_urn_variant_2",
+        "room1_rose_urn_variant_3"
+      ],
+      "x": 225,
+      "y": 427.5
+    },
+    {
+      "key": "room1_sun_throne",
+      "type": "decor",
+      "name_key": "room1_sun_throne_loc",
+      "multiobjects": [
+        "room1_sun_throne",
+        "room1_sun_throne_variant_2",
+        "room1_sun_throne_variant_3"
+      ],
+      "x": 552,
+      "y": 387
+    },
+    {
+      "key": "room1_crown_stand",
+      "type": "decor",
+      "name_key": "room1_crown_stand_loc",
+      "multiobjects": [
+        "room1_crown_stand"
+      ],
+      "x": 600.5,
+      "y": 515
+    },
+    {
+      "key": "room1_petitioners_bench",
+      "type": "decor",
+      "name_key": "room1_petitioners_bench_loc",
+      "multiobjects": [
+        "room1_petitioners_bench",
+        "room1_petitioners_bench_variant_2",
+        "room1_petitioners_bench_variant_3"
+      ],
+      "x": 132.5,
+      "y": 675
+    },
+    {
+      "key": "room1_royal_seal_table",
+      "type": "decor",
+      "name_key": "room1_royal_seal_table_loc",
+      "multiobjects": [
+        "room1_royal_seal_table"
+      ],
+      "x": 267.5,
+      "y": 587.5
+    },
+    {
+      "key": "room1_floor_candelabrum",
+      "type": "decor",
+      "name_key": "room1_floor_candelabrum_loc",
+      "multiobjects": [
+        "room1_floor_candelabrum"
+      ],
+      "x": 619.5,
+      "y": 641
+    },
+    {
+      "key": "room1_charter_chest",
+      "type": "decor",
+      "name_key": "room1_charter_chest_loc",
+      "multiobjects": [
+        "room1_charter_chest"
+      ],
+      "x": 500,
+      "y": 709
+    },
+    {
+      "key": "room1_pay_dialogue1",
+      "type": "dialog",
+      "dialogId": "room1_duty",
+      "multiobject": "",
+      "price": 50,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room1_pay_dialogue1_loc"
+    },
+    {
+      "key": "room1_pay_dialogue2",
+      "type": "dialog",
+      "dialogId": "room1_stars",
+      "multiobject": "",
+      "price": 50,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room1_pay_dialogue2_loc"
+    },
+    {
+      "key": "room1_pay_dialogue3",
+      "type": "dialog",
+      "dialogId": "room1_tournament",
+      "multiobject": "",
+      "price": 50,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room1_pay_dialogue3_loc"
+    },
+    {
+      "key": "room1_pay_dialogue4",
+      "type": "dialog",
+      "dialogId": "room1_seal",
+      "multiobject": "",
+      "price": 50,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room1_pay_dialogue4_loc"
+    }
+  ],
+  "allMultiobjects": [
+    {
+      "key": "room1_broken_procession_carpet",
+      "parts": [
+        "room1_broken_procession_carpet"
+      ]
+    },
+    {
+      "key": "room1_broken_throne_dais_mat",
+      "parts": [
+        "room1_broken_throne_dais_mat"
+      ]
+    },
+    {
+      "key": "room1_broken_heraldic_tapestry",
+      "parts": [
+        "room1_broken_heraldic_tapestry"
+      ]
+    },
+    {
+      "key": "room1_broken_council_screen",
+      "parts": [
+        "room1_broken_council_screen"
+      ]
+    },
+    {
+      "key": "room1_broken_masonry_rubble",
+      "parts": [
+        "room1_broken_masonry_rubble"
+      ]
+    },
+    {
+      "key": "room1_broken_masonry_foreground_rubble",
+      "parts": [
+        "room1_broken_masonry_foreground_rubble"
+      ]
+    },
+    {
+      "key": "room1_broken_masonry_dais_rubble",
+      "parts": [
+        "room1_broken_masonry_dais_rubble"
+      ]
+    },
+    {
+      "key": "room1_broken_broken_timber",
+      "parts": [
+        "room1_broken_broken_timber"
+      ]
+    },
+    {
+      "key": "room1_broken_stained_glass_shards",
+      "parts": [
+        "room1_broken_stained_glass_shards"
+      ]
+    },
+    {
+      "key": "room1_broken_rose_urn",
+      "parts": [
+        "room1_broken_rose_urn"
+      ]
+    },
+    {
+      "key": "room1_broken_sun_throne",
+      "parts": [
+        "room1_broken_sun_throne"
+      ]
+    },
+    {
+      "key": "room1_broken_crown_stand",
+      "parts": [
+        "room1_broken_crown_stand"
+      ]
+    },
+    {
+      "key": "room1_broken_petitioners_bench",
+      "parts": [
+        "room1_broken_petitioners_bench"
+      ]
+    },
+    {
+      "key": "room1_broken_royal_seal_table",
+      "parts": [
+        "room1_broken_royal_seal_table"
+      ]
+    },
+    {
+      "key": "room1_broken_floor_candelabrum",
+      "parts": [
+        "room1_broken_floor_candelabrum"
+      ]
+    },
+    {
+      "key": "room1_broken_charter_chest",
+      "parts": [
+        "room1_broken_charter_chest"
+      ]
+    },
+    {
+      "key": "room1_stonework",
+      "parts": [
+        "room1_stonework"
+      ],
+      "price": 0,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_procession_carpet",
+      "parts": [
+        "room1_procession_carpet_A"
+      ],
+      "price": 140,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_procession_carpet_variant_2",
+      "parts": [
+        "room1_procession_carpet_B"
+      ],
+      "price": 10,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room1_procession_carpet_variant_3",
+      "parts": [
+        "room1_procession_carpet_C"
+      ],
+      "price": 190,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_throne_dais_mat",
+      "parts": [
+        "room1_throne_dais_mat"
+      ],
+      "price": 180,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_heraldic_tapestry",
+      "parts": [
+        "room1_heraldic_tapestry"
+      ],
+      "price": 200,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_council_screen",
+      "parts": [
+        "room1_council_screen"
+      ],
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_rose_urn",
+      "parts": [
+        "room1_rose_urn_A"
+      ],
+      "price": 10,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room1_rose_urn_variant_2",
+      "parts": [
+        "room1_rose_urn_B"
+      ],
+      "price": 200,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_rose_urn_variant_3",
+      "parts": [
+        "room1_rose_urn_C"
+      ],
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_sun_throne",
+      "parts": [
+        "room1_sun_throne_A"
+      ],
+      "price": 160,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_sun_throne_variant_2",
+      "parts": [
+        "room1_sun_throne_B"
+      ],
+      "price": 10,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room1_sun_throne_variant_3",
+      "parts": [
+        "room1_sun_throne_C"
+      ],
+      "price": 220,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_crown_stand",
+      "parts": [
+        "room1_crown_stand"
+      ],
+      "price": 180,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_petitioners_bench",
+      "parts": [
+        "room1_petitioners_bench_A"
+      ],
+      "price": 10,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room1_petitioners_bench_variant_2",
+      "parts": [
+        "room1_petitioners_bench_B"
+      ],
+      "price": 160,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_petitioners_bench_variant_3",
+      "parts": [
+        "room1_petitioners_bench_C"
+      ],
+      "price": 220,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_royal_seal_table",
+      "parts": [
+        "room1_royal_seal_table"
+      ],
+      "price": 220,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_floor_candelabrum",
+      "parts": [
+        "room1_floor_candelabrum"
+      ],
+      "price": 180,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_charter_chest",
+      "parts": [
+        "room1_charter_chest"
+      ],
+      "price": 150,
+      "priceType": "coins"
+    }
+  ],
+  "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer.",
+  "allParts": [
+    {
+      "key": "room1_broken_procession_carpet",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 347,
+      "y": 713,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_throne_dais_mat",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 531,
+      "y": 481,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_heraldic_tapestry",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 486.5,
+      "y": 307.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_council_screen",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 132.5,
+      "y": 520.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_masonry_rubble",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 286.5,
+      "y": 492.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_masonry_foreground_rubble",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 369.5,
+      "y": 773.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_masonry_dais_rubble",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 592.5,
+      "y": 551,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_broken_timber",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 234.5,
+      "y": 785.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_stained_glass_shards",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 254.5,
+      "y": 554,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_rose_urn",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 289.5,
+      "y": 456.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_sun_throne",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 553.5,
+      "y": 387,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_crown_stand",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 657.5,
+      "y": 519.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_petitioners_bench",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 139.5,
+      "y": 704,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_royal_seal_table",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 281.5,
+      "y": 595.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_floor_candelabrum",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 596.5,
+      "y": 698.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_broken_charter_chest",
+      "type": "repair",
+      "atlas_name": "rooms_room1-repair",
+      "x": 491,
+      "y": 775.5,
+      "angle": 0
+    },
+    {
+      "key": "room1_stonework",
+      "type": "decor",
+      "atlas_name": "rooms_room1-surfaces",
+      "x": 362,
+      "y": 484,
+      "angle": 180
+    },
+    {
+      "key": "room1_procession_carpet_A",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 351.5,
+      "y": 702.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_procession_carpet_B",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 351.5,
+      "y": 703,
+      "angle": 180
+    },
+    {
+      "key": "room1_procession_carpet_C",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 351.5,
+      "y": 703,
+      "angle": 180
+    },
+    {
+      "key": "room1_throne_dais_mat",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 530,
+      "y": 479.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_heraldic_tapestry",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 489,
+      "y": 305.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_council_screen",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 100,
+      "y": 501.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_rose_urn_A",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 225,
+      "y": 427.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_rose_urn_B",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 224.5,
+      "y": 429.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_rose_urn_C",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 224.5,
+      "y": 430,
+      "angle": 180
+    },
+    {
+      "key": "room1_sun_throne_A",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 552,
+      "y": 387,
+      "angle": 180
+    },
+    {
+      "key": "room1_sun_throne_B",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 552,
+      "y": 386.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_sun_throne_C",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 552.5,
+      "y": 387,
+      "angle": 180
+    },
+    {
+      "key": "room1_crown_stand",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 657,
+      "y": 486.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_petitioners_bench_A",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 132.5,
+      "y": 700,
+      "angle": 180
+    },
+    {
+      "key": "room1_petitioners_bench_B",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 132,
+      "y": 699.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_petitioners_bench_C",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 131.5,
+      "y": 700,
+      "angle": 180
+    },
+    {
+      "key": "room1_royal_seal_table",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 267.5,
+      "y": 587.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_floor_candelabrum",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 619.5,
+      "y": 641,
+      "angle": 180
+    },
+    {
+      "key": "room1_charter_chest",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 505,
+      "y": 788,
+      "angle": 180
+    }
+  ],
+  "award": 15,
+  "hasRepair": true,
+  "sourcePsdRevision": "887215c6df80e085af8c97218321876a598e561527933f77c63858186c7f3cb0",
+  "dialogs": [
+    {
+      "id": "room1_arrival",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "on_room_enter",
+          "trigger_key": "room1"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_arrival_r1",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_arrival_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_arrival_r2",
+          "char_key": "commander",
+          "char_state": "commander_neutral",
+          "position": "right",
+          "text_key": "room1_arrival_r2_loc",
+          "decor_key": "room1_missing_king",
+          "dialog_decor_atlas": "dialog_decor_room1"
+        },
+        {
+          "id": "room1_arrival_r3",
+          "char_key": "advisor",
+          "char_state": "advisor_neutral",
+          "position": "right",
+          "text_key": "room1_arrival_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_arrival_r4",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_arrival_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_letter",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room1_broken_masonry_rubble"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_letter_r1",
+          "char_key": "commander",
+          "char_state": "commander_neutral",
+          "position": "right",
+          "text_key": "room1_letter_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_letter_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_letter_r2_loc",
+          "decor_key": "room1_kings_letter",
+          "dialog_decor_atlas": "dialog_decor_room1"
+        },
+        {
+          "id": "room1_letter_r3",
+          "char_key": "advisor",
+          "char_state": "advisor_neutral",
+          "position": "right",
+          "text_key": "room1_letter_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_letter_r4",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_letter_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_duty",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room1_pay_dialogue1"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_duty_r1",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_duty_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_duty_r2",
+          "char_key": "commander",
+          "char_state": "commander_neutral",
+          "position": "right",
+          "text_key": "room1_duty_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_duty_r3",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_duty_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_clean",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "on_room_clean",
+          "trigger_key": "room1"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_clean_r1",
+          "char_key": "advisor",
+          "char_state": "advisor_neutral",
+          "position": "right",
+          "text_key": "room1_clean_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_clean_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_clean_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_stars",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room1_pay_dialogue2"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_stars_r1",
+          "char_key": "scholar",
+          "char_state": "scholar_neutral",
+          "position": "right",
+          "text_key": "room1_stars_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_stars_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_stars_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_stars_r3",
+          "char_key": "scholar",
+          "char_state": "scholar_neutral",
+          "position": "right",
+          "text_key": "room1_stars_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_stars_r4",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_stars_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_throne",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room1_sun_throne"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_throne_r1",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_throne_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_throne_r2",
+          "char_key": "advisor",
+          "char_state": "advisor_neutral",
+          "position": "right",
+          "text_key": "room1_throne_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_throne_r3",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_throne_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_tournament",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room1_pay_dialogue3"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_tournament_r1",
+          "char_key": "advisor",
+          "char_state": "advisor_neutral",
+          "position": "right",
+          "text_key": "room1_tournament_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_tournament_r2",
+          "char_key": "commander",
+          "char_state": "commander_neutral",
+          "position": "right",
+          "text_key": "room1_tournament_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_tournament_r3",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_tournament_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_seal",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room1_pay_dialogue4"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_seal_r1",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_seal_r1_loc",
+          "decor_key": "room1_sun_emblem",
+          "dialog_decor_atlas": "dialog_decor_room1"
+        },
+        {
+          "id": "room1_seal_r2",
+          "char_key": "scholar",
+          "char_state": "scholar_neutral",
+          "position": "right",
+          "text_key": "room1_seal_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_seal_r3",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_seal_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_ready",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "on_room_finished",
+          "trigger_key": "room1"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_ready_r1",
+          "char_key": "commander",
+          "char_state": "commander_neutral",
+          "position": "right",
+          "text_key": "room1_ready_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_ready_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_ready_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room1_coronation_gown",
+      "roomId": "room1",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room1_floor_candelabrum"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room1_coronation_gown_r1",
+          "char_key": "seamstress",
+          "char_state": "seamstress_neutral",
+          "position": "right",
+          "text_key": "room1_coronation_gown_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room1_coronation_gown_r2",
+          "char_key": "queen",
+          "char_state": "queen_neutral",
+          "position": "left",
+          "text_key": "room1_coronation_gown_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    }
+  ]
+}

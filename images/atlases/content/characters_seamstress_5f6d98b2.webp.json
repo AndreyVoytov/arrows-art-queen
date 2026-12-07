@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "seamstress_neutral": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 506
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 506
+      },
+      "sourceSize": {
+        "w": 337,
+        "h": 506
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_seamstress_5f6d98b2.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 506
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/seamstress"
+  }
+}

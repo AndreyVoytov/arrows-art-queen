@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "room7_keepsake": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 179,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 179,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 179,
+        "h": 243
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room7_90733ff2.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 243
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room7"
+  }
+}

@@ -1,0 +1,1816 @@
+{
+  "key": "event_halloween",
+  "hasRepair": false,
+  "background": "event_halloween_background",
+  "atlases": [
+    "event_halloween",
+    "characters_alex",
+    "characters_anna",
+    "characters_mary",
+    "characters_henry",
+    "characters_robert",
+    "characters_annie",
+    "dialog_decor_event_halloween"
+  ],
+  "sourcePsdRevision": "5ef946ccf600fdffca4dba9d802918a87390d345dcfed99aafd28c6bcc5b5798",
+  "content": {
+    "actionPointOrder": [
+      "event_halloween_festival_arch",
+      "event_halloween_tree_lantern",
+      "event_halloween_cider_cart",
+      "event_halloween_pay_dialogue1",
+      "event_halloween_cider_service",
+      "event_halloween_candy_apples",
+      "event_halloween_bat_mobile",
+      "event_halloween_ghost_stage",
+      "event_halloween_pay_dialogue2",
+      "event_halloween_pumpkin_table",
+      "event_halloween_hay_bench",
+      "event_halloween_ghost_puppet",
+      "event_halloween_witch_broom",
+      "event_halloween_pumpkin_tall",
+      "event_halloween_arch_pennants",
+      "event_halloween_pumpkin_smile",
+      "event_halloween_pumpkin_white",
+      "event_halloween_apple_tub",
+      "event_halloween_bench_plaid",
+      "event_halloween_bobbing_apples",
+      "event_halloween_pay_dialogue3",
+      "event_halloween_floor_lantern"
+    ]
+  },
+  "allActionPoints": [
+    {
+      "key": "event_halloween_festival_arch",
+      "name_key": "event_halloween_festival_arch_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_festival_arch"
+      ],
+      "x": 466.5,
+      "y": 370.0,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_tree_lantern",
+      "name_key": "event_halloween_tree_lantern_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_tree_lantern"
+      ],
+      "x": 214.5,
+      "y": 213.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_arch_pennants",
+      "name_key": "event_halloween_arch_pennants_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_arch_pennants"
+      ],
+      "x": 400.0,
+      "y": 204.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_cider_cart",
+      "name_key": "event_halloween_cider_cart_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_cider_cart"
+      ],
+      "x": 251.5,
+      "y": 424.0,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_cider_service",
+      "name_key": "event_halloween_cider_service_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_cider_service"
+      ],
+      "x": 192.5,
+      "y": 386.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_candy_apples",
+      "name_key": "event_halloween_candy_apples_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_candy_apples"
+      ],
+      "x": 306.0,
+      "y": 400.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_bat_mobile",
+      "name_key": "event_halloween_bat_mobile_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_bat_mobile"
+      ],
+      "x": 258.5,
+      "y": 326.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_ghost_stage",
+      "name_key": "event_halloween_ghost_stage_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_ghost_stage"
+      ],
+      "x": 506.5,
+      "y": 419.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_ghost_puppet",
+      "name_key": "event_halloween_ghost_puppet_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_ghost_puppet"
+      ],
+      "x": 484.0,
+      "y": 399.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_witch_broom",
+      "name_key": "event_halloween_witch_broom_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_witch_broom"
+      ],
+      "x": 601.0,
+      "y": 484.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_pumpkin_table",
+      "name_key": "event_halloween_pumpkin_table_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_pumpkin_table"
+      ],
+      "x": 368.5,
+      "y": 668.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_pumpkin_smile",
+      "name_key": "event_halloween_pumpkin_smile_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_pumpkin_smile"
+      ],
+      "x": 284.5,
+      "y": 605.5,
+      "price": 200,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_pumpkin_tall",
+      "name_key": "event_halloween_pumpkin_tall_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_pumpkin_tall"
+      ],
+      "x": 376.0,
+      "y": 530.5,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_pumpkin_white",
+      "name_key": "event_halloween_pumpkin_white_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_pumpkin_white"
+      ],
+      "x": 457.5,
+      "y": 574.5,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_hay_bench",
+      "name_key": "event_halloween_hay_bench_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_hay_bench"
+      ],
+      "x": 274.0,
+      "y": 762.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_bench_plaid",
+      "name_key": "event_halloween_bench_plaid_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_bench_plaid"
+      ],
+      "x": 202.5,
+      "y": 677.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_apple_tub",
+      "name_key": "event_halloween_apple_tub_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_apple_tub"
+      ],
+      "x": 507.5,
+      "y": 732.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_bobbing_apples",
+      "name_key": "event_halloween_bobbing_apples_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_bobbing_apples"
+      ],
+      "x": 544.0,
+      "y": 656.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_floor_lantern",
+      "name_key": "event_halloween_floor_lantern_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_halloween_floor_lantern"
+      ],
+      "x": 393.0,
+      "y": 703.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_halloween_pay_dialogue1",
+      "type": "dialog",
+      "dialogId": "event_halloween_pay_dialogue1",
+      "multiobject": "",
+      "price": 0,
+      "priceType": "coins",
+      "x": 547.667,
+      "y": 526.0,
+      "phase": "placement"
+    },
+    {
+      "key": "event_halloween_pay_dialogue2",
+      "type": "dialog",
+      "dialogId": "event_halloween_pay_dialogue2",
+      "multiobject": "",
+      "price": 0,
+      "priceType": "coins",
+      "x": 122.333,
+      "y": 549.667,
+      "phase": "placement"
+    },
+    {
+      "key": "event_halloween_pay_dialogue3",
+      "type": "dialog",
+      "dialogId": "event_halloween_pay_dialogue3",
+      "multiobject": "",
+      "price": 0,
+      "priceType": "coins",
+      "x": 145.667,
+      "y": 762.0,
+      "phase": "placement"
+    }
+  ],
+  "allMultiobjects": [
+    {
+      "key": "event_halloween_festival_arch",
+      "parts": [
+        "event_halloween_festival_arch_1",
+        "event_halloween_festival_arch_2"
+      ]
+    },
+    {
+      "key": "event_halloween_tree_lantern",
+      "parts": [
+        "event_halloween_tree_lantern"
+      ]
+    },
+    {
+      "key": "event_halloween_arch_pennants",
+      "parts": [
+        "event_halloween_arch_pennants"
+      ]
+    },
+    {
+      "key": "event_halloween_cider_cart",
+      "parts": [
+        "event_halloween_cider_cart"
+      ]
+    },
+    {
+      "key": "event_halloween_cider_service",
+      "parts": [
+        "event_halloween_cider_service_1",
+        "event_halloween_cider_service_2"
+      ]
+    },
+    {
+      "key": "event_halloween_candy_apples",
+      "parts": [
+        "event_halloween_candy_apples"
+      ]
+    },
+    {
+      "key": "event_halloween_bat_mobile",
+      "parts": [
+        "event_halloween_bat_mobile"
+      ]
+    },
+    {
+      "key": "event_halloween_ghost_stage",
+      "parts": [
+        "event_halloween_ghost_stage"
+      ]
+    },
+    {
+      "key": "event_halloween_ghost_puppet",
+      "parts": [
+        "event_halloween_ghost_puppet"
+      ]
+    },
+    {
+      "key": "event_halloween_witch_broom",
+      "parts": [
+        "event_halloween_witch_broom_1"
+      ]
+    },
+    {
+      "key": "event_halloween_pumpkin_table",
+      "parts": [
+        "event_halloween_pumpkin_table"
+      ]
+    },
+    {
+      "key": "event_halloween_pumpkin_smile",
+      "parts": [
+        "event_halloween_pumpkin_smile_1",
+        "event_halloween_pumpkin_smile_2"
+      ]
+    },
+    {
+      "key": "event_halloween_pumpkin_tall",
+      "parts": [
+        "event_halloween_pumpkin_tall"
+      ]
+    },
+    {
+      "key": "event_halloween_pumpkin_white",
+      "parts": [
+        "event_halloween_pumpkin_white"
+      ]
+    },
+    {
+      "key": "event_halloween_hay_bench",
+      "parts": [
+        "event_halloween_hay_bench"
+      ]
+    },
+    {
+      "key": "event_halloween_bench_plaid",
+      "parts": [
+        "event_halloween_bench_plaid_1"
+      ]
+    },
+    {
+      "key": "event_halloween_apple_tub",
+      "parts": [
+        "event_halloween_apple_tub"
+      ]
+    },
+    {
+      "key": "event_halloween_bobbing_apples",
+      "parts": [
+        "event_halloween_bobbing_apples"
+      ]
+    },
+    {
+      "key": "event_halloween_floor_lantern",
+      "parts": [
+        "event_halloween_floor_lantern"
+      ]
+    }
+  ],
+  "allParts": [
+    {
+      "key": "event_halloween_festival_arch_1",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 466.5,
+      "y": 370.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_tree_lantern",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 210.5,
+      "y": 115.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_arch_pennants",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 481.0,
+      "y": 188.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_cider_cart",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 251.5,
+      "y": 424.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_cider_service_1",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 192.5,
+      "y": 386.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_candy_apples",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 306.0,
+      "y": 400.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_bat_mobile",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 258.5,
+      "y": 326.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_festival_arch_2",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 543.0,
+      "y": 526.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_ghost_stage",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 506.5,
+      "y": 419.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_ghost_puppet",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 484.0,
+      "y": 399.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_witch_broom_1",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 601.0,
+      "y": 484.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_pumpkin_table",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 368.5,
+      "y": 668.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_pumpkin_smile_1",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 266.5,
+      "y": 541.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_pumpkin_tall",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 376.0,
+      "y": 530.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_pumpkin_white",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 457.5,
+      "y": 574.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_hay_bench",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 213.5,
+      "y": 741.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_bench_plaid_1",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 212.5,
+      "y": 729.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_apple_tub",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 577.5,
+      "y": 753.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_bobbing_apples",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 577.0,
+      "y": 672.0,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_floor_lantern",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 403.0,
+      "y": 738.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_pumpkin_smile_2",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 141.5,
+      "y": 776.5,
+      "angle": 180
+    },
+    {
+      "key": "event_halloween_cider_service_2",
+      "type": "decor",
+      "atlas_name": "event_halloween",
+      "x": 82.5,
+      "y": 553.0,
+      "angle": 180
+    }
+  ],
+  "dialogs": [
+    {
+      "id": "event_halloween_d1",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "on_room_enter",
+          "trigger_key": "event_halloween"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d1_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d1_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r2",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d1_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r3",
+          "char_key": "mary",
+          "char_state": "mary_smile",
+          "position": "right",
+          "text_key": "event_halloween_d1_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d1_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r5",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d1_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r6",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d1_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r7",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d1_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r8",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d1_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r9",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d1_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d1_r10",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_halloween_d1_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_d2",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_festival_arch"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d2_r1",
+          "char_key": "henry",
+          "char_state": "henry_smile",
+          "position": "right",
+          "text_key": "event_halloween_d2_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d2_r2",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d2_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d2_r3",
+          "char_key": "henry",
+          "char_state": "henry_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d2_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d2_r4",
+          "char_key": "henry",
+          "char_state": "henry_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d2_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d2_r5",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d2_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_pay_dialogue1",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "event_halloween_pay_dialogue1"
+        }
+      ],
+      "award": 5,
+      "replicas": [
+        {
+          "id": "event_halloween_pay_dialogue1_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue1_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue1_r2",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue1_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue1_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue1_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue1_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue1_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "diamonds"
+    },
+    {
+      "id": "event_halloween_d3",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_cider_service"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d3_r1",
+          "char_key": "robert",
+          "char_state": "robert_arrogant",
+          "position": "right",
+          "text_key": "event_halloween_d3_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r2",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d3_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r3",
+          "char_key": "robert",
+          "char_state": "robert_angry",
+          "position": "right",
+          "text_key": "event_halloween_d3_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r4",
+          "char_key": "anna",
+          "char_state": "anna_angry",
+          "position": "left",
+          "text_key": "event_halloween_d3_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r5",
+          "char_key": "robert",
+          "char_state": "robert_arrogant",
+          "position": "right",
+          "text_key": "event_halloween_d3_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r6",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d3_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r7",
+          "char_key": "anna",
+          "char_state": "anna_angry",
+          "position": "left",
+          "text_key": "event_halloween_d3_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r8",
+          "char_key": "robert",
+          "char_state": "robert_angry",
+          "position": "right",
+          "text_key": "event_halloween_d3_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r9",
+          "char_key": "robert",
+          "char_state": "robert_angry",
+          "position": "right",
+          "text_key": "event_halloween_d3_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r10",
+          "char_key": "henry",
+          "char_state": "henry_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d3_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d3_r11",
+          "char_key": "robert",
+          "char_state": "robert_arrogant",
+          "position": "right",
+          "text_key": "event_halloween_d3_r11_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_d4",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_bat_mobile"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d4_r1",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d4_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r2",
+          "char_key": "annie",
+          "char_state": "annie_scare",
+          "position": "right",
+          "text_key": "event_halloween_d4_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r3",
+          "char_key": "alex",
+          "char_state": "alex_angry",
+          "position": "left",
+          "text_key": "event_halloween_d4_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r4",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_halloween_d4_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r5",
+          "char_key": "alex",
+          "char_state": "alex_angry",
+          "position": "left",
+          "text_key": "event_halloween_d4_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r6",
+          "char_key": "annie",
+          "char_state": "annie_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d4_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r7",
+          "char_key": "alex",
+          "char_state": "alex_angry",
+          "position": "left",
+          "text_key": "event_halloween_d4_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r8",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_halloween_d4_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r9",
+          "char_key": "alex",
+          "char_state": "alex_angry",
+          "position": "left",
+          "text_key": "event_halloween_d4_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r10",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_halloween_d4_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d4_r11",
+          "char_key": "anna",
+          "char_state": "anna_fear",
+          "position": "left",
+          "text_key": "event_halloween_d4_r11_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_pay_dialogue2",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "event_halloween_pay_dialogue2"
+        }
+      ],
+      "award": 1,
+      "replicas": [
+        {
+          "id": "event_halloween_pay_dialogue2_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue2_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue2_r2",
+          "char_key": "anna",
+          "char_state": "anna_fear",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue2_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue2_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue2_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue2_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue2_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "bulb"
+    },
+    {
+      "id": "event_halloween_d5",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_pumpkin_table"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d5_r1",
+          "char_key": "anna",
+          "char_state": "anna_fear",
+          "position": "left",
+          "text_key": "event_halloween_d5_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r2",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d5_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r3",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_halloween_d5_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r4",
+          "char_key": "alex",
+          "char_state": "alex_angry",
+          "position": "left",
+          "text_key": "event_halloween_d5_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r5",
+          "char_key": "anna",
+          "char_state": "anna_angry",
+          "position": "left",
+          "text_key": "event_halloween_d5_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r6",
+          "char_key": "alex",
+          "char_state": "alex_sad",
+          "position": "left",
+          "text_key": "event_halloween_d5_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r7",
+          "char_key": "annie",
+          "char_state": "annie_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d5_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r8",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d5_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r9",
+          "char_key": "annie",
+          "char_state": "annie_sad",
+          "position": "right",
+          "text_key": "event_halloween_d5_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r10",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d5_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r11",
+          "char_key": "annie",
+          "char_state": "annie_angry",
+          "position": "right",
+          "text_key": "event_halloween_d5_r11_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r12",
+          "char_key": "anna",
+          "char_state": "anna_angry",
+          "position": "left",
+          "text_key": "event_halloween_d5_r12_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d5_r13",
+          "char_key": "annie",
+          "char_state": "annie_angry",
+          "position": "right",
+          "text_key": "event_halloween_d5_r13_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_d6",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_ghost_puppet"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d6_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d6_r1_loc",
+          "decor_key": "event_halloween_ghost_puppet",
+          "dialog_decor_atlas": "dialog_decor_event_halloween"
+        },
+        {
+          "id": "event_halloween_d6_r2",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_halloween_d6_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d6_r3",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d6_r3_loc",
+          "decor_key": "event_halloween_ghost_puppet",
+          "dialog_decor_atlas": "dialog_decor_event_halloween"
+        },
+        {
+          "id": "event_halloween_d6_r4",
+          "char_key": "anna",
+          "char_state": "anna_happy",
+          "position": "left",
+          "text_key": "event_halloween_d6_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_d7",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_pumpkin_tall"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d7_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d7_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d7_r2",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d7_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d7_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d7_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d7_r4",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d7_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_d8",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_pumpkin_smile"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d8_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d8_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r2",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d8_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d8_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r4",
+          "char_key": "alex",
+          "char_state": "alex_sad",
+          "position": "left",
+          "text_key": "event_halloween_d8_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r5",
+          "char_key": "annie",
+          "char_state": "annie_sad",
+          "position": "right",
+          "text_key": "event_halloween_d8_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r6",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d8_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r7",
+          "char_key": "annie",
+          "char_state": "annie_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d8_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r8",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d8_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r9",
+          "char_key": "anna",
+          "char_state": "anna_embarrassed",
+          "position": "left",
+          "text_key": "event_halloween_d8_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r10",
+          "char_key": "annie",
+          "char_state": "annie_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d8_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r11",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_halloween_d8_r11_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d8_r12",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d8_r12_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_d9",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_halloween_bobbing_apples"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d9_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d9_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r2",
+          "char_key": "annie",
+          "char_state": "annie_angry",
+          "position": "right",
+          "text_key": "event_halloween_d9_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r3",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d9_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r4",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_halloween_d9_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r5",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d9_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r6",
+          "char_key": "annie",
+          "char_state": "annie_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d9_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r7",
+          "char_key": "annie",
+          "char_state": "annie_sad",
+          "position": "right",
+          "text_key": "event_halloween_d9_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d9_r8",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_halloween_d9_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_halloween_pay_dialogue3",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "event_halloween_pay_dialogue3"
+        }
+      ],
+      "award": 1,
+      "replicas": [
+        {
+          "id": "event_halloween_pay_dialogue3_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue3_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r2",
+          "char_key": "anna",
+          "char_state": "anna_fear",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue3_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r3",
+          "char_key": "mary",
+          "char_state": "mary_smile",
+          "position": "right",
+          "text_key": "event_halloween_pay_dialogue3_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue3_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r5",
+          "char_key": "mary",
+          "char_state": "mary_neutral",
+          "position": "right",
+          "text_key": "event_halloween_pay_dialogue3_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r6",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue3_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r7",
+          "char_key": "mary",
+          "char_state": "mary_smile",
+          "position": "right",
+          "text_key": "event_halloween_pay_dialogue3_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_pay_dialogue3_r8",
+          "char_key": "anna",
+          "char_state": "anna_embarrassed",
+          "position": "left",
+          "text_key": "event_halloween_pay_dialogue3_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "wand"
+    },
+    {
+      "id": "event_halloween_d10",
+      "roomId": "event_halloween",
+      "conditions": [
+        {
+          "trigger_type": "on_room_finished",
+          "trigger_key": "event_halloween"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_halloween_d10_r1",
+          "char_key": "robert",
+          "char_state": "robert_surprised",
+          "position": "right",
+          "text_key": "event_halloween_d10_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r2",
+          "char_key": "mary",
+          "char_state": "mary_smile",
+          "position": "right",
+          "text_key": "event_halloween_d10_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r3",
+          "char_key": "robert",
+          "char_state": "robert_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d10_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d10_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r5",
+          "char_key": "henry",
+          "char_state": "henry_embarrassed",
+          "position": "right",
+          "text_key": "event_halloween_d10_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r6",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_halloween_d10_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r7",
+          "char_key": "robert",
+          "char_state": "robert_surprised",
+          "position": "right",
+          "text_key": "event_halloween_d10_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r8",
+          "char_key": "annie",
+          "char_state": "annie_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d10_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r9",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d10_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r10",
+          "char_key": "anna",
+          "char_state": "anna_embarrassed",
+          "position": "left",
+          "text_key": "event_halloween_d10_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r11",
+          "char_key": "robert",
+          "char_state": "robert_surprised",
+          "position": "right",
+          "text_key": "event_halloween_d10_r11_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r12",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_halloween_d10_r12_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r13",
+          "char_key": "robert",
+          "char_state": "robert_smile",
+          "position": "right",
+          "text_key": "event_halloween_d10_r13_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r14",
+          "char_key": "robert",
+          "char_state": "robert_neutral",
+          "position": "right",
+          "text_key": "event_halloween_d10_r14_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r15",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_halloween_d10_r15_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r16",
+          "char_key": "robert",
+          "char_state": "robert_smile",
+          "position": "right",
+          "text_key": "event_halloween_d10_r16_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r17",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_halloween_d10_r17_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_halloween_d10_r18",
+          "char_key": "robert",
+          "char_state": "robert_smile",
+          "position": "right",
+          "text_key": "event_halloween_d10_r18_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    }
+  ],
+  "backgroundAtlasKey": "event_halloween",
+  "award": 0,
+  "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer."
+}

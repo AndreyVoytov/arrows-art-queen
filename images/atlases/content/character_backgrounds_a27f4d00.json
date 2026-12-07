@@ -1,0 +1,96 @@
+{
+  "frames": {
+    "advisor": {
+      "frame": {
+        "x": 722,
+        "y": 790,
+        "w": 720,
+        "h": 788
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 788
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 788
+      }
+    },
+    "ambassador": {
+      "frame": {
+        "x": 0,
+        "y": 790,
+        "w": 720,
+        "h": 788
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 788
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 788
+      }
+    },
+    "commander": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 720,
+        "h": 788
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 788
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 788
+      }
+    },
+    "raven": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 788
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 788
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 788
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "character_backgrounds_a27f4d00.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1578
+    },
+    "scale": "1",
+    "sourceDir": "images/character_backgrounds"
+  }
+}

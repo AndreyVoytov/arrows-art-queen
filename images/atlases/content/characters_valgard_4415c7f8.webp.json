@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "valgard_neutral": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 498
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 337,
+        "h": 498
+      },
+      "sourceSize": {
+        "w": 337,
+        "h": 498
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_valgard_4415c7f8.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 498
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/valgard"
+  }
+}
