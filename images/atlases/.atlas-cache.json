@@ -806,14 +806,14 @@
     },
     "ui_lobby": {
       "sourceDir": "images/ui/lobby",
-      "digest": "4732aa17d58c50083c15c4a655e8f1cf7fadcefb93f1c3841128215711f6b705",
+      "digest": "75984a65d95956d179e7c46a65afb479d131843543a3ccf18bc5b4bdc3c615ba",
       "outputs": [
-        "images/atlases/ui/ui_lobby_4732aa17.png",
-        "images/atlases/ui/ui_lobby_4732aa17.webp",
-        "images/atlases/ui/ui_lobby_4732aa17.json",
-        "images/atlases/ui/ui_lobby_4732aa17.webp.json"
+        "images/atlases/ui/ui_lobby_75984a65.png",
+        "images/atlases/ui/ui_lobby_75984a65.webp",
+        "images/atlases/ui/ui_lobby_75984a65.json",
+        "images/atlases/ui/ui_lobby_75984a65.webp.json"
       ],
-      "updatedAt": "2026-12-08T10:25:18.833814+00:00"
+      "updatedAt": "2026-12-08T10:37:35.351530+00:00"
     },
     "ui_panel": {
       "sourceDir": "images/ui/panel",
