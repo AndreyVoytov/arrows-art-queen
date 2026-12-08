@@ -37744,15 +37744,21 @@
       "levels": [
         {
           "level": 1,
-          "requiredPoints": 36
+          "requiredPoints": 36,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 30
+            }
+          ]
         },
         {
           "level": 2,
           "requiredPoints": 40,
           "rewards": [
             {
-              "type": "coins",
-              "count": 30
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -37761,8 +37767,8 @@
           "requiredPoints": 50,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "coins",
+              "count": 30
             }
           ]
         },
@@ -37771,8 +37777,8 @@
           "requiredPoints": 60,
           "rewards": [
             {
-              "type": "coins",
-              "count": 30
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -37781,8 +37787,8 @@
           "requiredPoints": 70,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "diamonds",
+              "count": 4
             }
           ]
         },
@@ -37791,8 +37797,8 @@
           "requiredPoints": 80,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 4
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -37801,8 +37807,8 @@
           "requiredPoints": 90,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "coins",
+              "count": 40
             }
           ]
         },
@@ -37811,8 +37817,8 @@
           "requiredPoints": 100,
           "rewards": [
             {
-              "type": "coins",
-              "count": 40
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -37821,8 +37827,8 @@
           "requiredPoints": 110,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "coins",
+              "count": 40
             }
           ]
         },
@@ -37831,8 +37837,8 @@
           "requiredPoints": 120,
           "rewards": [
             {
-              "type": "coins",
-              "count": 40
+              "type": "diamonds",
+              "count": 6
             }
           ]
         },
@@ -37841,8 +37847,8 @@
           "requiredPoints": 130,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 6
+              "type": "coins",
+              "count": 50
             }
           ]
         },
@@ -37851,8 +37857,8 @@
           "requiredPoints": 140,
           "rewards": [
             {
-              "type": "coins",
-              "count": 50
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -37861,8 +37867,8 @@
           "requiredPoints": 150,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "coins",
+              "count": 50
             }
           ]
         },
@@ -37871,8 +37877,8 @@
           "requiredPoints": 160,
           "rewards": [
             {
-              "type": "coins",
-              "count": 50
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -37881,8 +37887,8 @@
           "requiredPoints": 170,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "diamonds",
+              "count": 8
             }
           ]
         },
@@ -37891,8 +37897,8 @@
           "requiredPoints": 180,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 8
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -37901,8 +37907,8 @@
           "requiredPoints": 190,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "coins",
+              "count": 60
             }
           ]
         },
@@ -37911,8 +37917,8 @@
           "requiredPoints": 200,
           "rewards": [
             {
-              "type": "coins",
-              "count": 60
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -37921,8 +37927,8 @@
           "requiredPoints": 210,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "coins",
+              "count": 60
             }
           ]
         },
@@ -37931,8 +37937,8 @@
           "requiredPoints": 230,
           "rewards": [
             {
-              "type": "coins",
-              "count": 60
+              "type": "diamonds",
+              "count": 10
             }
           ]
         },
@@ -37941,8 +37947,8 @@
           "requiredPoints": 250,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 10
+              "type": "coins",
+              "count": 70
             }
           ]
         },
@@ -37951,8 +37957,8 @@
           "requiredPoints": 270,
           "rewards": [
             {
-              "type": "coins",
-              "count": 70
+              "type": "ruler",
+              "count": 2
             }
           ]
         },
@@ -37961,8 +37967,8 @@
           "requiredPoints": 290,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 2
+              "type": "coins",
+              "count": 70
             }
           ]
         },
@@ -37971,8 +37977,8 @@
           "requiredPoints": 310,
           "rewards": [
             {
-              "type": "coins",
-              "count": 70
+              "type": "wand",
+              "count": 2
             }
           ]
         },
@@ -37981,8 +37987,8 @@
           "requiredPoints": 330,
           "rewards": [
             {
-              "type": "wand",
-              "count": 2
+              "type": "diamonds",
+              "count": 12
             }
           ]
         },
@@ -37991,8 +37997,8 @@
           "requiredPoints": 350,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 12
+              "type": "bulb",
+              "count": 2
             }
           ]
         },
@@ -38001,8 +38007,8 @@
           "requiredPoints": 370,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 2
+              "type": "coins",
+              "count": 80
             }
           ]
         },
@@ -38011,8 +38017,8 @@
           "requiredPoints": 390,
           "rewards": [
             {
-              "type": "coins",
-              "count": 80
+              "type": "eraser",
+              "count": 2
             }
           ]
         },
@@ -38021,23 +38027,13 @@
           "requiredPoints": 410,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 2
-            }
-          ]
-        },
-        {
-          "level": 30,
-          "requiredPoints": 740,
-          "rewards": [
-            {
               "type": "coins",
               "count": 80
             }
           ]
         },
         {
-          "level": 31,
+          "level": 30,
           "requiredPoints": 0,
           "rewards": [
             {
@@ -38055,15 +38051,21 @@
       "levels": [
         {
           "level": 1,
-          "requiredPoints": 50
+          "requiredPoints": 50,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 35
+            }
+          ]
         },
         {
           "level": 2,
           "requiredPoints": 60,
           "rewards": [
             {
-              "type": "coins",
-              "count": 35
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -38072,8 +38074,8 @@
           "requiredPoints": 70,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "coins",
+              "count": 35
             }
           ]
         },
@@ -38082,8 +38084,8 @@
           "requiredPoints": 80,
           "rewards": [
             {
-              "type": "coins",
-              "count": 35
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -38092,8 +38094,8 @@
           "requiredPoints": 90,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "diamonds",
+              "count": 5
             }
           ]
         },
@@ -38102,8 +38104,8 @@
           "requiredPoints": 100,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 5
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -38112,8 +38114,8 @@
           "requiredPoints": 110,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "coins",
+              "count": 45
             }
           ]
         },
@@ -38122,8 +38124,8 @@
           "requiredPoints": 120,
           "rewards": [
             {
-              "type": "coins",
-              "count": 45
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -38132,8 +38134,8 @@
           "requiredPoints": 130,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "coins",
+              "count": 45
             }
           ]
         },
@@ -38142,8 +38144,8 @@
           "requiredPoints": 140,
           "rewards": [
             {
-              "type": "coins",
-              "count": 45
+              "type": "diamonds",
+              "count": 7
             }
           ]
         },
@@ -38152,8 +38154,8 @@
           "requiredPoints": 150,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 7
+              "type": "coins",
+              "count": 55
             }
           ]
         },
@@ -38162,8 +38164,8 @@
           "requiredPoints": 160,
           "rewards": [
             {
-              "type": "coins",
-              "count": 55
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -38172,8 +38174,8 @@
           "requiredPoints": 170,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "coins",
+              "count": 55
             }
           ]
         },
@@ -38182,8 +38184,8 @@
           "requiredPoints": 180,
           "rewards": [
             {
-              "type": "coins",
-              "count": 55
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -38192,8 +38194,8 @@
           "requiredPoints": 190,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "diamonds",
+              "count": 9
             }
           ]
         },
@@ -38202,8 +38204,8 @@
           "requiredPoints": 200,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 9
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -38212,8 +38214,8 @@
           "requiredPoints": 210,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "coins",
+              "count": 65
             }
           ]
         },
@@ -38222,8 +38224,8 @@
           "requiredPoints": 230,
           "rewards": [
             {
-              "type": "coins",
-              "count": 65
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -38232,8 +38234,8 @@
           "requiredPoints": 250,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "coins",
+              "count": 65
             }
           ]
         },
@@ -38242,8 +38244,8 @@
           "requiredPoints": 270,
           "rewards": [
             {
-              "type": "coins",
-              "count": 65
+              "type": "diamonds",
+              "count": 11
             }
           ]
         },
@@ -38252,8 +38254,8 @@
           "requiredPoints": 290,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 11
+              "type": "coins",
+              "count": 75
             }
           ]
         },
@@ -38262,8 +38264,8 @@
           "requiredPoints": 310,
           "rewards": [
             {
-              "type": "coins",
-              "count": 75
+              "type": "wand",
+              "count": 2
             }
           ]
         },
@@ -38272,8 +38274,8 @@
           "requiredPoints": 330,
           "rewards": [
             {
-              "type": "wand",
-              "count": 2
+              "type": "coins",
+              "count": 75
             }
           ]
         },
@@ -38282,8 +38284,8 @@
           "requiredPoints": 350,
           "rewards": [
             {
-              "type": "coins",
-              "count": 75
+              "type": "bulb",
+              "count": 2
             }
           ]
         },
@@ -38292,8 +38294,8 @@
           "requiredPoints": 370,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 2
+              "type": "diamonds",
+              "count": 13
             }
           ]
         },
@@ -38302,8 +38304,8 @@
           "requiredPoints": 390,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 13
+              "type": "eraser",
+              "count": 2
             }
           ]
         },
@@ -38312,8 +38314,8 @@
           "requiredPoints": 410,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 2
+              "type": "coins",
+              "count": 85
             }
           ]
         },
@@ -38322,8 +38324,8 @@
           "requiredPoints": 440,
           "rewards": [
             {
-              "type": "coins",
-              "count": 85
+              "type": "ruler",
+              "count": 2
             }
           ]
         },
@@ -38332,23 +38334,13 @@
           "requiredPoints": 470,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 2
-            }
-          ]
-        },
-        {
-          "level": 30,
-          "requiredPoints": 850,
-          "rewards": [
-            {
               "type": "coins",
               "count": 85
             }
           ]
         },
         {
-          "level": 31,
+          "level": 30,
           "requiredPoints": 0,
           "rewards": [
             {
@@ -38366,15 +38358,21 @@
       "levels": [
         {
           "level": 1,
-          "requiredPoints": 80
+          "requiredPoints": 80,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
         },
         {
           "level": 2,
           "requiredPoints": 90,
           "rewards": [
             {
-              "type": "coins",
-              "count": 40
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -38383,8 +38381,8 @@
           "requiredPoints": 100,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "coins",
+              "count": 40
             }
           ]
         },
@@ -38393,8 +38391,8 @@
           "requiredPoints": 110,
           "rewards": [
             {
-              "type": "coins",
-              "count": 40
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -38403,8 +38401,8 @@
           "requiredPoints": 120,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "diamonds",
+              "count": 6
             }
           ]
         },
@@ -38413,8 +38411,8 @@
           "requiredPoints": 130,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 6
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -38423,8 +38421,8 @@
           "requiredPoints": 140,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "coins",
+              "count": 50
             }
           ]
         },
@@ -38433,8 +38431,8 @@
           "requiredPoints": 150,
           "rewards": [
             {
-              "type": "coins",
-              "count": 50
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -38443,8 +38441,8 @@
           "requiredPoints": 160,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "coins",
+              "count": 50
             }
           ]
         },
@@ -38453,8 +38451,8 @@
           "requiredPoints": 170,
           "rewards": [
             {
-              "type": "coins",
-              "count": 50
+              "type": "diamonds",
+              "count": 8
             }
           ]
         },
@@ -38463,8 +38461,8 @@
           "requiredPoints": 180,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 8
+              "type": "coins",
+              "count": 60
             }
           ]
         },
@@ -38473,8 +38471,8 @@
           "requiredPoints": 190,
           "rewards": [
             {
-              "type": "coins",
-              "count": 60
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -38483,8 +38481,8 @@
           "requiredPoints": 200,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "coins",
+              "count": 60
             }
           ]
         },
@@ -38493,8 +38491,8 @@
           "requiredPoints": 210,
           "rewards": [
             {
-              "type": "coins",
-              "count": 60
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -38503,8 +38501,8 @@
           "requiredPoints": 230,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "diamonds",
+              "count": 10
             }
           ]
         },
@@ -38513,8 +38511,8 @@
           "requiredPoints": 250,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 10
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -38523,8 +38521,8 @@
           "requiredPoints": 270,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "coins",
+              "count": 70
             }
           ]
         },
@@ -38533,8 +38531,8 @@
           "requiredPoints": 290,
           "rewards": [
             {
-              "type": "coins",
-              "count": 70
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -38543,8 +38541,8 @@
           "requiredPoints": 310,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "coins",
+              "count": 70
             }
           ]
         },
@@ -38553,8 +38551,8 @@
           "requiredPoints": 330,
           "rewards": [
             {
-              "type": "coins",
-              "count": 70
+              "type": "diamonds",
+              "count": 12
             }
           ]
         },
@@ -38563,8 +38561,8 @@
           "requiredPoints": 350,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 12
+              "type": "coins",
+              "count": 80
             }
           ]
         },
@@ -38573,8 +38571,8 @@
           "requiredPoints": 370,
           "rewards": [
             {
-              "type": "coins",
-              "count": 80
+              "type": "bulb",
+              "count": 2
             }
           ]
         },
@@ -38583,8 +38581,8 @@
           "requiredPoints": 390,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 2
+              "type": "coins",
+              "count": 80
             }
           ]
         },
@@ -38593,8 +38591,8 @@
           "requiredPoints": 410,
           "rewards": [
             {
-              "type": "coins",
-              "count": 80
+              "type": "eraser",
+              "count": 2
             }
           ]
         },
@@ -38603,8 +38601,8 @@
           "requiredPoints": 440,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 2
+              "type": "diamonds",
+              "count": 14
             }
           ]
         },
@@ -38613,8 +38611,8 @@
           "requiredPoints": 470,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 14
+              "type": "ruler",
+              "count": 2
             }
           ]
         },
@@ -38623,8 +38621,8 @@
           "requiredPoints": 500,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 2
+              "type": "coins",
+              "count": 90
             }
           ]
         },
@@ -38633,8 +38631,8 @@
           "requiredPoints": 530,
           "rewards": [
             {
-              "type": "coins",
-              "count": 90
+              "type": "wand",
+              "count": 2
             }
           ]
         },
@@ -38643,23 +38641,13 @@
           "requiredPoints": 560,
           "rewards": [
             {
-              "type": "wand",
-              "count": 2
-            }
-          ]
-        },
-        {
-          "level": 30,
-          "requiredPoints": 1010,
-          "rewards": [
-            {
               "type": "coins",
               "count": 90
             }
           ]
         },
         {
-          "level": 31,
+          "level": 30,
           "requiredPoints": 0,
           "rewards": [
             {
@@ -38679,15 +38667,21 @@
       "levels": [
         {
           "level": 1,
-          "requiredPoints": 160
+          "requiredPoints": 160,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 45
+            }
+          ]
         },
         {
           "level": 2,
           "requiredPoints": 170,
           "rewards": [
             {
-              "type": "coins",
-              "count": 45
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -38696,8 +38690,8 @@
           "requiredPoints": 180,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "coins",
+              "count": 45
             }
           ]
         },
@@ -38706,8 +38700,8 @@
           "requiredPoints": 190,
           "rewards": [
             {
-              "type": "coins",
-              "count": 45
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -38716,8 +38710,8 @@
           "requiredPoints": 200,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "diamonds",
+              "count": 7
             }
           ]
         },
@@ -38726,8 +38720,8 @@
           "requiredPoints": 210,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 7
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -38736,8 +38730,8 @@
           "requiredPoints": 230,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "coins",
+              "count": 55
             }
           ]
         },
@@ -38746,8 +38740,8 @@
           "requiredPoints": 250,
           "rewards": [
             {
-              "type": "coins",
-              "count": 55
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -38756,8 +38750,8 @@
           "requiredPoints": 270,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "coins",
+              "count": 55
             }
           ]
         },
@@ -38766,8 +38760,8 @@
           "requiredPoints": 290,
           "rewards": [
             {
-              "type": "coins",
-              "count": 55
+              "type": "diamonds",
+              "count": 9
             }
           ]
         },
@@ -38776,8 +38770,8 @@
           "requiredPoints": 310,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 9
+              "type": "coins",
+              "count": 65
             }
           ]
         },
@@ -38786,8 +38780,8 @@
           "requiredPoints": 330,
           "rewards": [
             {
-              "type": "coins",
-              "count": 65
+              "type": "bulb",
+              "count": 1
             }
           ]
         },
@@ -38796,8 +38790,8 @@
           "requiredPoints": 350,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 1
+              "type": "coins",
+              "count": 65
             }
           ]
         },
@@ -38806,8 +38800,8 @@
           "requiredPoints": 370,
           "rewards": [
             {
-              "type": "coins",
-              "count": 65
+              "type": "eraser",
+              "count": 1
             }
           ]
         },
@@ -38816,8 +38810,8 @@
           "requiredPoints": 390,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 1
+              "type": "diamonds",
+              "count": 11
             }
           ]
         },
@@ -38826,8 +38820,8 @@
           "requiredPoints": 410,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 11
+              "type": "ruler",
+              "count": 1
             }
           ]
         },
@@ -38836,8 +38830,8 @@
           "requiredPoints": 440,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 1
+              "type": "coins",
+              "count": 75
             }
           ]
         },
@@ -38846,8 +38840,8 @@
           "requiredPoints": 470,
           "rewards": [
             {
-              "type": "coins",
-              "count": 75
+              "type": "wand",
+              "count": 1
             }
           ]
         },
@@ -38856,8 +38850,8 @@
           "requiredPoints": 500,
           "rewards": [
             {
-              "type": "wand",
-              "count": 1
+              "type": "coins",
+              "count": 75
             }
           ]
         },
@@ -38866,8 +38860,8 @@
           "requiredPoints": 530,
           "rewards": [
             {
-              "type": "coins",
-              "count": 75
+              "type": "diamonds",
+              "count": 13
             }
           ]
         },
@@ -38876,8 +38870,8 @@
           "requiredPoints": 560,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 13
+              "type": "coins",
+              "count": 85
             }
           ]
         },
@@ -38886,8 +38880,8 @@
           "requiredPoints": 590,
           "rewards": [
             {
-              "type": "coins",
-              "count": 85
+              "type": "eraser",
+              "count": 2
             }
           ]
         },
@@ -38896,8 +38890,8 @@
           "requiredPoints": 620,
           "rewards": [
             {
-              "type": "eraser",
-              "count": 2
+              "type": "coins",
+              "count": 85
             }
           ]
         },
@@ -38906,8 +38900,8 @@
           "requiredPoints": 660,
           "rewards": [
             {
-              "type": "coins",
-              "count": 85
+              "type": "ruler",
+              "count": 2
             }
           ]
         },
@@ -38916,8 +38910,8 @@
           "requiredPoints": 700,
           "rewards": [
             {
-              "type": "ruler",
-              "count": 2
+              "type": "diamonds",
+              "count": 15
             }
           ]
         },
@@ -38926,8 +38920,8 @@
           "requiredPoints": 740,
           "rewards": [
             {
-              "type": "diamonds",
-              "count": 15
+              "type": "wand",
+              "count": 2
             }
           ]
         },
@@ -38936,8 +38930,8 @@
           "requiredPoints": 780,
           "rewards": [
             {
-              "type": "wand",
-              "count": 2
+              "type": "coins",
+              "count": 95
             }
           ]
         },
@@ -38946,8 +38940,8 @@
           "requiredPoints": 820,
           "rewards": [
             {
-              "type": "coins",
-              "count": 95
+              "type": "bulb",
+              "count": 2
             }
           ]
         },
@@ -38956,23 +38950,13 @@
           "requiredPoints": 870,
           "rewards": [
             {
-              "type": "bulb",
-              "count": 2
-            }
-          ]
-        },
-        {
-          "level": 30,
-          "requiredPoints": 1570,
-          "rewards": [
-            {
               "type": "coins",
               "count": 95
             }
           ]
         },
         {
-          "level": 31,
+          "level": 30,
           "requiredPoints": 0,
           "rewards": [
             {
