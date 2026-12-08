@@ -784,14 +784,14 @@
     },
     "ui_daily_gift": {
       "sourceDir": "images/ui/daily_gift",
-      "digest": "3f34107574132d3d3531b5c593acb784e066f4b248b63d20974239299977f1e3",
+      "digest": "c2fce1b2ca32b37edc55133211fed16ac0bd5625c7c2ac0767894afce59c67e6",
       "outputs": [
-        "images/atlases/ui/ui_daily_gift_3f341075.png",
-        "images/atlases/ui/ui_daily_gift_3f341075.webp",
-        "images/atlases/ui/ui_daily_gift_3f341075.json",
-        "images/atlases/ui/ui_daily_gift_3f341075.webp.json"
+        "images/atlases/ui/ui_daily_gift_c2fce1b2.png",
+        "images/atlases/ui/ui_daily_gift_c2fce1b2.webp",
+        "images/atlases/ui/ui_daily_gift_c2fce1b2.json",
+        "images/atlases/ui/ui_daily_gift_c2fce1b2.webp.json"
       ],
-      "updatedAt": "2026-12-02T07:40:06.198562+00:00"
+      "updatedAt": "2026-12-08T10:25:03.351622+00:00"
     },
     "ui_loader": {
       "sourceDir": "images/ui/loader",
@@ -806,25 +806,25 @@
     },
     "ui_lobby": {
       "sourceDir": "images/ui/lobby",
-      "digest": "594658c3213c64b679da0a811845d7483723d5ba04b66bcbb5965bc147c440d0",
+      "digest": "4732aa17d58c50083c15c4a655e8f1cf7fadcefb93f1c3841128215711f6b705",
       "outputs": [
-        "images/atlases/ui/ui_lobby_594658c3.png",
-        "images/atlases/ui/ui_lobby_594658c3.webp",
-        "images/atlases/ui/ui_lobby_594658c3.json",
-        "images/atlases/ui/ui_lobby_594658c3.webp.json"
+        "images/atlases/ui/ui_lobby_4732aa17.png",
+        "images/atlases/ui/ui_lobby_4732aa17.webp",
+        "images/atlases/ui/ui_lobby_4732aa17.json",
+        "images/atlases/ui/ui_lobby_4732aa17.webp.json"
       ],
-      "updatedAt": "2026-12-07T15:23:13.868962+00:00"
+      "updatedAt": "2026-12-08T10:25:18.833814+00:00"
     },
     "ui_panel": {
       "sourceDir": "images/ui/panel",
-      "digest": "04feaf64d07dfe50e15c993a3c0ec1535e35b34a95525a5d5fd652c7b4be6722",
+      "digest": "e4d976d835586f74820da08974051da4e1fcdc3d087b5fbb284de58cdf9bf206",
       "outputs": [
-        "images/atlases/ui/ui_panel_04feaf64.png",
-        "images/atlases/ui/ui_panel_04feaf64.webp",
-        "images/atlases/ui/ui_panel_04feaf64.json",
-        "images/atlases/ui/ui_panel_04feaf64.webp.json"
+        "images/atlases/ui/ui_panel_e4d976d8.png",
+        "images/atlases/ui/ui_panel_e4d976d8.webp",
+        "images/atlases/ui/ui_panel_e4d976d8.json",
+        "images/atlases/ui/ui_panel_e4d976d8.webp.json"
       ],
-      "updatedAt": "2026-12-02T07:40:24.508632+00:00"
+      "updatedAt": "2026-12-08T10:25:36.067436+00:00"
     },
     "ui_preloader": {
       "sourceDir": "images/ui/preloader",
@@ -839,25 +839,25 @@
     },
     "ui_relations": {
       "sourceDir": "images/ui/relations",
-      "digest": "7298716ba742247a92ffaeae1396ca205c3b14000d014420a018cb52e001b203",
+      "digest": "b26fec653f9f5336c131f5f8f6e33f2c164451ecc727dcaf0a72dd211640ddc2",
       "outputs": [
-        "images/atlases/ui/ui_relations_7298716b.png",
-        "images/atlases/ui/ui_relations_7298716b.webp",
-        "images/atlases/ui/ui_relations_7298716b.json",
-        "images/atlases/ui/ui_relations_7298716b.webp.json"
+        "images/atlases/ui/ui_relations_b26fec65.png",
+        "images/atlases/ui/ui_relations_b26fec65.webp",
+        "images/atlases/ui/ui_relations_b26fec65.json",
+        "images/atlases/ui/ui_relations_b26fec65.webp.json"
       ],
-      "updatedAt": "2026-12-07T20:59:54.928375+00:00"
+      "updatedAt": "2026-12-08T10:02:01.633301+00:00"
     },
     "ui_resources": {
       "sourceDir": "images/ui/resources",
-      "digest": "852b36bc7559656468f08058133344ea65f6b9e61b591dd197a934f1faf48f9b",
+      "digest": "7400ccf78fb5e1e5e92cc140a1d29b996ce2436017530607256b12a72159257f",
       "outputs": [
-        "images/atlases/ui/ui_resources_852b36bc.png",
-        "images/atlases/ui/ui_resources_852b36bc.webp",
-        "images/atlases/ui/ui_resources_852b36bc.json",
-        "images/atlases/ui/ui_resources_852b36bc.webp.json"
+        "images/atlases/ui/ui_resources_7400ccf7.png",
+        "images/atlases/ui/ui_resources_7400ccf7.webp",
+        "images/atlases/ui/ui_resources_7400ccf7.json",
+        "images/atlases/ui/ui_resources_7400ccf7.webp.json"
       ],
-      "updatedAt": "2026-12-01T23:05:39.714744+00:00"
+      "updatedAt": "2026-12-08T10:02:16.315642+00:00"
     },
     "ui_room_preview": {
       "sourceDir": "images/ui/room_preview",

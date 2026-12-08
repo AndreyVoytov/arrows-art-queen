@@ -1162,7 +1162,7 @@
     },
     "superbooster_active": {
       "frame": {
-        "x": 1217,
+        "x": 1099,
         "y": 911,
         "w": 144,
         "h": 109
@@ -1225,7 +1225,7 @@
         "x": 1363,
         "y": 911,
         "w": 131,
-        "h": 108
+        "h": 104
       },
       "rotated": false,
       "trimmed": false,
@@ -1233,19 +1233,19 @@
         "x": 0,
         "y": 0,
         "w": 131,
-        "h": 108
+        "h": 104
       },
       "sourceSize": {
         "w": 131,
-        "h": 108
+        "h": 104
       }
     },
     "superbooster_inactive_frame": {
       "frame": {
-        "x": 1099,
+        "x": 1245,
         "y": 911,
         "w": 116,
-        "h": 111
+        "h": 108
       },
       "rotated": false,
       "trimmed": false,
@@ -1253,11 +1253,11 @@
         "x": 0,
         "y": 0,
         "w": 116,
-        "h": 111
+        "h": 108
       },
       "sourceSize": {
         "w": 116,
-        "h": 111
+        "h": 108
       }
     },
     "superbooster_progress": {
@@ -1444,7 +1444,7 @@
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "ui_panel_04feaf64.png",
+    "image": "ui_panel_e4d976d8.png",
     "format": "RGBA8888",
     "size": {
       "w": 2048,

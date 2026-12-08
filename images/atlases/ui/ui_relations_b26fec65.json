@@ -1,49 +1,9 @@
 {
   "frames": {
-    "almanac": {
-      "frame": {
-        "x": 1810,
-        "y": 642,
-        "w": 208,
-        "h": 208
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 208,
-        "h": 208
-      },
-      "sourceSize": {
-        "w": 208,
-        "h": 208
-      }
-    },
-    "amber": {
-      "frame": {
-        "x": 1600,
-        "y": 642,
-        "w": 208,
-        "h": 208
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 208,
-        "h": 208
-      },
-      "sourceSize": {
-        "w": 208,
-        "h": 208
-      }
-    },
     "char_award_check": {
       "frame": {
-        "x": 1036,
-        "y": 1144,
+        "x": 1758,
+        "y": 943,
         "w": 103,
         "h": 91
       },
@@ -102,8 +62,8 @@
     },
     "char_exp_bg": {
       "frame": {
-        "x": 1811,
-        "y": 1144,
+        "x": 488,
+        "y": 1087,
         "w": 202,
         "h": 63
       },
@@ -122,8 +82,8 @@
     },
     "char_exp_progress": {
       "frame": {
-        "x": 231,
-        "y": 1268,
+        "x": 972,
+        "y": 1087,
         "w": 191,
         "h": 33
       },
@@ -142,8 +102,8 @@
     },
     "char_panel_bg_middle": {
       "frame": {
-        "x": 554,
-        "y": 1268,
+        "x": 1295,
+        "y": 1087,
         "w": 720,
         "h": 6
       },
@@ -162,8 +122,8 @@
     },
     "char_vertical_progress": {
       "frame": {
-        "x": 489,
-        "y": 1268,
+        "x": 1230,
+        "y": 1087,
         "w": 63,
         "h": 26
       },
@@ -182,8 +142,8 @@
     },
     "char_vertical_progress_bg": {
       "frame": {
-        "x": 424,
-        "y": 1268,
+        "x": 1165,
+        "y": 1087,
         "w": 63,
         "h": 26
       },
@@ -222,8 +182,8 @@
     },
     "character_reward_bg": {
       "frame": {
-        "x": 513,
-        "y": 943,
+        "x": 1273,
+        "y": 642,
         "w": 444,
         "h": 175
       },
@@ -242,8 +202,8 @@
     },
     "check_small": {
       "frame": {
-        "x": 131,
-        "y": 1268,
+        "x": 872,
+        "y": 1087,
         "w": 52,
         "h": 52
       },
@@ -262,8 +222,8 @@
     },
     "close_button_big": {
       "frame": {
-        "x": 70,
-        "y": 1268,
+        "x": 811,
+        "y": 1087,
         "w": 59,
         "h": 59
       },
@@ -282,8 +242,8 @@
     },
     "favorite_mark": {
       "frame": {
-        "x": 0,
-        "y": 1268,
+        "x": 692,
+        "y": 1087,
         "w": 68,
         "h": 62
       },
@@ -302,8 +262,8 @@
     },
     "gift_button": {
       "frame": {
-        "x": 1632,
-        "y": 1144,
+        "x": 309,
+        "y": 1087,
         "w": 177,
         "h": 72
       },
@@ -322,8 +282,8 @@
     },
     "gift_button_inactive": {
       "frame": {
-        "x": 1453,
-        "y": 1144,
+        "x": 130,
+        "y": 1087,
         "w": 177,
         "h": 72
       },
@@ -342,8 +302,8 @@
     },
     "gift_counter_bg": {
       "frame": {
-        "x": 185,
-        "y": 1268,
+        "x": 926,
+        "y": 1087,
         "w": 44,
         "h": 43
       },
@@ -382,8 +342,8 @@
     },
     "gift_shop_big": {
       "frame": {
-        "x": 959,
-        "y": 943,
+        "x": 1719,
+        "y": 642,
         "w": 164,
         "h": 175
       },
@@ -402,8 +362,8 @@
     },
     "gift_shop_icon": {
       "frame": {
-        "x": 939,
-        "y": 1144,
+        "x": 1661,
+        "y": 943,
         "w": 95,
         "h": 101
       },
@@ -422,8 +382,8 @@
     },
     "gift_shop_icon_2": {
       "frame": {
-        "x": 842,
-        "y": 1144,
+        "x": 1564,
+        "y": 943,
         "w": 95,
         "h": 101
       },
@@ -442,8 +402,8 @@
     },
     "gift_shop_inactive_panel": {
       "frame": {
-        "x": 191,
-        "y": 943,
+        "x": 951,
+        "y": 642,
         "w": 162,
         "h": 186
       },
@@ -462,8 +422,8 @@
     },
     "gift_shop_panel": {
       "frame": {
-        "x": 355,
-        "y": 943,
+        "x": 1115,
+        "y": 642,
         "w": 156,
         "h": 183
       },
@@ -482,8 +442,8 @@
     },
     "gift_slot": {
       "frame": {
-        "x": 0,
-        "y": 1144,
+        "x": 722,
+        "y": 943,
         "w": 118,
         "h": 122
       },
@@ -502,8 +462,8 @@
     },
     "gift_slot_selected": {
       "frame": {
-        "x": 1847,
-        "y": 943,
+        "x": 1885,
+        "y": 642,
         "w": 142,
         "h": 142
       },
@@ -542,7 +502,7 @@
     },
     "gifts_bar_bottom": {
       "frame": {
-        "x": 1125,
+        "x": 0,
         "y": 943,
         "w": 720,
         "h": 142
@@ -562,8 +522,8 @@
     },
     "level_bg": {
       "frame": {
-        "x": 1232,
-        "y": 1144,
+        "x": 1954,
+        "y": 943,
         "w": 89,
         "h": 83
       },
@@ -582,8 +542,8 @@
     },
     "level_bg_inactive": {
       "frame": {
-        "x": 1141,
-        "y": 1144,
+        "x": 1863,
+        "y": 943,
         "w": 89,
         "h": 83
       },
@@ -602,8 +562,8 @@
     },
     "lock_small": {
       "frame": {
-        "x": 1991,
-        "y": 943,
+        "x": 762,
+        "y": 1087,
         "w": 47,
         "h": 61
       },
@@ -622,8 +582,8 @@
     },
     "locked_portrait": {
       "frame": {
-        "x": 0,
-        "y": 943,
+        "x": 760,
+        "y": 642,
         "w": 189,
         "h": 199
       },
@@ -638,72 +598,12 @@
       "sourceSize": {
         "w": 189,
         "h": 199
-      }
-    },
-    "quill": {
-      "frame": {
-        "x": 1390,
-        "y": 642,
-        "w": 208,
-        "h": 208
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 208,
-        "h": 208
-      },
-      "sourceSize": {
-        "w": 208,
-        "h": 208
-      }
-    },
-    "roses": {
-      "frame": {
-        "x": 1180,
-        "y": 642,
-        "w": 208,
-        "h": 208
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 208,
-        "h": 208
-      },
-      "sourceSize": {
-        "w": 208,
-        "h": 208
-      }
-    },
-    "silk": {
-      "frame": {
-        "x": 970,
-        "y": 642,
-        "w": 208,
-        "h": 208
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 208,
-        "h": 208
-      },
-      "sourceSize": {
-        "w": 208,
-        "h": 208
       }
     },
     "to_character_button": {
       "frame": {
-        "x": 1323,
-        "y": 1144,
+        "x": 0,
+        "y": 1087,
         "w": 128,
         "h": 79
       },
@@ -722,8 +622,8 @@
     },
     "top_panel": {
       "frame": {
-        "x": 120,
-        "y": 1144,
+        "x": 842,
+        "y": 943,
         "w": 720,
         "h": 120
       },
@@ -738,37 +638,17 @@
       "sourceSize": {
         "w": 720,
         "h": 120
-      }
-    },
-    "truffles": {
-      "frame": {
-        "x": 760,
-        "y": 642,
-        "w": 208,
-        "h": 208
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 208,
-        "h": 208
-      },
-      "sourceSize": {
-        "w": 208,
-        "h": 208
       }
     }
   },
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "ui_relations_7298716b.webp",
+    "image": "ui_relations_b26fec65.png",
     "format": "RGBA8888",
     "size": {
       "w": 2048,
-      "h": 1330
+      "h": 1166
     },
     "scale": "1",
     "sourceDir": "images/ui/relations"

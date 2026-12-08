@@ -35507,13 +35507,13 @@
     "rooms_room9-repair": "_123d527c",
     "rooms_room9-surfaces": "_aa4c05ce",
     "ui_choice": "_dfe12ef0",
-    "ui_daily_gift": "_3f341075",
+    "ui_daily_gift": "_c2fce1b2",
     "ui_loader": "_1871ca6c",
-    "ui_lobby": "_594658c3",
-    "ui_panel": "_04feaf64",
+    "ui_lobby": "_4732aa17",
+    "ui_panel": "_e4d976d8",
     "ui_preloader": "_a63d802d",
-    "ui_relations": "_7298716b",
-    "ui_resources": "_852b36bc",
+    "ui_relations": "_b26fec65",
+    "ui_resources": "_7400ccf7",
     "ui_room_preview": "_4192f404",
     "ui_shop": "_b4044c05"
   },
@@ -37738,1350 +37738,1256 @@
       "duration": 120
     }
   ],
-  "inventory": {
-    "items": [
-      {
-        "key": "court_roses",
-        "image": {
-          "atlasKey": "ui_relations",
-          "frame": "roses"
+  "relationships": [
+    {
+      "key": "advisor",
+      "levels": [
+        {
+          "level": 1,
+          "requiredPoints": 36
         },
-        "points": 8,
-        "favoritePoints": 10,
-        "shop": {
-          "coins": {
-            "stock": 6,
-            "price": 40
-          },
-          "diamonds": {
-            "stock": 3,
-            "price": 10
-          },
-          "free": {
-            "stock": 1
-          }
-        }
-      },
-      {
-        "key": "court_truffles",
-        "image": {
-          "atlasKey": "ui_relations",
-          "frame": "truffles"
+        {
+          "level": 2,
+          "requiredPoints": 40,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 30
+            }
+          ]
         },
-        "points": 10,
-        "favoritePoints": 12,
-        "shop": {
-          "coins": {
-            "stock": 6,
-            "price": 48
-          },
-          "diamonds": {
-            "stock": 3,
-            "price": 12
-          },
-          "free": {
-            "stock": 1
-          }
-        }
-      },
-      {
-        "key": "court_quill",
-        "image": {
-          "atlasKey": "ui_relations",
-          "frame": "quill"
+        {
+          "level": 3,
+          "requiredPoints": 50,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
         },
-        "points": 10,
-        "favoritePoints": 12,
-        "shop": {
-          "coins": {
-            "stock": 6,
-            "price": 48
-          },
-          "diamonds": {
-            "stock": 3,
-            "price": 12
-          },
-          "free": {
-            "stock": 1
-          }
-        }
-      },
-      {
-        "key": "court_almanac",
-        "image": {
-          "atlasKey": "ui_relations",
-          "frame": "almanac"
+        {
+          "level": 4,
+          "requiredPoints": 60,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 30
+            }
+          ]
         },
-        "points": 12,
-        "favoritePoints": 14,
-        "shop": {
-          "coins": {
-            "stock": 6,
-            "price": 60
-          },
-          "diamonds": {
-            "stock": 3,
-            "price": 15
-          },
-          "free": {
-            "stock": 1
-          }
+        {
+          "level": 5,
+          "requiredPoints": 70,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "requiredPoints": 80,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "requiredPoints": 90,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "requiredPoints": 100,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "requiredPoints": 110,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "requiredPoints": 120,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "requiredPoints": 130,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "requiredPoints": 140,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 50
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "requiredPoints": 150,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "requiredPoints": 160,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 50
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "requiredPoints": 170,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "requiredPoints": 180,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "level": 17,
+          "requiredPoints": 190,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 18,
+          "requiredPoints": 200,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "level": 19,
+          "requiredPoints": 210,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 20,
+          "requiredPoints": 230,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "level": 21,
+          "requiredPoints": 250,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "level": 22,
+          "requiredPoints": 270,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "level": 23,
+          "requiredPoints": 290,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 24,
+          "requiredPoints": 310,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "level": 25,
+          "requiredPoints": 330,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 26,
+          "requiredPoints": 350,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "level": 27,
+          "requiredPoints": 370,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 28,
+          "requiredPoints": 390,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "level": 29,
+          "requiredPoints": 410,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 30,
+          "requiredPoints": 740,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "level": 31,
+          "requiredPoints": 0,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 20
+            }
+          ]
         }
-      }
-    ]
-  },
-  "relationships": {
-    "characters": [
-      {
-        "key": "advisor",
-        "levels": [
-          {
-            "level": 1,
-            "requiredPoints": 36
-          },
-          {
-            "level": 2,
-            "requiredPoints": 40,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 30
-              }
-            ]
-          },
-          {
-            "level": 3,
-            "requiredPoints": 50,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 4,
-            "requiredPoints": 60,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 30
-              }
-            ]
-          },
-          {
-            "level": 5,
-            "requiredPoints": 70,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 6,
-            "requiredPoints": 80,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 4
-              }
-            ]
-          },
-          {
-            "level": 7,
-            "requiredPoints": 90,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 8,
-            "requiredPoints": 100,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 40
-              }
-            ]
-          },
-          {
-            "level": 9,
-            "requiredPoints": 110,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 10,
-            "requiredPoints": 120,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 40
-              }
-            ]
-          },
-          {
-            "level": 11,
-            "requiredPoints": 130,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 6
-              }
-            ]
-          },
-          {
-            "level": 12,
-            "requiredPoints": 140,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 50
-              }
-            ]
-          },
-          {
-            "level": 13,
-            "requiredPoints": 150,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 14,
-            "requiredPoints": 160,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 50
-              }
-            ]
-          },
-          {
-            "level": 15,
-            "requiredPoints": 170,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 16,
-            "requiredPoints": 180,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 8
-              }
-            ]
-          },
-          {
-            "level": 17,
-            "requiredPoints": 190,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 18,
-            "requiredPoints": 200,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 60
-              }
-            ]
-          },
-          {
-            "level": 19,
-            "requiredPoints": 210,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 20,
-            "requiredPoints": 230,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 60
-              }
-            ]
-          },
-          {
-            "level": 21,
-            "requiredPoints": 250,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 10
-              }
-            ]
-          },
-          {
-            "level": 22,
-            "requiredPoints": 270,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 70
-              }
-            ]
-          },
-          {
-            "level": 23,
-            "requiredPoints": 290,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 24,
-            "requiredPoints": 310,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 70
-              }
-            ]
-          },
-          {
-            "level": 25,
-            "requiredPoints": 330,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 26,
-            "requiredPoints": 350,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 12
-              }
-            ]
-          },
-          {
-            "level": 27,
-            "requiredPoints": 370,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 28,
-            "requiredPoints": 390,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 80
-              }
-            ]
-          },
-          {
-            "level": 29,
-            "requiredPoints": 410,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 30,
-            "requiredPoints": 740,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 80
-              }
-            ]
-          },
-          {
-            "level": 31,
-            "requiredPoints": 0,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 20
-              }
-            ]
-          }
-        ],
-        "favoriteItem": "court_almanac",
-        "requiredRoom": "room1"
-      },
-      {
-        "key": "commander",
-        "levels": [
-          {
-            "level": 1,
-            "requiredPoints": 50
-          },
-          {
-            "level": 2,
-            "requiredPoints": 60,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 35
-              }
-            ]
-          },
-          {
-            "level": 3,
-            "requiredPoints": 70,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 4,
-            "requiredPoints": 80,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 35
-              }
-            ]
-          },
-          {
-            "level": 5,
-            "requiredPoints": 90,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 6,
-            "requiredPoints": 100,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 5
-              }
-            ]
-          },
-          {
-            "level": 7,
-            "requiredPoints": 110,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 8,
-            "requiredPoints": 120,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 45
-              }
-            ]
-          },
-          {
-            "level": 9,
-            "requiredPoints": 130,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 10,
-            "requiredPoints": 140,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 45
-              }
-            ]
-          },
-          {
-            "level": 11,
-            "requiredPoints": 150,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 7
-              }
-            ]
-          },
-          {
-            "level": 12,
-            "requiredPoints": 160,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 55
-              }
-            ]
-          },
-          {
-            "level": 13,
-            "requiredPoints": 170,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 14,
-            "requiredPoints": 180,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 55
-              }
-            ]
-          },
-          {
-            "level": 15,
-            "requiredPoints": 190,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 16,
-            "requiredPoints": 200,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 9
-              }
-            ]
-          },
-          {
-            "level": 17,
-            "requiredPoints": 210,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 18,
-            "requiredPoints": 230,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 65
-              }
-            ]
-          },
-          {
-            "level": 19,
-            "requiredPoints": 250,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 20,
-            "requiredPoints": 270,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 65
-              }
-            ]
-          },
-          {
-            "level": 21,
-            "requiredPoints": 290,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 11
-              }
-            ]
-          },
-          {
-            "level": 22,
-            "requiredPoints": 310,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 75
-              }
-            ]
-          },
-          {
-            "level": 23,
-            "requiredPoints": 330,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 24,
-            "requiredPoints": 350,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 75
-              }
-            ]
-          },
-          {
-            "level": 25,
-            "requiredPoints": 370,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 26,
-            "requiredPoints": 390,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 13
-              }
-            ]
-          },
-          {
-            "level": 27,
-            "requiredPoints": 410,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 28,
-            "requiredPoints": 440,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 85
-              }
-            ]
-          },
-          {
-            "level": 29,
-            "requiredPoints": 470,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 30,
-            "requiredPoints": 850,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 85
-              }
-            ]
-          },
-          {
-            "level": 31,
-            "requiredPoints": 0,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 21
-              }
-            ]
-          }
-        ],
-        "favoriteItem": "court_quill",
-        "requiredRoom": "room1"
-      },
-      {
-        "key": "healer",
-        "levels": [
-          {
-            "level": 1,
-            "requiredPoints": 80
-          },
-          {
-            "level": 2,
-            "requiredPoints": 90,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 40
-              }
-            ]
-          },
-          {
-            "level": 3,
-            "requiredPoints": 100,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 4,
-            "requiredPoints": 110,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 40
-              }
-            ]
-          },
-          {
-            "level": 5,
-            "requiredPoints": 120,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 6,
-            "requiredPoints": 130,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 6
-              }
-            ]
-          },
-          {
-            "level": 7,
-            "requiredPoints": 140,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 8,
-            "requiredPoints": 150,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 50
-              }
-            ]
-          },
-          {
-            "level": 9,
-            "requiredPoints": 160,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 10,
-            "requiredPoints": 170,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 50
-              }
-            ]
-          },
-          {
-            "level": 11,
-            "requiredPoints": 180,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 8
-              }
-            ]
-          },
-          {
-            "level": 12,
-            "requiredPoints": 190,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 60
-              }
-            ]
-          },
-          {
-            "level": 13,
-            "requiredPoints": 200,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 14,
-            "requiredPoints": 210,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 60
-              }
-            ]
-          },
-          {
-            "level": 15,
-            "requiredPoints": 230,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 16,
-            "requiredPoints": 250,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 10
-              }
-            ]
-          },
-          {
-            "level": 17,
-            "requiredPoints": 270,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 18,
-            "requiredPoints": 290,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 70
-              }
-            ]
-          },
-          {
-            "level": 19,
-            "requiredPoints": 310,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 20,
-            "requiredPoints": 330,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 70
-              }
-            ]
-          },
-          {
-            "level": 21,
-            "requiredPoints": 350,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 12
-              }
-            ]
-          },
-          {
-            "level": 22,
-            "requiredPoints": 370,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 80
-              }
-            ]
-          },
-          {
-            "level": 23,
-            "requiredPoints": 390,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 24,
-            "requiredPoints": 410,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 80
-              }
-            ]
-          },
-          {
-            "level": 25,
-            "requiredPoints": 440,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 26,
-            "requiredPoints": 470,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 14
-              }
-            ]
-          },
-          {
-            "level": 27,
-            "requiredPoints": 500,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 28,
-            "requiredPoints": 530,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 90
-              }
-            ]
-          },
-          {
-            "level": 29,
-            "requiredPoints": 560,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 30,
-            "requiredPoints": 1010,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 90
-              }
-            ]
-          },
-          {
-            "level": 31,
-            "requiredPoints": 0,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 22
-              }
-            ]
-          }
-        ],
-        "favoriteItem": "court_roses",
-        "requiredRoom": "room2",
-        "requiredCharacter": "commander",
-        "requiredCharacterLevel": 5
-      },
-      {
-        "key": "cook",
-        "levels": [
-          {
-            "level": 1,
-            "requiredPoints": 160
-          },
-          {
-            "level": 2,
-            "requiredPoints": 170,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 45
-              }
-            ]
-          },
-          {
-            "level": 3,
-            "requiredPoints": 180,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 4,
-            "requiredPoints": 190,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 45
-              }
-            ]
-          },
-          {
-            "level": 5,
-            "requiredPoints": 200,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 6,
-            "requiredPoints": 210,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 7
-              }
-            ]
-          },
-          {
-            "level": 7,
-            "requiredPoints": 230,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 8,
-            "requiredPoints": 250,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 55
-              }
-            ]
-          },
-          {
-            "level": 9,
-            "requiredPoints": 270,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 10,
-            "requiredPoints": 290,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 55
-              }
-            ]
-          },
-          {
-            "level": 11,
-            "requiredPoints": 310,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 9
-              }
-            ]
-          },
-          {
-            "level": 12,
-            "requiredPoints": 330,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 65
-              }
-            ]
-          },
-          {
-            "level": 13,
-            "requiredPoints": 350,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 14,
-            "requiredPoints": 370,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 65
-              }
-            ]
-          },
-          {
-            "level": 15,
-            "requiredPoints": 390,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 16,
-            "requiredPoints": 410,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 11
-              }
-            ]
-          },
-          {
-            "level": 17,
-            "requiredPoints": 440,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 18,
-            "requiredPoints": 470,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 75
-              }
-            ]
-          },
-          {
-            "level": 19,
-            "requiredPoints": 500,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 1
-              }
-            ]
-          },
-          {
-            "level": 20,
-            "requiredPoints": 530,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 75
-              }
-            ]
-          },
-          {
-            "level": 21,
-            "requiredPoints": 560,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 13
-              }
-            ]
-          },
-          {
-            "level": 22,
-            "requiredPoints": 590,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 85
-              }
-            ]
-          },
-          {
-            "level": 23,
-            "requiredPoints": 620,
-            "rewards": [
-              {
-                "type": "eraser",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 24,
-            "requiredPoints": 660,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 85
-              }
-            ]
-          },
-          {
-            "level": 25,
-            "requiredPoints": 700,
-            "rewards": [
-              {
-                "type": "ruler",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 26,
-            "requiredPoints": 740,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 15
-              }
-            ]
-          },
-          {
-            "level": 27,
-            "requiredPoints": 780,
-            "rewards": [
-              {
-                "type": "wand",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 28,
-            "requiredPoints": 820,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 95
-              }
-            ]
-          },
-          {
-            "level": 29,
-            "requiredPoints": 870,
-            "rewards": [
-              {
-                "type": "bulb",
-                "count": 2
-              }
-            ]
-          },
-          {
-            "level": 30,
-            "requiredPoints": 1570,
-            "rewards": [
-              {
-                "type": "coins",
-                "count": 95
-              }
-            ]
-          },
-          {
-            "level": 31,
-            "requiredPoints": 0,
-            "rewards": [
-              {
-                "type": "diamonds",
-                "count": 23
-              }
-            ]
-          }
-        ],
-        "favoriteItem": "court_truffles",
-        "requiredRoom": "room3",
-        "requiredCharacter": "advisor",
-        "requiredCharacterLevel": 10
-      }
-    ]
-  },
+      ],
+      "favoriteItem": "court_almanac",
+      "requiredRoom": "room1"
+    },
+    {
+      "key": "commander",
+      "levels": [
+        {
+          "level": 1,
+          "requiredPoints": 50
+        },
+        {
+          "level": 2,
+          "requiredPoints": 60,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "requiredPoints": 70,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "requiredPoints": 80,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "requiredPoints": 90,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "requiredPoints": 100,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "requiredPoints": 110,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "requiredPoints": 120,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "requiredPoints": 130,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "requiredPoints": 140,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "requiredPoints": 150,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "requiredPoints": 160,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 55
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "requiredPoints": 170,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "requiredPoints": 180,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 55
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "requiredPoints": 190,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "requiredPoints": 200,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 17,
+          "requiredPoints": 210,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 18,
+          "requiredPoints": 230,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 65
+            }
+          ]
+        },
+        {
+          "level": 19,
+          "requiredPoints": 250,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 20,
+          "requiredPoints": 270,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 65
+            }
+          ]
+        },
+        {
+          "level": 21,
+          "requiredPoints": 290,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 11
+            }
+          ]
+        },
+        {
+          "level": 22,
+          "requiredPoints": 310,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "level": 23,
+          "requiredPoints": 330,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 24,
+          "requiredPoints": 350,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "level": 25,
+          "requiredPoints": 370,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 26,
+          "requiredPoints": 390,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "level": 27,
+          "requiredPoints": 410,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 28,
+          "requiredPoints": 440,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 85
+            }
+          ]
+        },
+        {
+          "level": 29,
+          "requiredPoints": 470,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 30,
+          "requiredPoints": 850,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 85
+            }
+          ]
+        },
+        {
+          "level": 31,
+          "requiredPoints": 0,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 21
+            }
+          ]
+        }
+      ],
+      "favoriteItem": "court_quill",
+      "requiredRoom": "room1"
+    },
+    {
+      "key": "healer",
+      "levels": [
+        {
+          "level": 1,
+          "requiredPoints": 80
+        },
+        {
+          "level": 2,
+          "requiredPoints": 90,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "requiredPoints": 100,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "requiredPoints": 110,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "requiredPoints": 120,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "requiredPoints": 130,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "requiredPoints": 140,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "requiredPoints": 150,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 50
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "requiredPoints": 160,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "requiredPoints": 170,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 50
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "requiredPoints": 180,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "requiredPoints": 190,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "requiredPoints": 200,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "requiredPoints": 210,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "requiredPoints": 230,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "requiredPoints": 250,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "level": 17,
+          "requiredPoints": 270,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 18,
+          "requiredPoints": 290,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "level": 19,
+          "requiredPoints": 310,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 20,
+          "requiredPoints": 330,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "level": 21,
+          "requiredPoints": 350,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "level": 22,
+          "requiredPoints": 370,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "level": 23,
+          "requiredPoints": 390,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 24,
+          "requiredPoints": 410,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "level": 25,
+          "requiredPoints": 440,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 26,
+          "requiredPoints": 470,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "level": 27,
+          "requiredPoints": 500,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 28,
+          "requiredPoints": 530,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 90
+            }
+          ]
+        },
+        {
+          "level": 29,
+          "requiredPoints": 560,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 30,
+          "requiredPoints": 1010,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 90
+            }
+          ]
+        },
+        {
+          "level": 31,
+          "requiredPoints": 0,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 22
+            }
+          ]
+        }
+      ],
+      "favoriteItem": "court_roses",
+      "requiredRoom": "room2",
+      "requiredCharacter": "commander",
+      "requiredCharacterLevel": 5
+    },
+    {
+      "key": "cook",
+      "levels": [
+        {
+          "level": 1,
+          "requiredPoints": 160
+        },
+        {
+          "level": 2,
+          "requiredPoints": 170,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "requiredPoints": 180,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "requiredPoints": 190,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "requiredPoints": 200,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "requiredPoints": 210,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "requiredPoints": 230,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "requiredPoints": 250,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 55
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "requiredPoints": 270,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "requiredPoints": 290,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 55
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "requiredPoints": 310,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "requiredPoints": 330,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 65
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "requiredPoints": 350,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "requiredPoints": 370,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 65
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "requiredPoints": 390,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "requiredPoints": 410,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 11
+            }
+          ]
+        },
+        {
+          "level": 17,
+          "requiredPoints": 440,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 18,
+          "requiredPoints": 470,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "level": 19,
+          "requiredPoints": 500,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 20,
+          "requiredPoints": 530,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "level": 21,
+          "requiredPoints": 560,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "level": 22,
+          "requiredPoints": 590,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 85
+            }
+          ]
+        },
+        {
+          "level": 23,
+          "requiredPoints": 620,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 24,
+          "requiredPoints": 660,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 85
+            }
+          ]
+        },
+        {
+          "level": 25,
+          "requiredPoints": 700,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 26,
+          "requiredPoints": 740,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "level": 27,
+          "requiredPoints": 780,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 28,
+          "requiredPoints": 820,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 95
+            }
+          ]
+        },
+        {
+          "level": 29,
+          "requiredPoints": 870,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 30,
+          "requiredPoints": 1570,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 95
+            }
+          ]
+        },
+        {
+          "level": 31,
+          "requiredPoints": 0,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 23
+            }
+          ]
+        }
+      ],
+      "favoriteItem": "court_truffles",
+      "requiredRoom": "room3",
+      "requiredCharacter": "advisor",
+      "requiredCharacterLevel": 10
+    }
+  ],
   "decisions": [
     {
       "key": "room1_choice1",
@@ -39093,6 +38999,8 @@
         "atlasKey": "dialog_decor_room1",
         "frame": "room1_choice1"
       },
+      "char_key": "queen",
+      "char_state": "queen_thinking",
       "conditions": [
         {
           "trigger_type": "on_room_enter",
@@ -39132,6 +39040,8 @@
         "atlasKey": "dialog_decor_room1",
         "frame": "room1_choice2"
       },
+      "char_key": "queen",
+      "char_state": "queen_thinking",
       "conditions": [
         {
           "trigger_type": "after_action",
@@ -39171,6 +39081,8 @@
         "atlasKey": "dialog_decor_room1",
         "frame": "room1_choice3"
       },
+      "char_key": "queen",
+      "char_state": "queen_thinking",
       "conditions": [
         {
           "trigger_type": "on_room_finished",
@@ -39199,6 +39111,96 @@
           ]
         }
       ]
+    }
+  ],
+  "gifts": [
+    {
+      "key": "court_roses",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "roses"
+      },
+      "points": 8,
+      "favoritePoints": 10,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 40
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 10
+        },
+        "free": {
+          "stock": 1
+        }
+      }
+    },
+    {
+      "key": "court_truffles",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "truffles"
+      },
+      "points": 10,
+      "favoritePoints": 12,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 48
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 12
+        },
+        "free": {
+          "stock": 1
+        }
+      }
+    },
+    {
+      "key": "court_quill",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "quill"
+      },
+      "points": 10,
+      "favoritePoints": 12,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 48
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 12
+        },
+        "free": {
+          "stock": 1
+        }
+      }
+    },
+    {
+      "key": "court_almanac",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "almanac"
+      },
+      "points": 12,
+      "favoritePoints": 14,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 60
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 15
+        },
+        "free": {
+          "stock": 1
+        }
+      }
     }
   ]
 }
