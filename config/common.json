@@ -35608,7 +35608,8 @@
     "level_of_day_from_level": 10,
     "limited_stars_by_ads_from_level": 25000,
     "limited_stars_by_ads_every_level": 1,
-    "events_from_level": 25
+    "events_from_level": 25,
+    "gift_shop_refresh_hours": 24
   },
   "sounds": [
     {
@@ -37130,6 +37131,7 @@
           "is_stroke": true
         }
       },
+      "wardrobeReward": "queen_noir",
       "id": 107,
       "atlasKey": "offer_room5_set",
       "discount": "-75%",
@@ -37138,8 +37140,7 @@
       "trigger": "on_room_start_room5",
       "global_start": -1,
       "global_end": -1,
-      "duration": 24,
-      "wardrobeReward": "queen_noir"
+      "duration": 24
     },
     {
       "key": "halloween_set",
@@ -37760,6 +37761,96 @@
       "global_start": "2026-10-22",
       "global_end": "2026-11-02",
       "duration": 120
+    }
+  ],
+  "gifts": [
+    {
+      "key": "court_roses",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "roses"
+      },
+      "points": 8,
+      "favoritePoints": 10,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 40
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 10
+        },
+        "free": {
+          "stock": 1
+        }
+      }
+    },
+    {
+      "key": "court_truffles",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "truffles"
+      },
+      "points": 10,
+      "favoritePoints": 12,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 48
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 12
+        },
+        "free": {
+          "stock": 1
+        }
+      }
+    },
+    {
+      "key": "court_quill",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "quill"
+      },
+      "points": 10,
+      "favoritePoints": 12,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 48
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 12
+        },
+        "free": {
+          "stock": 1
+        }
+      }
+    },
+    {
+      "key": "court_almanac",
+      "image": {
+        "atlasKey": "ui_resources",
+        "frame": "almanac"
+      },
+      "points": 12,
+      "favoritePoints": 14,
+      "shop": {
+        "coins": {
+          "stock": 6,
+          "price": 60
+        },
+        "diamonds": {
+          "stock": 3,
+          "price": 15
+        },
+        "free": {
+          "stock": 1
+        }
+      }
     }
   ],
   "relationships": [
@@ -39452,96 +39543,6 @@
           ]
         }
       ]
-    }
-  ],
-  "gifts": [
-    {
-      "key": "court_roses",
-      "image": {
-        "atlasKey": "ui_resources",
-        "frame": "roses"
-      },
-      "points": 8,
-      "favoritePoints": 10,
-      "shop": {
-        "coins": {
-          "stock": 6,
-          "price": 40
-        },
-        "diamonds": {
-          "stock": 3,
-          "price": 10
-        },
-        "free": {
-          "stock": 1
-        }
-      }
-    },
-    {
-      "key": "court_truffles",
-      "image": {
-        "atlasKey": "ui_resources",
-        "frame": "truffles"
-      },
-      "points": 10,
-      "favoritePoints": 12,
-      "shop": {
-        "coins": {
-          "stock": 6,
-          "price": 48
-        },
-        "diamonds": {
-          "stock": 3,
-          "price": 12
-        },
-        "free": {
-          "stock": 1
-        }
-      }
-    },
-    {
-      "key": "court_quill",
-      "image": {
-        "atlasKey": "ui_resources",
-        "frame": "quill"
-      },
-      "points": 10,
-      "favoritePoints": 12,
-      "shop": {
-        "coins": {
-          "stock": 6,
-          "price": 48
-        },
-        "diamonds": {
-          "stock": 3,
-          "price": 12
-        },
-        "free": {
-          "stock": 1
-        }
-      }
-    },
-    {
-      "key": "court_almanac",
-      "image": {
-        "atlasKey": "ui_resources",
-        "frame": "almanac"
-      },
-      "points": 12,
-      "favoritePoints": 14,
-      "shop": {
-        "coins": {
-          "stock": 6,
-          "price": 60
-        },
-        "diamonds": {
-          "stock": 3,
-          "price": 15
-        },
-        "free": {
-          "stock": 1
-        }
-      }
     }
   ],
   "wardrobe": [

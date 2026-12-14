@@ -30,8 +30,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "name_key": "room2_pay_dialogue1_loc",
-      "weight": 3
+      "weight": 3,
+      "name_key": "room2_pay_dialogue1_loc"
     },
     {
       "key": "room2_pay_dialogue2",
@@ -42,8 +42,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "name_key": "room2_pay_dialogue2_loc",
-      "weight": 3
+      "weight": 3,
+      "name_key": "room2_pay_dialogue2_loc"
     },
     {
       "key": "room2_pay_dialogue3",
@@ -54,8 +54,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "name_key": "room2_pay_dialogue3_loc",
-      "weight": 3
+      "weight": 3,
+      "name_key": "room2_pay_dialogue3_loc"
     },
     {
       "key": "room2_pay_dialogue4",
@@ -66,8 +66,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "name_key": "room2_pay_dialogue4_loc",
-      "weight": 3
+      "weight": 3,
+      "name_key": "room2_pay_dialogue4_loc"
     }
   ],
   "allMultiobjects": [],
