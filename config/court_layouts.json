@@ -128,10 +128,10 @@
         }
       },
       "gift_shop_big": {
-        "x": 561.0,
-        "y": 75.00000000000001,
-        "w": 331.41666666666663,
-        "h": 353.6458333333333,
+        "x": 587.2708333333334,
+        "y": 97.99999999999999,
+        "w": 278.875,
+        "h": 282.91666666666663,
         "art": {
           "atlasKey": "ui_relations",
           "frame": "gift_shop_big"
@@ -608,6 +608,132 @@
         "y": 1388,
         "w": 809,
         "h": 34
+      }
+    }
+  },
+  "wardrobe": {
+    "width": 720,
+    "height": 1080,
+    "parts": {
+      "fitting_room": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 720.0,
+        "h": 1080.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_room"
+        }
+      },
+      "fitting_plinth": {
+        "x": 0.0,
+        "y": 821.0,
+        "w": 720.0,
+        "h": 259.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_plinth"
+        }
+      },
+      "fitting_frame": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 720.0,
+        "h": 1080.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_frame"
+        }
+      },
+      "fitting_prev": {
+        "x": 40.0,
+        "y": 848.0,
+        "w": 58.0,
+        "h": 60.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_prev"
+        }
+      },
+      "fitting_next": {
+        "x": 621.0,
+        "y": 848.0,
+        "w": 58.0,
+        "h": 60.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_next"
+        }
+      },
+      "fitting_action": {
+        "x": 198.0,
+        "y": 947.0,
+        "w": 324.0,
+        "h": 84.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_action"
+        }
+      },
+      "wardrobe_entry": {
+        "x": 16.0,
+        "y": 21.0,
+        "w": 94.0,
+        "h": 94.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "wardrobe_entry"
+        }
+      },
+      "fitting_buy": {
+        "x": 198.0,
+        "y": 947.0,
+        "w": 324.0,
+        "h": 84.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_buy"
+        }
+      },
+      "fitting_worn": {
+        "x": 198.0,
+        "y": 947.0,
+        "w": 324.0,
+        "h": 84.0,
+        "art": {
+          "atlasKey": "ui_wardrobe",
+          "frame": "fitting_worn"
+        }
+      },
+      "title": {
+        "x": 155,
+        "y": 37,
+        "w": 410,
+        "h": 80
+      },
+      "portrait": {
+        "x": 119,
+        "y": 112,
+        "w": 482,
+        "h": 723
+      },
+      "close": {
+        "x": 643,
+        "y": 28,
+        "w": 58,
+        "h": 58
+      },
+      "outfit": {
+        "x": 120,
+        "y": 845,
+        "w": 480,
+        "h": 72
+      },
+      "action": {
+        "x": 220,
+        "y": 957,
+        "w": 280,
+        "h": 65
       }
     }
   }

@@ -1,0 +1,396 @@
+{
+  "frames": {
+    "room1_charter_chest": {
+      "frame": {
+        "x": 1610,
+        "y": 297,
+        "w": 194,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 109
+      }
+    },
+    "room1_council_screen": {
+      "frame": {
+        "x": 933,
+        "y": 0,
+        "w": 116,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 116,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 116,
+        "h": 200
+      }
+    },
+    "room1_crown_stand": {
+      "frame": {
+        "x": 1806,
+        "y": 297,
+        "w": 77,
+        "h": 97
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 77,
+        "h": 97
+      },
+      "sourceSize": {
+        "w": 77,
+        "h": 97
+      }
+    },
+    "room1_floor_candelabrum": {
+      "frame": {
+        "x": 368,
+        "y": 297,
+        "w": 66,
+        "h": 173
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 173
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 173
+      }
+    },
+    "room1_heraldic_tapestry": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 185,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 185,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 185,
+        "h": 295
+      }
+    },
+    "room1_petitioners_bench_A": {
+      "frame": {
+        "x": 703,
+        "y": 297,
+        "w": 265,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 265,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 265,
+        "h": 164
+      }
+    },
+    "room1_petitioners_bench_B": {
+      "frame": {
+        "x": 970,
+        "y": 297,
+        "w": 265,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 265,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 265,
+        "h": 163
+      }
+    },
+    "room1_petitioners_bench_C": {
+      "frame": {
+        "x": 436,
+        "y": 297,
+        "w": 265,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 265,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 265,
+        "h": 164
+      }
+    },
+    "room1_procession_carpet_A": {
+      "frame": {
+        "x": 0,
+        "y": 297,
+        "w": 366,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 366,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 366,
+        "h": 199
+      }
+    },
+    "room1_procession_carpet_B": {
+      "frame": {
+        "x": 1421,
+        "y": 0,
+        "w": 367,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 367,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 367,
+        "h": 199
+      }
+    },
+    "room1_procession_carpet_C": {
+      "frame": {
+        "x": 1051,
+        "y": 0,
+        "w": 368,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 368,
+        "h": 199
+      }
+    },
+    "room1_rose_urn_A": {
+      "frame": {
+        "x": 1237,
+        "y": 297,
+        "w": 123,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 123,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 123,
+        "h": 123
+      }
+    },
+    "room1_rose_urn_B": {
+      "frame": {
+        "x": 1362,
+        "y": 297,
+        "w": 122,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 122,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 122,
+        "h": 123
+      }
+    },
+    "room1_rose_urn_C": {
+      "frame": {
+        "x": 1486,
+        "y": 297,
+        "w": 122,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 122,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 122,
+        "h": 122
+      }
+    },
+    "room1_royal_seal_table": {
+      "frame": {
+        "x": 187,
+        "y": 0,
+        "w": 258,
+        "h": 227
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 258,
+        "h": 227
+      },
+      "sourceSize": {
+        "w": 258,
+        "h": 227
+      }
+    },
+    "room1_sun_throne_A": {
+      "frame": {
+        "x": 609,
+        "y": 0,
+        "w": 160,
+        "h": 201
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 201
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 201
+      }
+    },
+    "room1_sun_throne_B": {
+      "frame": {
+        "x": 771,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 200
+      }
+    },
+    "room1_sun_throne_C": {
+      "frame": {
+        "x": 447,
+        "y": 0,
+        "w": 160,
+        "h": 201
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 201
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 201
+      }
+    },
+    "room1_throne_dais_mat": {
+      "frame": {
+        "x": 1790,
+        "y": 0,
+        "w": 242,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 242,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 242,
+        "h": 184
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room1-decor_8dc1eb18.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 496
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room1-decor"
+  }
+}

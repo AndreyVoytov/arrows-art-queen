@@ -48,51 +48,15 @@
   },
   "allActionPoints": [
     {
-      "key": "room5_clear_eight",
-      "type": "repair",
-      "name_key": "room5_clear_eight_loc",
-      "multiobjects": [
-        "room5_clear_eight"
-      ],
-      "x": 460.5,
-      "y": 386,
-      "price": 65,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_debris_two",
-      "type": "repair",
-      "name_key": "room5_debris_two_loc",
-      "multiobjects": [
-        "room5_debris_two"
-      ],
-      "x": 338,
-      "y": 393.5,
-      "price": 60,
-      "priceType": "coins"
-    },
-    {
       "key": "room5_clear_ten",
       "type": "repair",
       "name_key": "room5_clear_ten_loc",
       "multiobjects": [
         "room5_clear_ten"
       ],
-      "x": 230,
-      "y": 363.5,
+      "x": 343,
+      "y": 231,
       "price": 75,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_clear_six",
-      "type": "repair",
-      "name_key": "room5_clear_six_loc",
-      "multiobjects": [
-        "room5_clear_six"
-      ],
-      "x": 129.5,
-      "y": 401,
-      "price": 55,
       "priceType": "coins"
     },
     {
@@ -102,9 +66,33 @@
       "multiobjects": [
         "room5_clear_four"
       ],
-      "x": 592.5,
-      "y": 388,
+      "x": 554,
+      "y": 247,
       "price": 70,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_clear_six",
+      "type": "repair",
+      "name_key": "room5_clear_six_loc",
+      "multiobjects": [
+        "room5_clear_six"
+      ],
+      "x": 158,
+      "y": 359,
+      "price": 55,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_debris_two",
+      "type": "repair",
+      "name_key": "room5_debris_two_loc",
+      "multiobjects": [
+        "room5_debris_two"
+      ],
+      "x": 274,
+      "y": 291,
+      "price": 60,
       "priceType": "coins"
     },
     {
@@ -114,8 +102,8 @@
       "multiobjects": [
         "room5_debris_one"
       ],
-      "x": 540.5,
-      "y": 444.5,
+      "x": 488,
+      "y": 359,
       "price": 0,
       "priceType": "coins"
     },
@@ -126,69 +114,9 @@
       "multiobjects": [
         "room5_clear_seven"
       ],
-      "x": 475,
-      "y": 456.5,
+      "x": 540,
+      "y": 423,
       "price": 60,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_clear_twelve",
-      "type": "repair",
-      "name_key": "room5_clear_twelve_loc",
-      "multiobjects": [
-        "room5_clear_twelve"
-      ],
-      "x": 655.5,
-      "y": 469,
-      "price": 60,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_debris_three",
-      "type": "repair",
-      "name_key": "room5_debris_three_loc",
-      "multiobjects": [
-        "room5_debris_three"
-      ],
-      "x": 202,
-      "y": 575,
-      "price": 65,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_clear_five",
-      "type": "repair",
-      "name_key": "room5_clear_five_loc",
-      "multiobjects": [
-        "room5_clear_five"
-      ],
-      "x": 86.5,
-      "y": 529.5,
-      "price": 75,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_clear_fifteen",
-      "type": "repair",
-      "name_key": "room5_clear_fifteen_loc",
-      "multiobjects": [
-        "room5_clear_fifteen"
-      ],
-      "x": 431.5,
-      "y": 574,
-      "price": 75,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_clear_eleven",
-      "type": "repair",
-      "name_key": "room5_clear_eleven_loc",
-      "multiobjects": [
-        "room5_clear_eleven"
-      ],
-      "x": 172,
-      "y": 617,
-      "price": 55,
       "priceType": "coins"
     },
     {
@@ -198,33 +126,45 @@
       "multiobjects": [
         "room5_clear_nine"
       ],
-      "x": 330.5,
-      "y": 583.5,
+      "x": 352,
+      "y": 534,
       "price": 70,
       "priceType": "coins"
     },
     {
-      "key": "room5_clear_fourteen",
+      "key": "room5_clear_eight",
       "type": "repair",
-      "name_key": "room5_clear_fourteen_loc",
+      "name_key": "room5_clear_eight_loc",
       "multiobjects": [
-        "room5_clear_fourteen"
+        "room5_clear_eight"
       ],
-      "x": 108,
-      "y": 691.5,
-      "price": 70,
+      "x": 308,
+      "y": 400,
+      "price": 65,
       "priceType": "coins"
     },
     {
-      "key": "room5_clear_sixteen",
+      "key": "room5_clear_twelve",
       "type": "repair",
-      "name_key": "room5_clear_sixteen_loc",
+      "name_key": "room5_clear_twelve_loc",
       "multiobjects": [
-        "room5_clear_sixteen"
+        "room5_clear_twelve"
       ],
-      "x": 353,
-      "y": 721.5,
-      "price": 55,
+      "x": 615,
+      "y": 445,
+      "price": 60,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_clear_five",
+      "type": "repair",
+      "name_key": "room5_clear_five_loc",
+      "multiobjects": [
+        "room5_clear_five"
+      ],
+      "x": 111,
+      "y": 540,
+      "price": 75,
       "priceType": "coins"
     },
     {
@@ -234,9 +174,69 @@
       "multiobjects": [
         "room5_clear_thirteen"
       ],
-      "x": 603,
-      "y": 664,
+      "x": 609,
+      "y": 570,
       "price": 65,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_debris_three",
+      "type": "repair",
+      "name_key": "room5_debris_three_loc",
+      "multiobjects": [
+        "room5_debris_three"
+      ],
+      "x": 252,
+      "y": 536,
+      "price": 65,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_clear_eleven",
+      "type": "repair",
+      "name_key": "room5_clear_eleven_loc",
+      "multiobjects": [
+        "room5_clear_eleven"
+      ],
+      "x": 163,
+      "y": 642,
+      "price": 55,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_clear_fourteen",
+      "type": "repair",
+      "name_key": "room5_clear_fourteen_loc",
+      "multiobjects": [
+        "room5_clear_fourteen"
+      ],
+      "x": 238,
+      "y": 639,
+      "price": 70,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_clear_fifteen",
+      "type": "repair",
+      "name_key": "room5_clear_fifteen_loc",
+      "multiobjects": [
+        "room5_clear_fifteen"
+      ],
+      "x": 489,
+      "y": 620,
+      "price": 75,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_clear_sixteen",
+      "type": "repair",
+      "name_key": "room5_clear_sixteen_loc",
+      "multiobjects": [
+        "room5_clear_sixteen"
+      ],
+      "x": 369,
+      "y": 689,
+      "price": 55,
       "priceType": "coins"
     },
     {
@@ -246,8 +246,8 @@
       "multiobjects": [
         "room5_rose_rug"
       ],
-      "x": 324,
-      "y": 596
+      "x": 356,
+      "y": 510
     },
     {
       "key": "room5_wardrobe",
@@ -256,44 +256,8 @@
       "multiobjects": [
         "room5_wardrobe"
       ],
-      "x": 243.5,
-      "y": 345.5
-    },
-    {
-      "key": "room5_window_seat",
-      "type": "decor",
-      "name_key": "room5_window_seat_loc",
-      "multiobjects": [
-        "room5_window_seat",
-        "room5_window_seat_variant_2",
-        "room5_window_seat_variant_3"
-      ],
-      "x": 132.5,
-      "y": 413.5
-    },
-    {
-      "key": "room5_mirror",
-      "type": "decor",
-      "name_key": "room5_mirror_loc",
-      "multiobjects": [
-        "room5_mirror",
-        "room5_mirror_variant_2",
-        "room5_mirror_variant_3"
-      ],
-      "x": 342.5,
-      "y": 369.5
-    },
-    {
-      "key": "room5_canopy_bed",
-      "type": "decor",
-      "name_key": "room5_canopy_bed_loc",
-      "multiobjects": [
-        "room5_canopy_bed",
-        "room5_canopy_bed_variant_2",
-        "room5_canopy_bed_variant_3"
-      ],
-      "x": 562,
-      "y": 360
+      "x": 350,
+      "y": 228
     },
     {
       "key": "room5_peonies",
@@ -304,8 +268,44 @@
         "room5_peonies_variant_2",
         "room5_peonies_variant_3"
       ],
-      "x": 460.5,
-      "y": 374
+      "x": 338,
+      "y": 228
+    },
+    {
+      "key": "room5_mirror",
+      "type": "decor",
+      "name_key": "room5_mirror_loc",
+      "multiobjects": [
+        "room5_mirror",
+        "room5_mirror_variant_2",
+        "room5_mirror_variant_3"
+      ],
+      "x": 297,
+      "y": 353
+    },
+    {
+      "key": "room5_window_seat",
+      "type": "decor",
+      "name_key": "room5_window_seat_loc",
+      "multiobjects": [
+        "room5_window_seat",
+        "room5_window_seat_variant_2",
+        "room5_window_seat_variant_3"
+      ],
+      "x": 156,
+      "y": 368
+    },
+    {
+      "key": "room5_canopy_bed",
+      "type": "decor",
+      "name_key": "room5_canopy_bed_loc",
+      "multiobjects": [
+        "room5_canopy_bed",
+        "room5_canopy_bed_variant_2",
+        "room5_canopy_bed_variant_3"
+      ],
+      "x": 526,
+      "y": 270
     },
     {
       "key": "room5_keepsake",
@@ -316,8 +316,8 @@
         "room5_keepsake_variant_2",
         "room5_keepsake_variant_3"
       ],
-      "x": 533.5,
-      "y": 456
+      "x": 462,
+      "y": 411
     },
     {
       "key": "room5_reading_lamp",
@@ -326,8 +326,8 @@
       "multiobjects": [
         "room5_reading_lamp"
       ],
-      "x": 659.5,
-      "y": 448.5
+      "x": 612,
+      "y": 386
     },
     {
       "key": "room5_writing_desk",
@@ -338,8 +338,8 @@
         "room5_writing_desk_variant_2",
         "room5_writing_desk_variant_3"
       ],
-      "x": 93,
-      "y": 528
+      "x": 116,
+      "y": 440
     },
     {
       "key": "room5_dressing_stool",
@@ -348,18 +348,8 @@
       "multiobjects": [
         "room5_dressing_stool"
       ],
-      "x": 162,
-      "y": 620
-    },
-    {
-      "key": "room5_tea_table",
-      "type": "decor",
-      "name_key": "room5_tea_table_loc",
-      "multiobjects": [
-        "room5_tea_table"
-      ],
-      "x": 94.5,
-      "y": 690.5
+      "x": 172,
+      "y": 565
     },
     {
       "key": "room5_folding_screen",
@@ -368,8 +358,18 @@
       "multiobjects": [
         "room5_folding_screen"
       ],
-      "x": 605,
-      "y": 686
+      "x": 602,
+      "y": 604
+    },
+    {
+      "key": "room5_tea_table",
+      "type": "decor",
+      "name_key": "room5_tea_table_loc",
+      "multiobjects": [
+        "room5_tea_table"
+      ],
+      "x": 216,
+      "y": 689
     },
     {
       "key": "room5_pay_dialogue1",
@@ -418,21 +418,15 @@
   ],
   "allMultiobjects": [
     {
-      "key": "room5_clear_eight",
-      "parts": [
-        "room5_clear_eight"
-      ]
-    },
-    {
-      "key": "room5_debris_two",
-      "parts": [
-        "room5_debris_two"
-      ]
-    },
-    {
       "key": "room5_clear_ten",
       "parts": [
         "room5_clear_ten"
+      ]
+    },
+    {
+      "key": "room5_clear_four",
+      "parts": [
+        "room5_clear_four"
       ]
     },
     {
@@ -442,9 +436,9 @@
       ]
     },
     {
-      "key": "room5_clear_four",
+      "key": "room5_debris_two",
       "parts": [
-        "room5_clear_four"
+        "room5_debris_two"
       ]
     },
     {
@@ -460,15 +454,21 @@
       ]
     },
     {
-      "key": "room5_clear_twelve",
+      "key": "room5_clear_nine",
       "parts": [
-        "room5_clear_twelve"
+        "room5_clear_nine"
       ]
     },
     {
-      "key": "room5_debris_three",
+      "key": "room5_clear_eight",
       "parts": [
-        "room5_debris_three"
+        "room5_clear_eight"
+      ]
+    },
+    {
+      "key": "room5_clear_twelve",
+      "parts": [
+        "room5_clear_twelve"
       ]
     },
     {
@@ -478,9 +478,15 @@
       ]
     },
     {
-      "key": "room5_clear_fifteen",
+      "key": "room5_clear_thirteen",
       "parts": [
-        "room5_clear_fifteen"
+        "room5_clear_thirteen"
+      ]
+    },
+    {
+      "key": "room5_debris_three",
+      "parts": [
+        "room5_debris_three"
       ]
     },
     {
@@ -490,27 +496,21 @@
       ]
     },
     {
-      "key": "room5_clear_nine",
-      "parts": [
-        "room5_clear_nine"
-      ]
-    },
-    {
       "key": "room5_clear_fourteen",
       "parts": [
         "room5_clear_fourteen"
       ]
     },
     {
-      "key": "room5_clear_sixteen",
+      "key": "room5_clear_fifteen",
       "parts": [
-        "room5_clear_sixteen"
+        "room5_clear_fifteen"
       ]
     },
     {
-      "key": "room5_clear_thirteen",
+      "key": "room5_clear_sixteen",
       "parts": [
-        "room5_clear_thirteen"
+        "room5_clear_sixteen"
       ]
     },
     {
@@ -530,28 +530,28 @@
       "priceType": "coins"
     },
     {
-      "key": "room5_window_seat",
+      "key": "room5_peonies",
       "parts": [
-        "room5_window_seat_A"
-      ],
-      "price": 130,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_window_seat_variant_2",
-      "parts": [
-        "room5_window_seat_B"
-      ],
-      "price": 175,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_window_seat_variant_3",
-      "parts": [
-        "room5_window_seat_C"
+        "room5_peonies_A"
       ],
       "price": 10,
       "priceType": "diamonds"
+    },
+    {
+      "key": "room5_peonies_variant_2",
+      "parts": [
+        "room5_peonies_B"
+      ],
+      "price": 195,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_peonies_variant_3",
+      "parts": [
+        "room5_peonies_C"
+      ],
+      "price": 150,
+      "priceType": "coins"
     },
     {
       "key": "room5_mirror",
@@ -573,6 +573,30 @@
       "key": "room5_mirror_variant_3",
       "parts": [
         "room5_mirror_C"
+      ],
+      "price": 10,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room5_window_seat",
+      "parts": [
+        "room5_window_seat_A"
+      ],
+      "price": 130,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_window_seat_variant_2",
+      "parts": [
+        "room5_window_seat_B"
+      ],
+      "price": 175,
+      "priceType": "coins"
+    },
+    {
+      "key": "room5_window_seat_variant_3",
+      "parts": [
+        "room5_window_seat_C"
       ],
       "price": 10,
       "priceType": "diamonds"
@@ -600,30 +624,6 @@
       ],
       "price": 10,
       "priceType": "diamonds"
-    },
-    {
-      "key": "room5_peonies",
-      "parts": [
-        "room5_peonies_A"
-      ],
-      "price": 10,
-      "priceType": "diamonds"
-    },
-    {
-      "key": "room5_peonies_variant_2",
-      "parts": [
-        "room5_peonies_B"
-      ],
-      "price": 195,
-      "priceType": "coins"
-    },
-    {
-      "key": "room5_peonies_variant_3",
-      "parts": [
-        "room5_peonies_C"
-      ],
-      "price": 150,
-      "priceType": "coins"
     },
     {
       "key": "room5_keepsake",
@@ -690,348 +690,348 @@
       "priceType": "coins"
     },
     {
-      "key": "room5_tea_table",
-      "parts": [
-        "room5_tea_table"
-      ],
-      "price": 160,
-      "priceType": "coins"
-    },
-    {
       "key": "room5_folding_screen",
       "parts": [
         "room5_folding_screen"
       ],
       "price": 166,
       "priceType": "coins"
+    },
+    {
+      "key": "room5_tea_table",
+      "parts": [
+        "room5_tea_table"
+      ],
+      "price": 160,
+      "priceType": "coins"
     }
   ],
   "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer.",
   "allParts": [
     {
-      "key": "room5_clear_eight",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 460.5,
-      "y": 386,
-      "angle": 0
-    },
-    {
-      "key": "room5_debris_two",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 338,
-      "y": 393.5,
-      "angle": 0
-    },
-    {
       "key": "room5_clear_ten",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 230,
-      "y": 363.5,
-      "angle": 0
-    },
-    {
-      "key": "room5_clear_six",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 129.5,
-      "y": 401,
+      "x": 348,
+      "y": 234.5,
       "angle": 0
     },
     {
       "key": "room5_clear_four",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 592.5,
-      "y": 388,
+      "x": 534,
+      "y": 282.5,
+      "angle": 0
+    },
+    {
+      "key": "room5_clear_six",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 169,
+      "y": 369,
+      "angle": 0
+    },
+    {
+      "key": "room5_debris_two",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 271.5,
+      "y": 306,
       "angle": 0
     },
     {
       "key": "room5_debris_one",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 540.5,
-      "y": 444.5,
+      "x": 496,
+      "y": 351.5,
       "angle": 0
     },
     {
       "key": "room5_clear_seven",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 475,
-      "y": 456.5,
-      "angle": 0
-    },
-    {
-      "key": "room5_clear_twelve",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 655.5,
-      "y": 469,
-      "angle": 0
-    },
-    {
-      "key": "room5_debris_three",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 202,
-      "y": 575,
-      "angle": 0
-    },
-    {
-      "key": "room5_clear_five",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 86.5,
-      "y": 529.5,
-      "angle": 0
-    },
-    {
-      "key": "room5_clear_fifteen",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 431.5,
-      "y": 574,
-      "angle": 0
-    },
-    {
-      "key": "room5_clear_eleven",
-      "type": "repair",
-      "atlas_name": "rooms_room5-repair",
-      "x": 172,
-      "y": 617,
+      "x": 549.5,
+      "y": 423,
       "angle": 0
     },
     {
       "key": "room5_clear_nine",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 330.5,
-      "y": 583.5,
+      "x": 356.5,
+      "y": 521,
       "angle": 0
     },
     {
-      "key": "room5_clear_fourteen",
+      "key": "room5_clear_eight",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 108,
-      "y": 691.5,
+      "x": 320,
+      "y": 416,
       "angle": 0
     },
     {
-      "key": "room5_clear_sixteen",
+      "key": "room5_clear_twelve",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 353,
-      "y": 721.5,
+      "x": 642,
+      "y": 466.5,
+      "angle": 0
+    },
+    {
+      "key": "room5_clear_five",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 130.5,
+      "y": 549.5,
       "angle": 0
     },
     {
       "key": "room5_clear_thirteen",
       "type": "repair",
       "atlas_name": "rooms_room5-repair",
-      "x": 603,
-      "y": 664,
+      "x": 602.5,
+      "y": 593,
+      "angle": 0
+    },
+    {
+      "key": "room5_debris_three",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 229.5,
+      "y": 545,
+      "angle": 0
+    },
+    {
+      "key": "room5_clear_eleven",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 170.5,
+      "y": 646.5,
+      "angle": 0
+    },
+    {
+      "key": "room5_clear_fourteen",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 292.5,
+      "y": 705.5,
+      "angle": 0
+    },
+    {
+      "key": "room5_clear_fifteen",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 479,
+      "y": 663,
+      "angle": 0
+    },
+    {
+      "key": "room5_clear_sixteen",
+      "type": "repair",
+      "atlas_name": "rooms_room5-repair",
+      "x": 416.5,
+      "y": 736,
       "angle": 0
     },
     {
       "key": "room5_rose_rug",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 324,
-      "y": 596,
+      "x": 354.5,
+      "y": 528,
       "angle": 180
     },
     {
       "key": "room5_wardrobe",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 243.5,
-      "y": 345.5,
-      "angle": 180
-    },
-    {
-      "key": "room5_window_seat_A",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 132.5,
-      "y": 413.5,
-      "angle": 180
-    },
-    {
-      "key": "room5_window_seat_B",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 131.5,
-      "y": 434,
-      "angle": 180
-    },
-    {
-      "key": "room5_window_seat_C",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 131,
-      "y": 432.5,
-      "angle": 180
-    },
-    {
-      "key": "room5_mirror_A",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 342.5,
-      "y": 369.5,
-      "angle": 180
-    },
-    {
-      "key": "room5_mirror_B",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 340.5,
-      "y": 382,
-      "angle": 180
-    },
-    {
-      "key": "room5_mirror_C",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 340.5,
-      "y": 382,
-      "angle": 180
-    },
-    {
-      "key": "room5_canopy_bed_A",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 562,
-      "y": 360,
-      "angle": 180
-    },
-    {
-      "key": "room5_canopy_bed_B",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 558,
-      "y": 397,
-      "angle": 180
-    },
-    {
-      "key": "room5_canopy_bed_C",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 558,
-      "y": 396.5,
+      "x": 350.5,
+      "y": 240.5,
       "angle": 180
     },
     {
       "key": "room5_peonies_A",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 460.5,
-      "y": 374,
+      "x": 350.5,
+      "y": 137.5,
       "angle": 180
     },
     {
       "key": "room5_peonies_B",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 461,
-      "y": 395,
+      "x": 350,
+      "y": 137.5,
       "angle": 180
     },
     {
       "key": "room5_peonies_C",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 461,
-      "y": 395.5,
+      "x": 350.5,
+      "y": 137.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_mirror_A",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 291.5,
+      "y": 303.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_mirror_B",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 291.5,
+      "y": 303.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_mirror_C",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 291.5,
+      "y": 303.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_window_seat_A",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 195.5,
+      "y": 385.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_window_seat_B",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 195.5,
+      "y": 385.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_window_seat_C",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 195.5,
+      "y": 385.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_canopy_bed_A",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 537,
+      "y": 275.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_canopy_bed_B",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 537,
+      "y": 275.5,
+      "angle": 180
+    },
+    {
+      "key": "room5_canopy_bed_C",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 537,
+      "y": 275.5,
       "angle": 180
     },
     {
       "key": "room5_keepsake_A",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 533.5,
-      "y": 456,
+      "x": 479,
+      "y": 396.5,
       "angle": 180
     },
     {
       "key": "room5_keepsake_B",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 529,
-      "y": 465.5,
+      "x": 479,
+      "y": 396.5,
       "angle": 180
     },
     {
       "key": "room5_keepsake_C",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 529,
-      "y": 465.5,
+      "x": 479,
+      "y": 396.5,
       "angle": 180
     },
     {
       "key": "room5_reading_lamp",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 659.5,
-      "y": 448.5,
+      "x": 655,
+      "y": 344,
       "angle": 180
     },
     {
       "key": "room5_writing_desk_A",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 93,
-      "y": 528,
+      "x": 133.5,
+      "y": 559,
       "angle": 180
     },
     {
       "key": "room5_writing_desk_B",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 93,
-      "y": 574,
+      "x": 133.5,
+      "y": 559,
       "angle": 180
     },
     {
       "key": "room5_writing_desk_C",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 94,
-      "y": 574,
+      "x": 133.5,
+      "y": 559,
       "angle": 180
     },
     {
       "key": "room5_dressing_stool",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 162,
-      "y": 620,
-      "angle": 180
-    },
-    {
-      "key": "room5_tea_table",
-      "type": "decor",
-      "atlas_name": "rooms_room5-decor",
-      "x": 94.5,
-      "y": 690.5,
+      "x": 164.5,
+      "y": 606,
       "angle": 180
     },
     {
       "key": "room5_folding_screen",
       "type": "decor",
       "atlas_name": "rooms_room5-decor",
-      "x": 605,
-      "y": 686,
+      "x": 591.5,
+      "y": 618,
+      "angle": 180
+    },
+    {
+      "key": "room5_tea_table",
+      "type": "decor",
+      "atlas_name": "rooms_room5-decor",
+      "x": 262.5,
+      "y": 695.5,
       "angle": 180
     }
   ],
   "award": 35,
   "hasRepair": true,
-  "sourcePsdRevision": "6a9ccee53e38209f17751195a4d9d2300cb59afbd46320f876fbcddae0a48853",
+  "sourcePsdRevision": "e4c6b61fc6a5c028b802f2d0fe67ee42fe49c774024f8c9e82a2d9c82e67ce6d",
   "dialogs": [
     {
       "id": "room5_scene1",

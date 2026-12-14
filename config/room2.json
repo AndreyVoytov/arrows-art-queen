@@ -30,8 +30,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "weight": 3,
-      "name_key": "room2_pay_dialogue1_loc"
+      "name_key": "room2_pay_dialogue1_loc",
+      "weight": 3
     },
     {
       "key": "room2_pay_dialogue2",
@@ -42,8 +42,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "weight": 3,
-      "name_key": "room2_pay_dialogue2_loc"
+      "name_key": "room2_pay_dialogue2_loc",
+      "weight": 3
     },
     {
       "key": "room2_pay_dialogue3",
@@ -54,8 +54,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "weight": 3,
-      "name_key": "room2_pay_dialogue3_loc"
+      "name_key": "room2_pay_dialogue3_loc",
+      "weight": 3
     },
     {
       "key": "room2_pay_dialogue4",
@@ -66,8 +66,8 @@
       "priceType": "coins",
       "x": 358,
       "y": 700,
-      "weight": 3,
-      "name_key": "room2_pay_dialogue4_loc"
+      "name_key": "room2_pay_dialogue4_loc",
+      "weight": 3
     }
   ],
   "allMultiobjects": [],
@@ -75,7 +75,7 @@
   "allParts": [],
   "award": 20,
   "hasRepair": false,
-  "sourcePsdRevision": "feae2a524b82b7a7b6de2aff822ae0f2a32102b7988368ddccc082e8973265c3",
+  "sourcePsdRevision": "d4a5fce8d5f60545516efc70a2ca80f23a3443ccd76622229e5aa96b6623c99c",
   "dialogs": [
     {
       "id": "room2_scene1",

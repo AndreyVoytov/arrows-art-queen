@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "room7_room_bg": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1920
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1920
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 1920
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room7-surfaces_a0a0faf7.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1920
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room7-surfaces"
+  }
+}

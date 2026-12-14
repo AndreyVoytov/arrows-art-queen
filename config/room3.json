@@ -50,15 +50,15 @@
   },
   "allActionPoints": [
     {
-      "key": "room3_debris_three",
+      "key": "room3_clear_nine",
       "type": "repair",
-      "name_key": "room3_debris_three_loc",
+      "name_key": "room3_clear_nine_loc",
       "multiobjects": [
-        "room3_debris_three"
+        "room3_clear_nine"
       ],
-      "x": 259.5,
-      "y": 340,
-      "price": 55,
+      "x": 155,
+      "y": 228,
+      "price": 60,
       "priceType": "coins"
     },
     {
@@ -68,33 +68,9 @@
       "multiobjects": [
         "room3_clear_eight"
       ],
-      "x": 258.5,
-      "y": 372,
+      "x": 269,
+      "y": 326,
       "price": 55,
-      "priceType": "coins"
-    },
-    {
-      "key": "room3_clear_nine",
-      "type": "repair",
-      "name_key": "room3_clear_nine_loc",
-      "multiobjects": [
-        "room3_clear_nine"
-      ],
-      "x": 209.5,
-      "y": 363.5,
-      "price": 60,
-      "priceType": "coins"
-    },
-    {
-      "key": "room3_clear_fourteen",
-      "type": "repair",
-      "name_key": "room3_clear_fourteen_loc",
-      "multiobjects": [
-        "room3_clear_fourteen"
-      ],
-      "x": 374.5,
-      "y": 385.5,
-      "price": 60,
       "priceType": "coins"
     },
     {
@@ -104,9 +80,21 @@
       "multiobjects": [
         "room3_clear_six"
       ],
-      "x": 617.5,
-      "y": 343.5,
+      "x": 571,
+      "y": 261,
       "price": 45,
+      "priceType": "coins"
+    },
+    {
+      "key": "room3_debris_three",
+      "type": "repair",
+      "name_key": "room3_debris_three_loc",
+      "multiobjects": [
+        "room3_debris_three"
+      ],
+      "x": 373,
+      "y": 271,
+      "price": 55,
       "priceType": "coins"
     },
     {
@@ -116,8 +104,8 @@
       "multiobjects": [
         "room3_clear_seven"
       ],
-      "x": 582.5,
-      "y": 396,
+      "x": 389,
+      "y": 376,
       "price": 50,
       "priceType": "coins"
     },
@@ -128,33 +116,9 @@
       "multiobjects": [
         "room3_clear_sixteen"
       ],
-      "x": 410.5,
-      "y": 453.5,
+      "x": 202,
+      "y": 366,
       "price": 45,
-      "priceType": "coins"
-    },
-    {
-      "key": "room3_debris_two",
-      "type": "repair",
-      "name_key": "room3_debris_two_loc",
-      "multiobjects": [
-        "room3_debris_two"
-      ],
-      "x": 86,
-      "y": 500,
-      "price": 50,
-      "priceType": "coins"
-    },
-    {
-      "key": "room3_debris_one",
-      "type": "repair",
-      "name_key": "room3_debris_one_loc",
-      "multiobjects": [
-        "room3_debris_one"
-      ],
-      "x": 310.5,
-      "y": 502.5,
-      "price": 0,
       "priceType": "coins"
     },
     {
@@ -164,9 +128,21 @@
       "multiobjects": [
         "room3_clear_thirteen"
       ],
-      "x": 115.5,
-      "y": 520,
+      "x": 111,
+      "y": 420,
       "price": 55,
+      "priceType": "coins"
+    },
+    {
+      "key": "room3_debris_one",
+      "type": "repair",
+      "name_key": "room3_debris_one_loc",
+      "multiobjects": [
+        "room3_debris_one"
+      ],
+      "x": 332,
+      "y": 452,
+      "price": 0,
       "priceType": "coins"
     },
     {
@@ -176,8 +152,8 @@
       "multiobjects": [
         "room3_clear_ten"
       ],
-      "x": 654,
-      "y": 527.5,
+      "x": 501,
+      "y": 417,
       "price": 65,
       "priceType": "coins"
     },
@@ -188,20 +164,8 @@
       "multiobjects": [
         "room3_clear_five"
       ],
-      "x": 497.5,
-      "y": 524,
-      "price": 65,
-      "priceType": "coins"
-    },
-    {
-      "key": "room3_clear_fifteen",
-      "type": "repair",
-      "name_key": "room3_clear_fifteen_loc",
-      "multiobjects": [
-        "room3_clear_fifteen"
-      ],
-      "x": 403.5,
-      "y": 626.5,
+      "x": 604,
+      "y": 455,
       "price": 65,
       "priceType": "coins"
     },
@@ -212,9 +176,21 @@
       "multiobjects": [
         "room3_clear_eleven"
       ],
-      "x": 631.5,
-      "y": 605,
+      "x": 588,
+      "y": 538,
       "price": 45,
+      "priceType": "coins"
+    },
+    {
+      "key": "room3_clear_fourteen",
+      "type": "repair",
+      "name_key": "room3_clear_fourteen_loc",
+      "multiobjects": [
+        "room3_clear_fourteen"
+      ],
+      "x": 435,
+      "y": 536,
+      "price": 60,
       "priceType": "coins"
     },
     {
@@ -224,8 +200,8 @@
       "multiobjects": [
         "room3_clear_four"
       ],
-      "x": 217,
-      "y": 631,
+      "x": 165,
+      "y": 561,
       "price": 60,
       "priceType": "coins"
     },
@@ -236,9 +212,33 @@
       "multiobjects": [
         "room3_clear_twelve"
       ],
-      "x": 505,
-      "y": 688,
+      "x": 478,
+      "y": 642,
       "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room3_debris_two",
+      "type": "repair",
+      "name_key": "room3_debris_two_loc",
+      "multiobjects": [
+        "room3_debris_two"
+      ],
+      "x": 211,
+      "y": 685,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "room3_clear_fifteen",
+      "type": "repair",
+      "name_key": "room3_clear_fifteen_loc",
+      "multiobjects": [
+        "room3_clear_fifteen"
+      ],
+      "x": 307,
+      "y": 641,
+      "price": 65,
       "priceType": "coins"
     },
     {
@@ -250,8 +250,8 @@
         "room3_pennants_variant_2",
         "room3_pennants_variant_3"
       ],
-      "x": 413.5,
-      "y": 235.5
+      "x": 384,
+      "y": 231
     },
     {
       "key": "room3_rose_trellis",
@@ -262,8 +262,8 @@
         "room3_rose_trellis_variant_2",
         "room3_rose_trellis_variant_3"
       ],
-      "x": 227.5,
-      "y": 350
+      "x": 210,
+      "y": 241
     },
     {
       "key": "room3_pavilion",
@@ -272,20 +272,8 @@
       "multiobjects": [
         "room3_pavilion"
       ],
-      "x": 609,
-      "y": 340.5
-    },
-    {
-      "key": "room3_grandstand",
-      "type": "decor",
-      "name_key": "room3_grandstand_loc",
-      "multiobjects": [
-        "room3_grandstand",
-        "room3_grandstand_variant_2",
-        "room3_grandstand_variant_3"
-      ],
-      "x": 623,
-      "y": 388.5
+      "x": 567,
+      "y": 276
     },
     {
       "key": "room3_target",
@@ -296,8 +284,20 @@
         "room3_target_variant_2",
         "room3_target_variant_3"
       ],
-      "x": 248,
-      "y": 394.5
+      "x": 242,
+      "y": 308
+    },
+    {
+      "key": "room3_grandstand",
+      "type": "decor",
+      "name_key": "room3_grandstand_loc",
+      "multiobjects": [
+        "room3_grandstand",
+        "room3_grandstand_variant_2",
+        "room3_grandstand_variant_3"
+      ],
+      "x": 362,
+      "y": 358
     },
     {
       "key": "room3_sun_mosaic",
@@ -306,8 +306,8 @@
       "multiobjects": [
         "room3_sun_mosaic"
       ],
-      "x": 360,
-      "y": 696
+      "x": 478,
+      "y": 642
     },
     {
       "key": "room3_stair_runner",
@@ -316,8 +316,8 @@
       "multiobjects": [
         "room3_stair_runner"
       ],
-      "x": 115.5,
-      "y": 514
+      "x": 115,
+      "y": 388
     },
     {
       "key": "room3_barrier",
@@ -328,8 +328,8 @@
         "room3_barrier_variant_2",
         "room3_barrier_variant_3"
       ],
-      "x": 317.5,
-      "y": 509
+      "x": 336,
+      "y": 447
     },
     {
       "key": "room3_drinks_cart",
@@ -338,8 +338,8 @@
       "multiobjects": [
         "room3_drinks_cart"
       ],
-      "x": 638,
-      "y": 503.5
+      "x": 478,
+      "y": 422
     },
     {
       "key": "room3_lance_rack",
@@ -348,8 +348,8 @@
       "multiobjects": [
         "room3_lance_rack"
       ],
-      "x": 486.5,
-      "y": 497
+      "x": 620,
+      "y": 430
     },
     {
       "key": "room3_saddle_chest",
@@ -358,8 +358,8 @@
       "multiobjects": [
         "room3_saddle_chest"
       ],
-      "x": 612,
-      "y": 614
+      "x": 513,
+      "y": 536
     },
     {
       "key": "room3_fountain",
@@ -370,8 +370,8 @@
         "room3_fountain_variant_2",
         "room3_fountain_variant_3"
       ],
-      "x": 226,
-      "y": 634
+      "x": 195,
+      "y": 584
     },
     {
       "key": "room3_pay_dialogue1",
@@ -420,9 +420,9 @@
   ],
   "allMultiobjects": [
     {
-      "key": "room3_debris_three",
+      "key": "room3_clear_nine",
       "parts": [
-        "room3_debris_three"
+        "room3_clear_nine"
       ]
     },
     {
@@ -432,21 +432,15 @@
       ]
     },
     {
-      "key": "room3_clear_nine",
-      "parts": [
-        "room3_clear_nine"
-      ]
-    },
-    {
-      "key": "room3_clear_fourteen",
-      "parts": [
-        "room3_clear_fourteen"
-      ]
-    },
-    {
       "key": "room3_clear_six",
       "parts": [
         "room3_clear_six"
+      ]
+    },
+    {
+      "key": "room3_debris_three",
+      "parts": [
+        "room3_debris_three"
       ]
     },
     {
@@ -462,21 +456,15 @@
       ]
     },
     {
-      "key": "room3_debris_two",
+      "key": "room3_clear_thirteen",
       "parts": [
-        "room3_debris_two"
+        "room3_clear_thirteen"
       ]
     },
     {
       "key": "room3_debris_one",
       "parts": [
         "room3_debris_one"
-      ]
-    },
-    {
-      "key": "room3_clear_thirteen",
-      "parts": [
-        "room3_clear_thirteen"
       ]
     },
     {
@@ -492,15 +480,15 @@
       ]
     },
     {
-      "key": "room3_clear_fifteen",
-      "parts": [
-        "room3_clear_fifteen"
-      ]
-    },
-    {
       "key": "room3_clear_eleven",
       "parts": [
         "room3_clear_eleven"
+      ]
+    },
+    {
+      "key": "room3_clear_fourteen",
+      "parts": [
+        "room3_clear_fourteen"
       ]
     },
     {
@@ -513,6 +501,18 @@
       "key": "room3_clear_twelve",
       "parts": [
         "room3_clear_twelve"
+      ]
+    },
+    {
+      "key": "room3_debris_two",
+      "parts": [
+        "room3_debris_two"
+      ]
+    },
+    {
+      "key": "room3_clear_fifteen",
+      "parts": [
+        "room3_clear_fifteen"
       ]
     },
     {
@@ -572,30 +572,6 @@
       "priceType": "coins"
     },
     {
-      "key": "room3_grandstand",
-      "parts": [
-        "room3_grandstand_A"
-      ],
-      "price": 159,
-      "priceType": "coins"
-    },
-    {
-      "key": "room3_grandstand_variant_2",
-      "parts": [
-        "room3_grandstand_B"
-      ],
-      "price": 8,
-      "priceType": "diamonds"
-    },
-    {
-      "key": "room3_grandstand_variant_3",
-      "parts": [
-        "room3_grandstand_C"
-      ],
-      "price": 114,
-      "priceType": "coins"
-    },
-    {
       "key": "room3_target",
       "parts": [
         "room3_target_A"
@@ -618,6 +594,30 @@
       ],
       "price": 8,
       "priceType": "diamonds"
+    },
+    {
+      "key": "room3_grandstand",
+      "parts": [
+        "room3_grandstand_A"
+      ],
+      "price": 159,
+      "priceType": "coins"
+    },
+    {
+      "key": "room3_grandstand_variant_2",
+      "parts": [
+        "room3_grandstand_B"
+      ],
+      "price": 8,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room3_grandstand_variant_3",
+      "parts": [
+        "room3_grandstand_C"
+      ],
+      "price": 114,
+      "priceType": "coins"
     },
     {
       "key": "room3_sun_mosaic",
@@ -711,329 +711,329 @@
   "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer.",
   "allParts": [
     {
-      "key": "room3_debris_three",
+      "key": "room3_clear_nine",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 259.5,
-      "y": 340,
+      "x": 230,
+      "y": 231.5,
       "angle": 0
     },
     {
       "key": "room3_clear_eight",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 258.5,
-      "y": 372,
-      "angle": 0
-    },
-    {
-      "key": "room3_clear_nine",
-      "type": "repair",
-      "atlas_name": "rooms_room3-repair",
-      "x": 209.5,
-      "y": 363.5,
-      "angle": 0
-    },
-    {
-      "key": "room3_clear_fourteen",
-      "type": "repair",
-      "atlas_name": "rooms_room3-repair",
-      "x": 374.5,
-      "y": 385.5,
+      "x": 250.5,
+      "y": 287.5,
       "angle": 0
     },
     {
       "key": "room3_clear_six",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 617.5,
-      "y": 343.5,
+      "x": 572.5,
+      "y": 260.5,
+      "angle": 0
+    },
+    {
+      "key": "room3_debris_three",
+      "type": "repair",
+      "atlas_name": "rooms_room3-repair",
+      "x": 371.5,
+      "y": 284.5,
       "angle": 0
     },
     {
       "key": "room3_clear_seven",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 582.5,
-      "y": 396,
+      "x": 337,
+      "y": 364,
       "angle": 0
     },
     {
       "key": "room3_clear_sixteen",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 410.5,
-      "y": 453.5,
-      "angle": 0
-    },
-    {
-      "key": "room3_debris_two",
-      "type": "repair",
-      "atlas_name": "rooms_room3-repair",
-      "x": 86,
-      "y": 500,
-      "angle": 0
-    },
-    {
-      "key": "room3_debris_one",
-      "type": "repair",
-      "atlas_name": "rooms_room3-repair",
-      "x": 310.5,
-      "y": 502.5,
+      "x": 203.5,
+      "y": 352.5,
       "angle": 0
     },
     {
       "key": "room3_clear_thirteen",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 115.5,
-      "y": 520,
+      "x": 109,
+      "y": 427,
+      "angle": 0
+    },
+    {
+      "key": "room3_debris_one",
+      "type": "repair",
+      "atlas_name": "rooms_room3-repair",
+      "x": 340.5,
+      "y": 453,
       "angle": 0
     },
     {
       "key": "room3_clear_ten",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 654,
-      "y": 527.5,
+      "x": 506.5,
+      "y": 422.5,
       "angle": 0
     },
     {
       "key": "room3_clear_five",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 497.5,
-      "y": 524,
-      "angle": 0
-    },
-    {
-      "key": "room3_clear_fifteen",
-      "type": "repair",
-      "atlas_name": "rooms_room3-repair",
-      "x": 403.5,
-      "y": 626.5,
+      "x": 613.5,
+      "y": 463.5,
       "angle": 0
     },
     {
       "key": "room3_clear_eleven",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 631.5,
-      "y": 605,
+      "x": 566,
+      "y": 547,
+      "angle": 0
+    },
+    {
+      "key": "room3_clear_fourteen",
+      "type": "repair",
+      "atlas_name": "rooms_room3-repair",
+      "x": 434,
+      "y": 543.5,
       "angle": 0
     },
     {
       "key": "room3_clear_four",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 217,
-      "y": 631,
+      "x": 192,
+      "y": 598.5,
       "angle": 0
     },
     {
       "key": "room3_clear_twelve",
       "type": "repair",
       "atlas_name": "rooms_room3-repair",
-      "x": 505,
-      "y": 688,
+      "x": 489.5,
+      "y": 667,
+      "angle": 0
+    },
+    {
+      "key": "room3_debris_two",
+      "type": "repair",
+      "atlas_name": "rooms_room3-repair",
+      "x": 213,
+      "y": 667,
+      "angle": 0
+    },
+    {
+      "key": "room3_clear_fifteen",
+      "type": "repair",
+      "atlas_name": "rooms_room3-repair",
+      "x": 325,
+      "y": 663,
       "angle": 0
     },
     {
       "key": "room3_pennants_A",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 413.5,
-      "y": 235.5,
+      "x": 405.5,
+      "y": 87.5,
       "angle": 180
     },
     {
       "key": "room3_pennants_B",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 419.5,
-      "y": 240.5,
+      "x": 405.5,
+      "y": 87.5,
       "angle": 180
     },
     {
       "key": "room3_pennants_C",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 420.5,
-      "y": 240,
+      "x": 405.5,
+      "y": 87.5,
       "angle": 180
     },
     {
       "key": "room3_rose_trellis_A",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 227.5,
-      "y": 350,
+      "x": 269.5,
+      "y": 226,
       "angle": 180
     },
     {
       "key": "room3_rose_trellis_B",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 226.5,
-      "y": 354.5,
+      "x": 269.5,
+      "y": 226,
       "angle": 180
     },
     {
       "key": "room3_rose_trellis_C",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 226.5,
-      "y": 356.5,
+      "x": 269.5,
+      "y": 226,
       "angle": 180
     },
     {
       "key": "room3_pavilion",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 609,
-      "y": 340.5,
-      "angle": 180
-    },
-    {
-      "key": "room3_grandstand_A",
-      "type": "decor",
-      "atlas_name": "rooms_room3-decor",
-      "x": 623,
-      "y": 388.5,
-      "angle": 180
-    },
-    {
-      "key": "room3_grandstand_B",
-      "type": "decor",
-      "atlas_name": "rooms_room3-decor",
-      "x": 618.5,
-      "y": 401,
-      "angle": 180
-    },
-    {
-      "key": "room3_grandstand_C",
-      "type": "decor",
-      "atlas_name": "rooms_room3-decor",
-      "x": 619,
-      "y": 401,
+      "x": 574,
+      "y": 266.5,
       "angle": 180
     },
     {
       "key": "room3_target_A",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 248,
-      "y": 394.5,
+      "x": 263,
+      "y": 274.5,
       "angle": 180
     },
     {
       "key": "room3_target_B",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 248.5,
-      "y": 401,
+      "x": 263,
+      "y": 274.5,
       "angle": 180
     },
     {
       "key": "room3_target_C",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 248.5,
-      "y": 400.5,
+      "x": 263,
+      "y": 274.5,
+      "angle": 180
+    },
+    {
+      "key": "room3_grandstand_A",
+      "type": "decor",
+      "atlas_name": "rooms_room3-decor",
+      "x": 323.5,
+      "y": 357.5,
+      "angle": 180
+    },
+    {
+      "key": "room3_grandstand_B",
+      "type": "decor",
+      "atlas_name": "rooms_room3-decor",
+      "x": 323.5,
+      "y": 357.5,
+      "angle": 180
+    },
+    {
+      "key": "room3_grandstand_C",
+      "type": "decor",
+      "atlas_name": "rooms_room3-decor",
+      "x": 323.5,
+      "y": 357.5,
       "angle": 180
     },
     {
       "key": "room3_sun_mosaic",
       "type": "decor",
       "atlas_name": "rooms_room3-surfaces",
-      "x": 360,
-      "y": 696,
+      "x": 479,
+      "y": 659,
       "angle": 180
     },
     {
       "key": "room3_stair_runner",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 115.5,
-      "y": 514,
+      "x": 109.5,
+      "y": 386,
       "angle": 180
     },
     {
       "key": "room3_barrier_A",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 317.5,
-      "y": 509,
+      "x": 350,
+      "y": 449,
       "angle": 180
     },
     {
       "key": "room3_barrier_B",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 315,
-      "y": 506,
+      "x": 350,
+      "y": 448.5,
       "angle": 180
     },
     {
       "key": "room3_barrier_C",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 313,
-      "y": 505.5,
+      "x": 350,
+      "y": 449,
       "angle": 180
     },
     {
       "key": "room3_drinks_cart",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 638,
-      "y": 503.5,
+      "x": 501,
+      "y": 434,
       "angle": 180
     },
     {
       "key": "room3_lance_rack",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 486.5,
-      "y": 497,
+      "x": 633,
+      "y": 464.5,
       "angle": 180
     },
     {
       "key": "room3_saddle_chest",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 612,
-      "y": 614,
+      "x": 534.5,
+      "y": 527,
       "angle": 180
     },
     {
       "key": "room3_fountain_A",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 226,
-      "y": 634,
+      "x": 192,
+      "y": 586,
       "angle": 180
     },
     {
       "key": "room3_fountain_B",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 226,
-      "y": 631.5,
+      "x": 192,
+      "y": 586,
       "angle": 180
     },
     {
       "key": "room3_fountain_C",
       "type": "decor",
       "atlas_name": "rooms_room3-decor",
-      "x": 226.5,
-      "y": 632.5,
+      "x": 192,
+      "y": 586,
       "angle": 180
     }
   ],
   "award": 25,
   "hasRepair": true,
-  "sourcePsdRevision": "d7ffe54b7df7ed72ddaf90916e7fba5e0645d073d98527b499c58a3268d1e940",
+  "sourcePsdRevision": "0df3101a0eb0afab86ea934bd2a5e4c272a5b569cac354968d3c86833f6255fe",
   "dialogs": [
     {
       "id": "room3_scene1",

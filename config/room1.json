@@ -57,8 +57,8 @@
       "multiobjects": [
         "room1_broken_procession_carpet"
       ],
-      "x": 347,
-      "y": 713,
+      "x": 272,
+      "y": 614,
       "price": 0,
       "priceType": "coins"
     },
@@ -69,8 +69,8 @@
       "multiobjects": [
         "room1_broken_throne_dais_mat"
       ],
-      "x": 531,
-      "y": 481,
+      "x": 476,
+      "y": 452,
       "price": 50,
       "priceType": "coins"
     },
@@ -81,8 +81,8 @@
       "multiobjects": [
         "room1_broken_heraldic_tapestry"
       ],
-      "x": 486.5,
-      "y": 307.5,
+      "x": 542,
+      "y": 230,
       "price": 50,
       "priceType": "coins"
     },
@@ -93,8 +93,8 @@
       "multiobjects": [
         "room1_broken_council_screen"
       ],
-      "x": 132.5,
-      "y": 520.5,
+      "x": 114,
+      "y": 542,
       "price": 50,
       "priceType": "coins"
     },
@@ -105,8 +105,8 @@
       "multiobjects": [
         "room1_broken_masonry_rubble"
       ],
-      "x": 286.5,
-      "y": 492.5,
+      "x": 273,
+      "y": 378,
       "price": 50,
       "priceType": "coins"
     },
@@ -117,8 +117,8 @@
       "multiobjects": [
         "room1_broken_masonry_foreground_rubble"
       ],
-      "x": 390.5,
-      "y": 649.5,
+      "x": 108,
+      "y": 673,
       "price": 50,
       "priceType": "coins"
     },
@@ -129,8 +129,8 @@
       "multiobjects": [
         "room1_broken_masonry_dais_rubble"
       ],
-      "x": 592.5,
-      "y": 551,
+      "x": 612,
+      "y": 500,
       "price": 50,
       "priceType": "coins"
     },
@@ -141,8 +141,8 @@
       "multiobjects": [
         "room1_broken_broken_timber"
       ],
-      "x": 200,
-      "y": 674.5,
+      "x": 434,
+      "y": 661,
       "price": 50,
       "priceType": "coins"
     },
@@ -153,8 +153,8 @@
       "multiobjects": [
         "room1_broken_stained_glass_shards"
       ],
-      "x": 254.5,
-      "y": 569.5,
+      "x": 237,
+      "y": 499,
       "price": 50,
       "priceType": "coins"
     },
@@ -165,8 +165,8 @@
       "multiobjects": [
         "room1_broken_rose_urn"
       ],
-      "x": 289.5,
-      "y": 456.5,
+      "x": 461,
+      "y": 680,
       "price": 50,
       "priceType": "coins"
     },
@@ -177,8 +177,8 @@
       "multiobjects": [
         "room1_broken_sun_throne"
       ],
-      "x": 553.5,
-      "y": 387,
+      "x": 519,
+      "y": 297,
       "price": 50,
       "priceType": "coins"
     },
@@ -189,8 +189,8 @@
       "multiobjects": [
         "room1_broken_crown_stand"
       ],
-      "x": 600,
-      "y": 534.5,
+      "x": 615,
+      "y": 405,
       "price": 50,
       "priceType": "coins"
     },
@@ -201,8 +201,8 @@
       "multiobjects": [
         "room1_broken_petitioners_bench"
       ],
-      "x": 139.5,
-      "y": 670,
+      "x": 194,
+      "y": 411,
       "price": 50,
       "priceType": "coins"
     },
@@ -213,8 +213,8 @@
       "multiobjects": [
         "room1_broken_royal_seal_table"
       ],
-      "x": 281.5,
-      "y": 595.5,
+      "x": 575,
+      "y": 587,
       "price": 50,
       "priceType": "coins"
     },
@@ -225,8 +225,8 @@
       "multiobjects": [
         "room1_broken_floor_candelabrum"
       ],
-      "x": 596.5,
-      "y": 550,
+      "x": 616,
+      "y": 295,
       "price": 50,
       "priceType": "coins"
     },
@@ -237,8 +237,8 @@
       "multiobjects": [
         "room1_broken_charter_chest"
       ],
-      "x": 500,
-      "y": 678.5,
+      "x": 280,
+      "y": 674,
       "price": 50,
       "priceType": "coins"
     },
@@ -249,8 +249,8 @@
       "multiobjects": [
         "room1_stonework"
       ],
-      "x": 362,
-      "y": 484
+      "x": 360,
+      "y": 451
     },
     {
       "key": "room1_procession_carpet",
@@ -261,8 +261,8 @@
         "room1_procession_carpet_variant_2",
         "room1_procession_carpet_variant_3"
       ],
-      "x": 450,
-      "y": 600
+      "x": 247,
+      "y": 593
     },
     {
       "key": "room1_throne_dais_mat",
@@ -271,8 +271,8 @@
       "multiobjects": [
         "room1_throne_dais_mat"
       ],
-      "x": 530,
-      "y": 479.5
+      "x": 467,
+      "y": 462
     },
     {
       "key": "room1_heraldic_tapestry",
@@ -281,8 +281,8 @@
       "multiobjects": [
         "room1_heraldic_tapestry"
       ],
-      "x": 489,
-      "y": 305.5
+      "x": 552,
+      "y": 230
     },
     {
       "key": "room1_council_screen",
@@ -291,20 +291,8 @@
       "multiobjects": [
         "room1_council_screen"
       ],
-      "x": 100,
-      "y": 501.5
-    },
-    {
-      "key": "room1_rose_urn",
-      "type": "decor",
-      "name_key": "room1_rose_urn_loc",
-      "multiobjects": [
-        "room1_rose_urn",
-        "room1_rose_urn_variant_2",
-        "room1_rose_urn_variant_3"
-      ],
-      "x": 225,
-      "y": 427.5
+      "x": 114,
+      "y": 548
     },
     {
       "key": "room1_sun_throne",
@@ -315,8 +303,8 @@
         "room1_sun_throne_variant_2",
         "room1_sun_throne_variant_3"
       ],
-      "x": 552,
-      "y": 387
+      "x": 513,
+      "y": 322
     },
     {
       "key": "room1_crown_stand",
@@ -325,8 +313,8 @@
       "multiobjects": [
         "room1_crown_stand"
       ],
-      "x": 600.5,
-      "y": 515
+      "x": 617,
+      "y": 411
     },
     {
       "key": "room1_petitioners_bench",
@@ -337,8 +325,8 @@
         "room1_petitioners_bench_variant_2",
         "room1_petitioners_bench_variant_3"
       ],
-      "x": 132.5,
-      "y": 675
+      "x": 193,
+      "y": 415
     },
     {
       "key": "room1_royal_seal_table",
@@ -347,8 +335,8 @@
       "multiobjects": [
         "room1_royal_seal_table"
       ],
-      "x": 267.5,
-      "y": 587.5
+      "x": 579,
+      "y": 592
     },
     {
       "key": "room1_floor_candelabrum",
@@ -357,8 +345,8 @@
       "multiobjects": [
         "room1_floor_candelabrum"
       ],
-      "x": 619.5,
-      "y": 641
+      "x": 617,
+      "y": 301
     },
     {
       "key": "room1_charter_chest",
@@ -367,8 +355,20 @@
       "multiobjects": [
         "room1_charter_chest"
       ],
-      "x": 500,
-      "y": 709
+      "x": 298,
+      "y": 681
+    },
+    {
+      "key": "room1_rose_urn",
+      "type": "decor",
+      "name_key": "room1_rose_urn_loc",
+      "multiobjects": [
+        "room1_rose_urn",
+        "room1_rose_urn_variant_2",
+        "room1_rose_urn_variant_3"
+      ],
+      "x": 445,
+      "y": 674
     },
     {
       "key": "room1_pay_dialogue1",
@@ -569,30 +569,6 @@
       "priceType": "coins"
     },
     {
-      "key": "room1_rose_urn",
-      "parts": [
-        "room1_rose_urn_A"
-      ],
-      "price": 10,
-      "priceType": "diamonds"
-    },
-    {
-      "key": "room1_rose_urn_variant_2",
-      "parts": [
-        "room1_rose_urn_B"
-      ],
-      "price": 200,
-      "priceType": "coins"
-    },
-    {
-      "key": "room1_rose_urn_variant_3",
-      "parts": [
-        "room1_rose_urn_C"
-      ],
-      "price": 150,
-      "priceType": "coins"
-    },
-    {
       "key": "room1_sun_throne",
       "parts": [
         "room1_sun_throne_A"
@@ -671,6 +647,30 @@
       ],
       "price": 150,
       "priceType": "coins"
+    },
+    {
+      "key": "room1_rose_urn",
+      "parts": [
+        "room1_rose_urn_A"
+      ],
+      "price": 10,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room1_rose_urn_variant_2",
+      "parts": [
+        "room1_rose_urn_B"
+      ],
+      "price": 200,
+      "priceType": "coins"
+    },
+    {
+      "key": "room1_rose_urn_variant_3",
+      "parts": [
+        "room1_rose_urn_C"
+      ],
+      "price": 150,
+      "priceType": "coins"
     }
   ],
   "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer.",
@@ -679,294 +679,294 @@
       "key": "room1_broken_procession_carpet",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 347,
-      "y": 713,
+      "x": 289.5,
+      "y": 610,
       "angle": 0
     },
     {
       "key": "room1_broken_throne_dais_mat",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 531,
-      "y": 481,
+      "x": 498.5,
+      "y": 441,
       "angle": 0
     },
     {
       "key": "room1_broken_heraldic_tapestry",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 486.5,
-      "y": 307.5,
+      "x": 557.5,
+      "y": 238,
       "angle": 0
     },
     {
       "key": "room1_broken_council_screen",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 132.5,
-      "y": 520.5,
+      "x": 110,
+      "y": 562,
       "angle": 0
     },
     {
       "key": "room1_broken_masonry_rubble",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 286.5,
-      "y": 492.5,
+      "x": 285.5,
+      "y": 385,
       "angle": 0
     },
     {
       "key": "room1_broken_masonry_foreground_rubble",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 369.5,
-      "y": 773.5,
+      "x": 83,
+      "y": 674.5,
       "angle": 0
     },
     {
       "key": "room1_broken_masonry_dais_rubble",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 592.5,
-      "y": 551,
+      "x": 665,
+      "y": 505,
       "angle": 0
     },
     {
       "key": "room1_broken_broken_timber",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 234.5,
-      "y": 785.5,
+      "x": 425,
+      "y": 669.5,
       "angle": 0
     },
     {
       "key": "room1_broken_stained_glass_shards",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 254.5,
-      "y": 554,
+      "x": 244.5,
+      "y": 508,
       "angle": 0
     },
     {
       "key": "room1_broken_rose_urn",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 289.5,
-      "y": 456.5,
+      "x": 441,
+      "y": 730,
       "angle": 0
     },
     {
       "key": "room1_broken_sun_throne",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 553.5,
-      "y": 387,
+      "x": 547.5,
+      "y": 336.5,
       "angle": 0
     },
     {
       "key": "room1_broken_crown_stand",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 657.5,
-      "y": 519.5,
+      "x": 603,
+      "y": 388,
       "angle": 0
     },
     {
       "key": "room1_broken_petitioners_bench",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 139.5,
-      "y": 704,
+      "x": 208.5,
+      "y": 424,
       "angle": 0
     },
     {
       "key": "room1_broken_royal_seal_table",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 281.5,
-      "y": 595.5,
+      "x": 569,
+      "y": 636,
       "angle": 0
     },
     {
       "key": "room1_broken_floor_candelabrum",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 596.5,
-      "y": 698.5,
+      "x": 683.5,
+      "y": 369.5,
       "angle": 0
     },
     {
       "key": "room1_broken_charter_chest",
       "type": "repair",
       "atlas_name": "rooms_room1-repair",
-      "x": 491,
-      "y": 775.5,
+      "x": 315.5,
+      "y": 725,
       "angle": 0
     },
     {
       "key": "room1_stonework",
       "type": "decor",
       "atlas_name": "rooms_room1-surfaces",
-      "x": 362,
-      "y": 484,
+      "x": 360,
+      "y": 474,
       "angle": 180
     },
     {
       "key": "room1_procession_carpet_A",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 351.5,
-      "y": 702.5,
+      "x": 294,
+      "y": 602.5,
       "angle": 180
     },
     {
       "key": "room1_procession_carpet_B",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 351.5,
-      "y": 703,
+      "x": 293.5,
+      "y": 602.5,
       "angle": 180
     },
     {
       "key": "room1_procession_carpet_C",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 351.5,
-      "y": 703,
+      "x": 294,
+      "y": 602.5,
       "angle": 180
     },
     {
       "key": "room1_throne_dais_mat",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 530,
-      "y": 479.5,
+      "x": 498,
+      "y": 441,
       "angle": 180
     },
     {
       "key": "room1_heraldic_tapestry",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 489,
-      "y": 305.5,
+      "x": 558.5,
+      "y": 237.5,
       "angle": 180
     },
     {
       "key": "room1_council_screen",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 100,
-      "y": 501.5,
-      "angle": 180
-    },
-    {
-      "key": "room1_rose_urn_A",
-      "type": "decor",
-      "atlas_name": "rooms_room1-decor",
-      "x": 225,
-      "y": 427.5,
-      "angle": 180
-    },
-    {
-      "key": "room1_rose_urn_B",
-      "type": "decor",
-      "atlas_name": "rooms_room1-decor",
-      "x": 224.5,
-      "y": 429.5,
-      "angle": 180
-    },
-    {
-      "key": "room1_rose_urn_C",
-      "type": "decor",
-      "atlas_name": "rooms_room1-decor",
-      "x": 224.5,
-      "y": 430,
+      "x": 110,
+      "y": 562,
       "angle": 180
     },
     {
       "key": "room1_sun_throne_A",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 552,
-      "y": 387,
+      "x": 548,
+      "y": 329.5,
       "angle": 180
     },
     {
       "key": "room1_sun_throne_B",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 552,
-      "y": 386.5,
+      "x": 548,
+      "y": 330,
       "angle": 180
     },
     {
       "key": "room1_sun_throne_C",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 552.5,
-      "y": 387,
+      "x": 548,
+      "y": 329.5,
       "angle": 180
     },
     {
       "key": "room1_crown_stand",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 657,
-      "y": 486.5,
+      "x": 619.5,
+      "y": 370.5,
       "angle": 180
     },
     {
       "key": "room1_petitioners_bench_A",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 132.5,
-      "y": 700,
+      "x": 208.5,
+      "y": 424,
       "angle": 180
     },
     {
       "key": "room1_petitioners_bench_B",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 132,
-      "y": 699.5,
+      "x": 208.5,
+      "y": 424.5,
       "angle": 180
     },
     {
       "key": "room1_petitioners_bench_C",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 131.5,
-      "y": 700,
+      "x": 208.5,
+      "y": 424,
       "angle": 180
     },
     {
       "key": "room1_royal_seal_table",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 267.5,
-      "y": 587.5,
+      "x": 567,
+      "y": 633.5,
       "angle": 180
     },
     {
       "key": "room1_floor_candelabrum",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 619.5,
-      "y": 641,
+      "x": 687,
+      "y": 358.5,
       "angle": 180
     },
     {
       "key": "room1_charter_chest",
       "type": "decor",
       "atlas_name": "rooms_room1-decor",
-      "x": 505,
-      "y": 788,
+      "x": 339,
+      "y": 733.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_rose_urn_A",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 424.5,
+      "y": 713.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_rose_urn_B",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 424,
+      "y": 713.5,
+      "angle": 180
+    },
+    {
+      "key": "room1_rose_urn_C",
+      "type": "decor",
+      "atlas_name": "rooms_room1-decor",
+      "x": 424,
+      "y": 714,
       "angle": 180
     }
   ],
   "award": 15,
   "hasRepair": true,
-  "sourcePsdRevision": "887215c6df80e085af8c97218321876a598e561527933f77c63858186c7f3cb0",
+  "sourcePsdRevision": "1c1d0750fcd92162e747e4134b10b33fc67e8c345f68f5eeecff1652187ec42b",
   "dialogs": [
     {
       "id": "room1_arrival",

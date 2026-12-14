@@ -35341,7 +35341,14 @@
     {
       "id": "queen",
       "states": [
-        "queen_neutral"
+        "queen_neutral",
+        "queen_angry",
+        "queen_happy",
+        "queen_thinking",
+        "queen_sad",
+        "queen_scared",
+        "queen_smiling",
+        "queen_shy"
       ]
     },
     {
@@ -35439,7 +35446,7 @@
     "character_backgrounds": "_a27f4d00",
     "characters_advisor": "_e33351d0",
     "characters_ambassador": "_b4a0a0ea",
-    "characters_cat": "_1ff14fd9",
+    "characters_cat": "_343fbbcc",
     "characters_commander": "_8b525e5c",
     "characters_cook": "_75065785",
     "characters_healer": "_da990eea",
@@ -35450,6 +35457,12 @@
     "characters_noble": "_09ed9d72",
     "characters_page": "_31a59c27",
     "characters_queen": "_95467ea5",
+    "characters_queen_coronation": "_446c5b91",
+    "characters_queen_newyear": "_24368a87",
+    "characters_queen_noir": "_38af7b73",
+    "characters_queen_summer": "_50d49d91",
+    "characters_queen_travel": "_9096a44a",
+    "characters_queen_winter": "_447aa5dd",
     "characters_raven": "_c2b2665b",
     "characters_robert": "_7fc40b3c",
     "characters_scholar": "_6c28268d",
@@ -35468,11 +35481,11 @@
     "dialog_decor_room9": "_0ccb50b8",
     "event_halloween": "_6be12591",
     "event_intro_halloween": "_54172c2b",
-    "level_themes_autumn": "_5b431ef7",
-    "level_themes_halloween": "_b35d8843",
-    "level_themes_spring": "_89dcc51e",
-    "level_themes_summer": "_8b23728d",
-    "level_themes_winter": "_ff028246",
+    "level_themes_autumn": "_906a5ace",
+    "level_themes_halloween": "_80d156ee",
+    "level_themes_spring": "_f2620ab4",
+    "level_themes_summer": "_5d29e348",
+    "level_themes_winter": "_d5e5dc6b",
     "offer_autamn_set": "_202975c7",
     "offer_halloween_set": "_9a524292",
     "offer_newbie_set": "_73a2ad67",
@@ -35486,36 +35499,37 @@
     "offer_room7_set": "_661dbd63",
     "offer_room8_set": "_272d3f61",
     "offer_room9_set": "_491fd586",
-    "rooms_room1-decor": "_24d909ab",
-    "rooms_room1-repair": "_dafc7f01",
-    "rooms_room1-surfaces": "_ca9b44ae",
+    "rooms_room1-decor": "_8dc1eb18",
+    "rooms_room1-repair": "_de008409",
+    "rooms_room1-surfaces": "_acc49568",
     "rooms_room10-surfaces": "_c91691b3",
-    "rooms_room2-surfaces": "_9e212017",
-    "rooms_room3-decor": "_3f663529",
-    "rooms_room3-repair": "_9fd13154",
-    "rooms_room3-surfaces": "_8ae15f21",
+    "rooms_room2-surfaces": "_e6a3de83",
+    "rooms_room3-decor": "_58d85519",
+    "rooms_room3-repair": "_bf1ca317",
+    "rooms_room3-surfaces": "_6a9751fa",
     "rooms_room4-surfaces": "_e5f7a7f4",
-    "rooms_room5-decor": "_585612a4",
-    "rooms_room5-repair": "_18e79ae3",
-    "rooms_room5-surfaces": "_cb393c8c",
+    "rooms_room5-decor": "_e4879936",
+    "rooms_room5-repair": "_a89269b5",
+    "rooms_room5-surfaces": "_37665d66",
     "rooms_room6-surfaces": "_3a18d162",
-    "rooms_room7-decor": "_d3403d56",
-    "rooms_room7-repair": "_5970da79",
-    "rooms_room7-surfaces": "_0a03975b",
+    "rooms_room7-decor": "_6e81085d",
+    "rooms_room7-repair": "_2a3bdf7f",
+    "rooms_room7-surfaces": "_a0a0faf7",
     "rooms_room8-surfaces": "_c9e6afaa",
-    "rooms_room9-decor": "_497fbedd",
-    "rooms_room9-repair": "_123d527c",
-    "rooms_room9-surfaces": "_aa4c05ce",
+    "rooms_room9-decor": "_86b04895",
+    "rooms_room9-repair": "_ed8202ed",
+    "rooms_room9-surfaces": "_2afc6443",
     "ui_choice": "_dfe12ef0",
     "ui_daily_gift": "_c2fce1b2",
-    "ui_loader": "_1871ca6c",
-    "ui_lobby": "_75984a65",
-    "ui_panel": "_e4d976d8",
-    "ui_preloader": "_a63d802d",
-    "ui_relations": "_b26fec65",
-    "ui_resources": "_7400ccf7",
-    "ui_room_preview": "_4192f404",
-    "ui_shop": "_b4044c05"
+    "ui_loader": "_57b3754b",
+    "ui_lobby": "_a7b858b3",
+    "ui_panel": "_b3942039",
+    "ui_preloader": "_f36a9c16",
+    "ui_relations": "_02036d08",
+    "ui_resources": "_6369ed78",
+    "ui_room_preview": "_a7da7e4b",
+    "ui_shop": "_b4044c05",
+    "ui_wardrobe": "_b1678f1b"
   },
   "placement_multipliers": [
     1,
@@ -37115,7 +37129,8 @@
       "trigger": "on_room_start_room5",
       "global_start": -1,
       "global_end": -1,
-      "duration": 24
+      "duration": 24,
+      "wardrobeReward": "queen_noir"
     },
     {
       "key": "halloween_set",
@@ -39185,6 +39200,50 @@
           "stock": 1
         }
       }
+    }
+  ],
+  "wardrobe": [
+    {
+      "character": "queen",
+      "name": "Придворное платье",
+      "suffix": "",
+      "crystals": 0
+    },
+    {
+      "character": "queen",
+      "name": "Дорожное платье",
+      "suffix": "_travel",
+      "crystals": 0
+    },
+    {
+      "character": "queen",
+      "name": "Коронационное платье",
+      "suffix": "_coronation",
+      "crystals": 120
+    },
+    {
+      "character": "queen",
+      "name": "Новогоднее платье",
+      "suffix": "_newyear",
+      "crystals": 90
+    },
+    {
+      "character": "queen",
+      "name": "Зимнее платье",
+      "suffix": "_winter",
+      "crystals": 60
+    },
+    {
+      "character": "queen",
+      "name": "Тёмное вечернее платье",
+      "suffix": "_noir",
+      "special": true
+    },
+    {
+      "character": "queen",
+      "name": "Летнее платье",
+      "suffix": "_summer",
+      "crystals": 45
     }
   ]
 }

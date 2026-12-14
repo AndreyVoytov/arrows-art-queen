@@ -1,0 +1,336 @@
+{
+  "frames": {
+    "room1_broken_broken_timber": {
+      "frame": {
+        "x": 459,
+        "y": 300,
+        "w": 98,
+        "h": 51
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 51
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 51
+      }
+    },
+    "room1_broken_charter_chest": {
+      "frame": {
+        "x": 1690,
+        "y": 0,
+        "w": 185,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 185,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 185,
+        "h": 118
+      }
+    },
+    "room1_broken_council_screen": {
+      "frame": {
+        "x": 822,
+        "y": 0,
+        "w": 116,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 116,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 116,
+        "h": 200
+      }
+    },
+    "room1_broken_crown_stand": {
+      "frame": {
+        "x": 1877,
+        "y": 0,
+        "w": 90,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 88
+      }
+    },
+    "room1_broken_floor_candelabrum": {
+      "frame": {
+        "x": 1615,
+        "y": 0,
+        "w": 73,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 73,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 73,
+        "h": 157
+      }
+    },
+    "room1_broken_heraldic_tapestry": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 185,
+        "h": 298
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 185,
+        "h": 298
+      },
+      "sourceSize": {
+        "w": 185,
+        "h": 298
+      }
+    },
+    "room1_broken_masonry_dais_rubble": {
+      "frame": {
+        "x": 367,
+        "y": 300,
+        "w": 90,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 56
+      }
+    },
+    "room1_broken_masonry_foreground_rubble": {
+      "frame": {
+        "x": 271,
+        "y": 300,
+        "w": 94,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 59
+      }
+    },
+    "room1_broken_masonry_rubble": {
+      "frame": {
+        "x": 174,
+        "y": 300,
+        "w": 95,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 64
+      }
+    },
+    "room1_broken_petitioners_bench": {
+      "frame": {
+        "x": 1348,
+        "y": 0,
+        "w": 265,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 265,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 265,
+        "h": 164
+      }
+    },
+    "room1_broken_procession_carpet": {
+      "frame": {
+        "x": 445,
+        "y": 0,
+        "w": 375,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 214
+      },
+      "sourceSize": {
+        "w": 375,
+        "h": 214
+      }
+    },
+    "room1_broken_rose_urn": {
+      "frame": {
+        "x": 0,
+        "y": 300,
+        "w": 172,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 96
+      }
+    },
+    "room1_broken_royal_seal_table": {
+      "frame": {
+        "x": 187,
+        "y": 0,
+        "w": 256,
+        "h": 224
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 224
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 224
+      }
+    },
+    "room1_broken_stained_glass_shards": {
+      "frame": {
+        "x": 559,
+        "y": 300,
+        "w": 95,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 44
+      }
+    },
+    "room1_broken_sun_throne": {
+      "frame": {
+        "x": 940,
+        "y": 0,
+        "w": 161,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 161,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 161,
+        "h": 189
+      }
+    },
+    "room1_broken_throne_dais_mat": {
+      "frame": {
+        "x": 1103,
+        "y": 0,
+        "w": 243,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 243,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 243,
+        "h": 184
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room1-repair_de008409.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 396
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room1-repair"
+  }
+}
