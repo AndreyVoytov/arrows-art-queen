@@ -1,0 +1,116 @@
+{
+  "frames": {
+    "advisor": {
+      "frame": {
+        "x": 1124,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 279,
+        "h": 291
+      }
+    },
+    "commander": {
+      "frame": {
+        "x": 843,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 279,
+        "h": 291
+      }
+    },
+    "cook": {
+      "frame": {
+        "x": 562,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 279,
+        "h": 291
+      }
+    },
+    "healer": {
+      "frame": {
+        "x": 281,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 279,
+        "h": 291
+      }
+    },
+    "people": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 279,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 279,
+        "h": 291
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "ui_character_portraits_9eef5561.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 291
+    },
+    "scale": "1",
+    "sourceDir": "images/ui/character_portraits"
+  }
+}

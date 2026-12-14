@@ -1,0 +1,196 @@
+{
+  "frames": {
+    "fitting_action": {
+      "frame": {
+        "x": 1048,
+        "y": 1082,
+        "w": 324,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 324,
+        "h": 84
+      }
+    },
+    "fitting_buy": {
+      "frame": {
+        "x": 722,
+        "y": 1082,
+        "w": 324,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 324,
+        "h": 84
+      }
+    },
+    "fitting_frame": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 720,
+        "h": 1080
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1080
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 1080
+      }
+    },
+    "fitting_next": {
+      "frame": {
+        "x": 1926,
+        "y": 0,
+        "w": 58,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 60
+      }
+    },
+    "fitting_plinth": {
+      "frame": {
+        "x": 0,
+        "y": 1082,
+        "w": 720,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 259
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 259
+      }
+    },
+    "fitting_prev": {
+      "frame": {
+        "x": 1866,
+        "y": 0,
+        "w": 58,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 60
+      }
+    },
+    "fitting_room": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1080
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1080
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 1080
+      }
+    },
+    "fitting_worn": {
+      "frame": {
+        "x": 1540,
+        "y": 0,
+        "w": 324,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 324,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 324,
+        "h": 84
+      }
+    },
+    "wardrobe_entry": {
+      "frame": {
+        "x": 1444,
+        "y": 0,
+        "w": 94,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 94
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "ui_wardrobe_d48572e9.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1341
+    },
+    "scale": "1",
+    "sourceDir": "images/ui/wardrobe"
+  }
+}

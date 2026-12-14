@@ -1,0 +1,156 @@
+{
+  "frames": {
+    "advisor": {
+      "frame": {
+        "x": 0,
+        "y": 1068,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    },
+    "ambassador": {
+      "frame": {
+        "x": 722,
+        "y": 712,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    },
+    "commander": {
+      "frame": {
+        "x": 0,
+        "y": 712,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    },
+    "cook": {
+      "frame": {
+        "x": 722,
+        "y": 356,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    },
+    "healer": {
+      "frame": {
+        "x": 0,
+        "y": 356,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    },
+    "people": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    },
+    "raven": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 354
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 354
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "character_backgrounds_131824ad.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1422
+    },
+    "scale": "1",
+    "sourceDir": "images/character_backgrounds"
+  }
+}

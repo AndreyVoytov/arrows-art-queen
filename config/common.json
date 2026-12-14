@@ -35440,29 +35440,36 @@
       "states": [
         "seamstress_neutral"
       ]
+    },
+    {
+      "id": "people",
+      "states": [
+        "people_neutral"
+      ]
     }
   ],
   "atlas_hashes": {
-    "character_backgrounds": "_a27f4d00",
+    "character_backgrounds": "_131824ad",
     "characters_advisor": "_e33351d0",
     "characters_ambassador": "_b4a0a0ea",
     "characters_cat": "_343fbbcc",
     "characters_commander": "_8b525e5c",
     "characters_cook": "_75065785",
-    "characters_healer": "_da990eea",
+    "characters_healer": "_7921f80e",
     "characters_herald": "_43d33f37",
     "characters_hunter": "_1cba3ca3",
     "characters_king": "_4e4fcd6d",
     "characters_maid": "_c782eb6a",
     "characters_noble": "_09ed9d72",
     "characters_page": "_31a59c27",
-    "characters_queen": "_95467ea5",
-    "characters_queen_coronation": "_446c5b91",
-    "characters_queen_newyear": "_24368a87",
-    "characters_queen_noir": "_38af7b73",
-    "characters_queen_summer": "_50d49d91",
-    "characters_queen_travel": "_9096a44a",
-    "characters_queen_winter": "_447aa5dd",
+    "characters_people": "_58736892",
+    "characters_queen": "_fbbff638",
+    "characters_queen_coronation": "_14590b84",
+    "characters_queen_newyear": "_c66f2a04",
+    "characters_queen_noir": "_8c680a83",
+    "characters_queen_summer": "_72dbd471",
+    "characters_queen_travel": "_c9dbde85",
+    "characters_queen_winter": "_9664664d",
     "characters_raven": "_c2b2665b",
     "characters_robert": "_7fc40b3c",
     "characters_scholar": "_6c28268d",
@@ -35504,32 +35511,34 @@
     "rooms_room1-surfaces": "_acc49568",
     "rooms_room10-surfaces": "_c91691b3",
     "rooms_room2-surfaces": "_e6a3de83",
-    "rooms_room3-decor": "_58d85519",
-    "rooms_room3-repair": "_bf1ca317",
-    "rooms_room3-surfaces": "_6a9751fa",
+    "rooms_room3-decor": "_f847a85d",
+    "rooms_room3-repair": "_11de20d6",
+    "rooms_room3-surfaces": "_7aff4772",
     "rooms_room4-surfaces": "_e5f7a7f4",
-    "rooms_room5-decor": "_e4879936",
-    "rooms_room5-repair": "_a89269b5",
-    "rooms_room5-surfaces": "_37665d66",
+    "rooms_room5-decor": "_6760001b",
+    "rooms_room5-repair": "_6f6e1a54",
+    "rooms_room5-surfaces": "_7d31ed2b",
     "rooms_room6-surfaces": "_3a18d162",
-    "rooms_room7-decor": "_6e81085d",
-    "rooms_room7-repair": "_2a3bdf7f",
-    "rooms_room7-surfaces": "_a0a0faf7",
+    "rooms_room7-decor": "_cb5644cc",
+    "rooms_room7-repair": "_2efe291e",
+    "rooms_room7-surfaces": "_8c729f96",
     "rooms_room8-surfaces": "_c9e6afaa",
-    "rooms_room9-decor": "_86b04895",
-    "rooms_room9-repair": "_ed8202ed",
-    "rooms_room9-surfaces": "_2afc6443",
+    "rooms_room9-decor": "_93ddad66",
+    "rooms_room9-repair": "_e50b4fbe",
+    "rooms_room9-surfaces": "_d7651337",
+    "ui_character_portraits": "_9eef5561",
     "ui_choice": "_dfe12ef0",
     "ui_daily_gift": "_c2fce1b2",
     "ui_loader": "_57b3754b",
-    "ui_lobby": "_a7b858b3",
+    "ui_lobby": "_28096579",
     "ui_panel": "_b3942039",
     "ui_preloader": "_f36a9c16",
-    "ui_relations": "_02036d08",
+    "ui_relations": "_f351e575",
+    "ui_relationship_rewards": "_faf28b2a",
     "ui_resources": "_6369ed78",
-    "ui_room_preview": "_a7da7e4b",
+    "ui_room_preview": "_98fe96fa",
     "ui_shop": "_b4044c05",
-    "ui_wardrobe": "_b1678f1b"
+    "ui_wardrobe": "_d48572e9"
   },
   "placement_multipliers": [
     1,
@@ -38059,7 +38068,12 @@
         }
       ],
       "favoriteItem": "court_almanac",
-      "requiredRoom": "room1"
+      "requirement_type": "room_complete",
+      "requirement_key": "room1",
+      "portrait": {
+        "atlasKey": "ui_character_portraits",
+        "frame": "advisor"
+      }
     },
     {
       "key": "commander",
@@ -38366,7 +38380,12 @@
         }
       ],
       "favoriteItem": "court_quill",
-      "requiredRoom": "room1"
+      "requirement_type": "room_complete",
+      "requirement_key": "room1",
+      "portrait": {
+        "atlasKey": "ui_character_portraits",
+        "frame": "commander"
+      }
     },
     {
       "key": "healer",
@@ -38673,9 +38692,14 @@
         }
       ],
       "favoriteItem": "court_roses",
-      "requiredRoom": "room2",
+      "requirement_type": "room_complete",
+      "requirement_key": "room2",
       "requiredCharacter": "commander",
-      "requiredCharacterLevel": 5
+      "requiredCharacterLevel": 5,
+      "portrait": {
+        "atlasKey": "ui_character_portraits",
+        "frame": "healer"
+      }
     },
     {
       "key": "cook",
@@ -38982,9 +39006,326 @@
         }
       ],
       "favoriteItem": "court_truffles",
-      "requiredRoom": "room3",
+      "requirement_type": "room_complete",
+      "requirement_key": "room3",
       "requiredCharacter": "advisor",
-      "requiredCharacterLevel": 10
+      "requiredCharacterLevel": 10,
+      "portrait": {
+        "atlasKey": "ui_character_portraits",
+        "frame": "cook"
+      }
+    },
+    {
+      "key": "people",
+      "levels": [
+        {
+          "level": 1,
+          "requiredPoints": 36,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "requiredPoints": 40,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "requiredPoints": 50,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 30
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "requiredPoints": 60,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "requiredPoints": 70,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "requiredPoints": 80,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "requiredPoints": 90,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "requiredPoints": 100,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "requiredPoints": 110,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 40
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "requiredPoints": 120,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "requiredPoints": 130,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 50
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "requiredPoints": 140,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "requiredPoints": 150,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 50
+            }
+          ]
+        },
+        {
+          "level": 14,
+          "requiredPoints": 160,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 15,
+          "requiredPoints": 170,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "level": 16,
+          "requiredPoints": 180,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 17,
+          "requiredPoints": 190,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "level": 18,
+          "requiredPoints": 200,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 19,
+          "requiredPoints": 210,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "level": 20,
+          "requiredPoints": 230,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "level": 21,
+          "requiredPoints": 250,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "level": 22,
+          "requiredPoints": 270,
+          "rewards": [
+            {
+              "type": "ruler",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 23,
+          "requiredPoints": 290,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "level": 24,
+          "requiredPoints": 310,
+          "rewards": [
+            {
+              "type": "wand",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 25,
+          "requiredPoints": 330,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "level": 26,
+          "requiredPoints": 350,
+          "rewards": [
+            {
+              "type": "bulb",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 27,
+          "requiredPoints": 370,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "level": 28,
+          "requiredPoints": 390,
+          "rewards": [
+            {
+              "type": "eraser",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 29,
+          "requiredPoints": 410,
+          "rewards": [
+            {
+              "type": "coins",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "level": 30,
+          "requiredPoints": 0,
+          "rewards": [
+            {
+              "type": "diamonds",
+              "count": 20
+            }
+          ]
+        }
+      ],
+      "favoriteItem": "court_roses",
+      "requirement_type": "room_complete",
+      "requirement_key": "room1",
+      "portrait": {
+        "atlasKey": "ui_character_portraits",
+        "frame": "people"
+      }
     }
   ],
   "decisions": [
@@ -39012,8 +39353,9 @@
           "text": "decision_room1_choice1_room1_choice1_a1",
           "rewards": [
             {
-              "type": "coins",
-              "count": 40
+              "type": "relationship",
+              "character": "people",
+              "count": 20
             }
           ]
         },
@@ -39205,45 +39547,53 @@
   "wardrobe": [
     {
       "character": "queen",
-      "name": "Придворное платье",
+      "key": "queen_court",
       "suffix": "",
-      "crystals": 0
+      "price_type": "diamonds",
+      "price_value": 0
     },
     {
       "character": "queen",
-      "name": "Дорожное платье",
+      "key": "queen_travel",
       "suffix": "_travel",
-      "crystals": 0
+      "price_type": "diamonds",
+      "price_value": 0
     },
     {
       "character": "queen",
-      "name": "Коронационное платье",
+      "key": "queen_coronation",
       "suffix": "_coronation",
-      "crystals": 120
+      "price_type": "diamonds",
+      "price_value": 120
     },
     {
       "character": "queen",
-      "name": "Новогоднее платье",
+      "key": "queen_newyear",
       "suffix": "_newyear",
-      "crystals": 90
+      "price_type": "diamonds",
+      "price_value": 90
     },
     {
       "character": "queen",
-      "name": "Зимнее платье",
+      "key": "queen_winter",
       "suffix": "_winter",
-      "crystals": 60
+      "price_type": "diamonds",
+      "price_value": 60
     },
     {
       "character": "queen",
-      "name": "Тёмное вечернее платье",
+      "key": "queen_noir",
       "suffix": "_noir",
+      "price_type": "diamonds",
+      "price_value": 0,
       "special": true
     },
     {
       "character": "queen",
-      "name": "Летнее платье",
+      "key": "queen_summer",
       "suffix": "_summer",
-      "crystals": 45
+      "price_type": "diamonds",
+      "price_value": 45
     }
   ]
 }

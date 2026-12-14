@@ -1,0 +1,556 @@
+{
+  "frames": {
+    "room7_armillary_A": {
+      "frame": {
+        "x": 1909,
+        "y": 0,
+        "w": 100,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 166
+      }
+    },
+    "room7_armillary_B": {
+      "frame": {
+        "x": 1907,
+        "y": 430,
+        "w": 98,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 166
+      }
+    },
+    "room7_armillary_C": {
+      "frame": {
+        "x": 1807,
+        "y": 430,
+        "w": 98,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 166
+      }
+    },
+    "room7_cabinet_A": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 254,
+        "h": 427
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 254,
+        "h": 427
+      },
+      "sourceSize": {
+        "w": 254,
+        "h": 427
+      }
+    },
+    "room7_cabinet_B": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 254,
+        "h": 427
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 254,
+        "h": 427
+      },
+      "sourceSize": {
+        "w": 254,
+        "h": 427
+      }
+    },
+    "room7_cabinet_C": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 254,
+        "h": 428
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 254,
+        "h": 428
+      },
+      "sourceSize": {
+        "w": 254,
+        "h": 428
+      }
+    },
+    "room7_retort_trolley": {
+      "frame": {
+        "x": 1600,
+        "y": 430,
+        "w": 205,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 205,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 205,
+        "h": 192
+      }
+    },
+    "room7_rolling_ladder": {
+      "frame": {
+        "x": 1804,
+        "y": 0,
+        "w": 103,
+        "h": 235
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 235
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 235
+      }
+    },
+    "room7_scholar_chair": {
+      "frame": {
+        "x": 1342,
+        "y": 430,
+        "w": 256,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 196
+      }
+    },
+    "room7_slate_A": {
+      "frame": {
+        "x": 1497,
+        "y": 700,
+        "w": 101,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 101,
+        "h": 132
+      }
+    },
+    "room7_slate_B": {
+      "frame": {
+        "x": 1600,
+        "y": 700,
+        "w": 100,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 132
+      }
+    },
+    "room7_slate_C": {
+      "frame": {
+        "x": 1394,
+        "y": 700,
+        "w": 101,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 101,
+        "h": 132
+      }
+    },
+    "room7_star_chart": {
+      "frame": {
+        "x": 254,
+        "y": 700,
+        "w": 142,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 142,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 142,
+        "h": 136
+      }
+    },
+    "room7_star_rug": {
+      "frame": {
+        "x": 0,
+        "y": 700,
+        "w": 252,
+        "h": 145
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 145
+      },
+      "sourceSize": {
+        "w": 252,
+        "h": 145
+      }
+    },
+    "room7_still_A_1": {
+      "frame": {
+        "x": 0,
+        "y": 847,
+        "w": 140,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 140,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 120
+      }
+    },
+    "room7_still_A_2": {
+      "frame": {
+        "x": 0,
+        "y": 430,
+        "w": 516,
+        "h": 268
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 516,
+        "h": 268
+      },
+      "sourceSize": {
+        "w": 516,
+        "h": 268
+      }
+    },
+    "room7_still_B_1": {
+      "frame": {
+        "x": 1844,
+        "y": 700,
+        "w": 140,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 140,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 120
+      }
+    },
+    "room7_still_B_2": {
+      "frame": {
+        "x": 1286,
+        "y": 0,
+        "w": 516,
+        "h": 268
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 516,
+        "h": 268
+      },
+      "sourceSize": {
+        "w": 516,
+        "h": 268
+      }
+    },
+    "room7_still_C_1": {
+      "frame": {
+        "x": 1702,
+        "y": 700,
+        "w": 140,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 140,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 120
+      }
+    },
+    "room7_still_C_2": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 516,
+        "h": 268
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 516,
+        "h": 268
+      },
+      "sourceSize": {
+        "w": 516,
+        "h": 268
+      }
+    },
+    "room7_telescope_A": {
+      "frame": {
+        "x": 934,
+        "y": 430,
+        "w": 206,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 206,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 206,
+        "h": 212
+      }
+    },
+    "room7_telescope_B": {
+      "frame": {
+        "x": 726,
+        "y": 430,
+        "w": 206,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 206,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 206,
+        "h": 212
+      }
+    },
+    "room7_telescope_C": {
+      "frame": {
+        "x": 518,
+        "y": 430,
+        "w": 206,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 206,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 206,
+        "h": 212
+      }
+    },
+    "room7_vial_case": {
+      "frame": {
+        "x": 1142,
+        "y": 430,
+        "w": 198,
+        "h": 198
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 198,
+        "h": 198
+      },
+      "sourceSize": {
+        "w": 198,
+        "h": 198
+      }
+    },
+    "room7_workbench_A": {
+      "frame": {
+        "x": 1062,
+        "y": 700,
+        "w": 330,
+        "h": 133
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 133
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 133
+      }
+    },
+    "room7_workbench_B": {
+      "frame": {
+        "x": 730,
+        "y": 700,
+        "w": 330,
+        "h": 133
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 133
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 133
+      }
+    },
+    "room7_workbench_C": {
+      "frame": {
+        "x": 398,
+        "y": 700,
+        "w": 330,
+        "h": 133
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 133
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 133
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room7-decor_cb5644cc.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 967
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room7-decor"
+  }
+}

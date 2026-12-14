@@ -55,8 +55,8 @@
       "multiobjects": [
         "room7_clear_six"
       ],
-      "x": 240,
-      "y": 308,
+      "x": 152,
+      "y": 228,
       "price": 65,
       "priceType": "coins"
     },
@@ -67,8 +67,8 @@
       "multiobjects": [
         "room7_clear_five"
       ],
-      "x": 360,
-      "y": 230,
+      "x": 112,
+      "y": 355,
       "price": 85,
       "priceType": "coins"
     },
@@ -79,44 +79,8 @@
       "multiobjects": [
         "room7_clear_eleven"
       ],
-      "x": 246,
-      "y": 302,
-      "price": 65,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_clear_thirteen",
-      "type": "repair",
-      "name_key": "room7_clear_thirteen_loc",
-      "multiobjects": [
-        "room7_clear_thirteen"
-      ],
-      "x": 546,
-      "y": 333,
-      "price": 75,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_clear_twelve",
-      "type": "repair",
-      "name_key": "room7_clear_twelve_loc",
-      "multiobjects": [
-        "room7_clear_twelve"
-      ],
-      "x": 404,
-      "y": 362,
-      "price": 70,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_clear_sixteen",
-      "type": "repair",
-      "name_key": "room7_clear_sixteen_loc",
-      "multiobjects": [
-        "room7_clear_sixteen"
-      ],
-      "x": 277,
-      "y": 410,
+      "x": 216,
+      "y": 297,
       "price": 65,
       "priceType": "coins"
     },
@@ -127,9 +91,45 @@
       "multiobjects": [
         "room7_clear_ten"
       ],
-      "x": 347,
-      "y": 674,
+      "x": 244,
+      "y": 436,
       "price": 85,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_clear_twelve",
+      "type": "repair",
+      "name_key": "room7_clear_twelve_loc",
+      "multiobjects": [
+        "room7_clear_twelve"
+      ],
+      "x": 99,
+      "y": 391,
+      "price": 70,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_clear_sixteen",
+      "type": "repair",
+      "name_key": "room7_clear_sixteen_loc",
+      "multiobjects": [
+        "room7_clear_sixteen"
+      ],
+      "x": 281,
+      "y": 416,
+      "price": 65,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_clear_thirteen",
+      "type": "repair",
+      "name_key": "room7_clear_thirteen_loc",
+      "multiobjects": [
+        "room7_clear_thirteen"
+      ],
+      "x": 605,
+      "y": 252,
+      "price": 75,
       "priceType": "coins"
     },
     {
@@ -139,8 +139,8 @@
       "multiobjects": [
         "room7_clear_seven"
       ],
-      "x": 531,
-      "y": 545,
+      "x": 476,
+      "y": 228,
       "price": 70,
       "priceType": "coins"
     },
@@ -151,8 +151,8 @@
       "multiobjects": [
         "room7_clear_nine"
       ],
-      "x": 376,
-      "y": 549,
+      "x": 620,
+      "y": 495,
       "price": 80,
       "priceType": "coins"
     },
@@ -163,8 +163,8 @@
       "multiobjects": [
         "room7_clear_four"
       ],
-      "x": 219,
-      "y": 564,
+      "x": 447,
+      "y": 689,
       "price": 80,
       "priceType": "coins"
     },
@@ -175,8 +175,8 @@
       "multiobjects": [
         "room7_clear_eight"
       ],
-      "x": 122,
-      "y": 512,
+      "x": 318,
+      "y": 573,
       "price": 75,
       "priceType": "coins"
     },
@@ -187,21 +187,9 @@
       "multiobjects": [
         "room7_debris_two"
       ],
-      "x": 99,
-      "y": 620,
+      "x": 133,
+      "y": 566,
       "price": 70,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_debris_one",
-      "type": "repair",
-      "name_key": "room7_debris_one_loc",
-      "multiobjects": [
-        "room7_debris_one"
-      ],
-      "x": 338,
-      "y": 626,
-      "price": 0,
       "priceType": "coins"
     },
     {
@@ -211,8 +199,8 @@
       "multiobjects": [
         "room7_clear_fifteen"
       ],
-      "x": 116,
-      "y": 684,
+      "x": 112,
+      "y": 689,
       "price": 85,
       "priceType": "coins"
     },
@@ -223,9 +211,21 @@
       "multiobjects": [
         "room7_clear_fourteen"
       ],
-      "x": 572,
-      "y": 642,
+      "x": 535,
+      "y": 628,
       "price": 80,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_debris_one",
+      "type": "repair",
+      "name_key": "room7_debris_one_loc",
+      "multiobjects": [
+        "room7_debris_one"
+      ],
+      "x": 366,
+      "y": 689,
+      "price": 0,
       "priceType": "coins"
     },
     {
@@ -235,20 +235,10 @@
       "multiobjects": [
         "room7_debris_three"
       ],
-      "x": 219,
+      "x": 221,
       "y": 689,
       "price": 75,
       "priceType": "coins"
-    },
-    {
-      "key": "room7_star_rug",
-      "type": "decor",
-      "name_key": "room7_star_rug_loc",
-      "multiobjects": [
-        "room7_star_rug"
-      ],
-      "x": 356,
-      "y": 680
     },
     {
       "key": "room7_cabinet",
@@ -259,8 +249,18 @@
         "room7_cabinet_variant_2",
         "room7_cabinet_variant_3"
       ],
-      "x": 396,
-      "y": 331
+      "x": 111,
+      "y": 228
+    },
+    {
+      "key": "room7_rolling_ladder",
+      "type": "decor",
+      "name_key": "room7_rolling_ladder_loc",
+      "multiobjects": [
+        "room7_rolling_ladder"
+      ],
+      "x": 232,
+      "y": 281
     },
     {
       "key": "room7_armillary",
@@ -271,28 +271,18 @@
         "room7_armillary_variant_2",
         "room7_armillary_variant_3"
       ],
-      "x": 286,
-      "y": 228
+      "x": 99,
+      "y": 355
     },
     {
-      "key": "room7_rolling_ladder",
+      "key": "room7_star_rug",
       "type": "decor",
-      "name_key": "room7_rolling_ladder_loc",
+      "name_key": "room7_star_rug_loc",
       "multiobjects": [
-        "room7_rolling_ladder"
+        "room7_star_rug"
       ],
-      "x": 223,
-      "y": 353
-    },
-    {
-      "key": "room7_star_chart",
-      "type": "decor",
-      "name_key": "room7_star_chart_loc",
-      "multiobjects": [
-        "room7_star_chart"
-      ],
-      "x": 561,
-      "y": 325
+      "x": 160,
+      "y": 469
     },
     {
       "key": "room7_scholar_chair",
@@ -301,42 +291,18 @@
       "multiobjects": [
         "room7_scholar_chair"
       ],
-      "x": 405,
-      "y": 369
+      "x": 221,
+      "y": 408
     },
     {
-      "key": "room7_still",
+      "key": "room7_star_chart",
       "type": "decor",
-      "name_key": "room7_still_loc",
+      "name_key": "room7_star_chart_loc",
       "multiobjects": [
-        "room7_still",
-        "room7_still_variant_2",
-        "room7_still_variant_3"
+        "room7_star_chart"
       ],
-      "x": 123,
-      "y": 512
-    },
-    {
-      "key": "room7_workbench",
-      "type": "decor",
-      "name_key": "room7_workbench_loc",
-      "multiobjects": [
-        "room7_workbench",
-        "room7_workbench_variant_2",
-        "room7_workbench_variant_3"
-      ],
-      "x": 236,
-      "y": 610
-    },
-    {
-      "key": "room7_retort_trolley",
-      "type": "decor",
-      "name_key": "room7_retort_trolley_loc",
-      "multiobjects": [
-        "room7_retort_trolley"
-      ],
-      "x": 107,
-      "y": 683
+      "x": 611,
+      "y": 252
     },
     {
       "key": "room7_telescope",
@@ -347,8 +313,8 @@
         "room7_telescope_variant_2",
         "room7_telescope_variant_3"
       ],
-      "x": 530,
-      "y": 517
+      "x": 495,
+      "y": 228
     },
     {
       "key": "room7_slate",
@@ -359,8 +325,42 @@
         "room7_slate_variant_2",
         "room7_slate_variant_3"
       ],
-      "x": 409,
-      "y": 575
+      "x": 620,
+      "y": 488
+    },
+    {
+      "key": "room7_still",
+      "type": "decor",
+      "name_key": "room7_still_loc",
+      "multiobjects": [
+        "room7_still",
+        "room7_still_variant_2",
+        "room7_still_variant_3"
+      ],
+      "x": 534,
+      "y": 620
+    },
+    {
+      "key": "room7_workbench",
+      "type": "decor",
+      "name_key": "room7_workbench_loc",
+      "multiobjects": [
+        "room7_workbench",
+        "room7_workbench_variant_2",
+        "room7_workbench_variant_3"
+      ],
+      "x": 359,
+      "y": 573
+    },
+    {
+      "key": "room7_retort_trolley",
+      "type": "decor",
+      "name_key": "room7_retort_trolley_loc",
+      "multiobjects": [
+        "room7_retort_trolley"
+      ],
+      "x": 119,
+      "y": 592
     },
     {
       "key": "room7_vial_case",
@@ -369,8 +369,8 @@
       "multiobjects": [
         "room7_vial_case"
       ],
-      "x": 562,
-      "y": 642
+      "x": 141,
+      "y": 685
     },
     {
       "key": "room7_pay_dialogue1",
@@ -437,9 +437,9 @@
       ]
     },
     {
-      "key": "room7_clear_thirteen",
+      "key": "room7_clear_ten",
       "parts": [
-        "room7_clear_thirteen"
+        "room7_clear_ten"
       ]
     },
     {
@@ -455,9 +455,9 @@
       ]
     },
     {
-      "key": "room7_clear_ten",
+      "key": "room7_clear_thirteen",
       "parts": [
-        "room7_clear_ten"
+        "room7_clear_thirteen"
       ]
     },
     {
@@ -491,12 +491,6 @@
       ]
     },
     {
-      "key": "room7_debris_one",
-      "parts": [
-        "room7_debris_one"
-      ]
-    },
-    {
       "key": "room7_clear_fifteen",
       "parts": [
         "room7_clear_fifteen"
@@ -509,18 +503,16 @@
       ]
     },
     {
+      "key": "room7_debris_one",
+      "parts": [
+        "room7_debris_one"
+      ]
+    },
+    {
       "key": "room7_debris_three",
       "parts": [
         "room7_debris_three"
       ]
-    },
-    {
-      "key": "room7_star_rug",
-      "parts": [
-        "room7_star_rug"
-      ],
-      "price": 116,
-      "priceType": "coins"
     },
     {
       "key": "room7_cabinet",
@@ -544,6 +536,14 @@
         "room7_cabinet_C"
       ],
       "price": 136,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_rolling_ladder",
+      "parts": [
+        "room7_rolling_ladder"
+      ],
+      "price": 128,
       "priceType": "coins"
     },
     {
@@ -571,11 +571,19 @@
       "priceType": "coins"
     },
     {
-      "key": "room7_rolling_ladder",
+      "key": "room7_star_rug",
       "parts": [
-        "room7_rolling_ladder"
+        "room7_star_rug"
       ],
-      "price": 128,
+      "price": 116,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_scholar_chair",
+      "parts": [
+        "room7_scholar_chair"
+      ],
+      "price": 140,
       "priceType": "coins"
     },
     {
@@ -587,11 +595,51 @@
       "priceType": "coins"
     },
     {
-      "key": "room7_scholar_chair",
+      "key": "room7_telescope",
       "parts": [
-        "room7_scholar_chair"
+        "room7_telescope_A"
       ],
-      "price": 140,
+      "price": 12,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room7_telescope_variant_2",
+      "parts": [
+        "room7_telescope_B"
+      ],
+      "price": 146,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_telescope_variant_3",
+      "parts": [
+        "room7_telescope_C"
+      ],
+      "price": 191,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_slate",
+      "parts": [
+        "room7_slate_A"
+      ],
+      "price": 12,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room7_slate_variant_2",
+      "parts": [
+        "room7_slate_B"
+      ],
+      "price": 166,
+      "priceType": "coins"
+    },
+    {
+      "key": "room7_slate_variant_3",
+      "parts": [
+        "room7_slate_C"
+      ],
+      "price": 211,
       "priceType": "coins"
     },
     {
@@ -654,54 +702,6 @@
       "priceType": "coins"
     },
     {
-      "key": "room7_telescope",
-      "parts": [
-        "room7_telescope_A"
-      ],
-      "price": 12,
-      "priceType": "diamonds"
-    },
-    {
-      "key": "room7_telescope_variant_2",
-      "parts": [
-        "room7_telescope_B"
-      ],
-      "price": 146,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_telescope_variant_3",
-      "parts": [
-        "room7_telescope_C"
-      ],
-      "price": 191,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_slate",
-      "parts": [
-        "room7_slate_A"
-      ],
-      "price": 12,
-      "priceType": "diamonds"
-    },
-    {
-      "key": "room7_slate_variant_2",
-      "parts": [
-        "room7_slate_B"
-      ],
-      "price": 166,
-      "priceType": "coins"
-    },
-    {
-      "key": "room7_slate_variant_3",
-      "parts": [
-        "room7_slate_C"
-      ],
-      "price": 211,
-      "priceType": "coins"
-    },
-    {
       "key": "room7_vial_case",
       "parts": [
         "room7_vial_case"
@@ -716,350 +716,350 @@
       "key": "room7_clear_six",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 307,
-      "y": 255,
+      "x": 151.5,
+      "y": 246,
       "angle": 0
     },
     {
       "key": "room7_clear_five",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 315.5,
-      "y": 190.5,
+      "x": 112.5,
+      "y": 306.5,
       "angle": 0
     },
     {
       "key": "room7_clear_eleven",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 252,
-      "y": 313,
-      "angle": 0
-    },
-    {
-      "key": "room7_clear_thirteen",
-      "type": "repair",
-      "atlas_name": "rooms_room7-repair",
-      "x": 545.5,
-      "y": 347,
-      "angle": 0
-    },
-    {
-      "key": "room7_clear_twelve",
-      "type": "repair",
-      "atlas_name": "rooms_room7-repair",
-      "x": 406,
-      "y": 361,
-      "angle": 0
-    },
-    {
-      "key": "room7_clear_sixteen",
-      "type": "repair",
-      "atlas_name": "rooms_room7-repair",
-      "x": 289.5,
-      "y": 407,
+      "x": 213,
+      "y": 298,
       "angle": 0
     },
     {
       "key": "room7_clear_ten",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 342,
-      "y": 699.5,
+      "x": 164,
+      "y": 436.5,
+      "angle": 0
+    },
+    {
+      "key": "room7_clear_twelve",
+      "type": "repair",
+      "atlas_name": "rooms_room7-repair",
+      "x": 135,
+      "y": 390,
+      "angle": 0
+    },
+    {
+      "key": "room7_clear_sixteen",
+      "type": "repair",
+      "atlas_name": "rooms_room7-repair",
+      "x": 229,
+      "y": 443,
+      "angle": 0
+    },
+    {
+      "key": "room7_clear_thirteen",
+      "type": "repair",
+      "atlas_name": "rooms_room7-repair",
+      "x": 605,
+      "y": 179,
       "angle": 0
     },
     {
       "key": "room7_clear_seven",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 542,
-      "y": 545,
+      "x": 476,
+      "y": 161,
       "angle": 0
     },
     {
       "key": "room7_clear_nine",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 380,
-      "y": 574.5,
+      "x": 646,
+      "y": 495,
       "angle": 0
     },
     {
       "key": "room7_clear_four",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 197,
-      "y": 606,
+      "x": 447.5,
+      "y": 753.5,
       "angle": 0
     },
     {
       "key": "room7_clear_eight",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 134,
-      "y": 522,
+      "x": 317.5,
+      "y": 641,
       "angle": 0
     },
     {
       "key": "room7_debris_two",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 90.5,
-      "y": 636.5,
-      "angle": 0
-    },
-    {
-      "key": "room7_debris_one",
-      "type": "repair",
-      "atlas_name": "rooms_room7-repair",
-      "x": 278,
-      "y": 631.5,
+      "x": 143.5,
+      "y": 592.5,
       "angle": 0
     },
     {
       "key": "room7_clear_fifteen",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 110.5,
-      "y": 724,
+      "x": 112,
+      "y": 752.5,
       "angle": 0
     },
     {
       "key": "room7_clear_fourteen",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 553.5,
-      "y": 737,
+      "x": 535,
+      "y": 742,
+      "angle": 0
+    },
+    {
+      "key": "room7_debris_one",
+      "type": "repair",
+      "atlas_name": "rooms_room7-repair",
+      "x": 335,
+      "y": 782,
       "angle": 0
     },
     {
       "key": "room7_debris_three",
       "type": "repair",
       "atlas_name": "rooms_room7-repair",
-      "x": 213,
-      "y": 810.5,
+      "x": 241,
+      "y": 852.5,
       "angle": 0
-    },
-    {
-      "key": "room7_star_rug",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 337,
-      "y": 744.5,
-      "angle": 180
     },
     {
       "key": "room7_cabinet_A",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 306,
-      "y": 247.5,
+      "x": 160,
+      "y": 223.5,
       "angle": 180
     },
     {
       "key": "room7_cabinet_B",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 306,
-      "y": 247.5,
+      "x": 160,
+      "y": 223.5,
       "angle": 180
     },
     {
       "key": "room7_cabinet_C",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 306,
-      "y": 247.5,
-      "angle": 180
-    },
-    {
-      "key": "room7_armillary_A",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 302.5,
-      "y": 173,
-      "angle": 180
-    },
-    {
-      "key": "room7_armillary_B",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 302.5,
-      "y": 173,
-      "angle": 180
-    },
-    {
-      "key": "room7_armillary_C",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 302.5,
-      "y": 173,
+      "x": 160,
+      "y": 224,
       "angle": 180
     },
     {
       "key": "room7_rolling_ladder",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 291,
-      "y": 301.5,
+      "x": 205.5,
+      "y": 250.5,
       "angle": 180
     },
     {
-      "key": "room7_star_chart",
+      "key": "room7_armillary_A",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 565,
-      "y": 333.5,
+      "x": 81,
+      "y": 283,
+      "angle": 180
+    },
+    {
+      "key": "room7_armillary_B",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 81,
+      "y": 283,
+      "angle": 180
+    },
+    {
+      "key": "room7_armillary_C",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 81,
+      "y": 283,
+      "angle": 180
+    },
+    {
+      "key": "room7_star_rug",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 171,
+      "y": 439.5,
       "angle": 180
     },
     {
       "key": "room7_scholar_chair",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 356.5,
-      "y": 368.5,
+      "x": 154,
+      "y": 384,
       "angle": 180
     },
     {
-      "key": "room7_still_A_2",
+      "key": "room7_star_chart",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 128,
-      "y": 629.5,
-      "angle": 180
-    },
-    {
-      "key": "room7_still_B_2",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 128,
-      "y": 629.5,
-      "angle": 180
-    },
-    {
-      "key": "room7_still_C_2",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 128,
-      "y": 629.5,
-      "angle": 180
-    },
-    {
-      "key": "room7_workbench_A",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 209.5,
-      "y": 604,
-      "angle": 180
-    },
-    {
-      "key": "room7_workbench_B",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 209.5,
-      "y": 604,
-      "angle": 180
-    },
-    {
-      "key": "room7_workbench_C",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 209.5,
-      "y": 604,
-      "angle": 180
-    },
-    {
-      "key": "room7_still_A_1",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 126.5,
-      "y": 535,
-      "angle": 180
-    },
-    {
-      "key": "room7_still_B_1",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 126.5,
-      "y": 534.5,
-      "angle": 180
-    },
-    {
-      "key": "room7_still_C_1",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 126.5,
-      "y": 534.5,
-      "angle": 180
-    },
-    {
-      "key": "room7_retort_trolley",
-      "type": "decor",
-      "atlas_name": "rooms_room7-decor",
-      "x": 88,
-      "y": 696.5,
+      "x": 611,
+      "y": 200,
       "angle": 180
     },
     {
       "key": "room7_telescope_A",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 567,
-      "y": 528,
+      "x": 495,
+      "y": 156,
       "angle": 180
     },
     {
       "key": "room7_telescope_B",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 567,
-      "y": 528,
+      "x": 496,
+      "y": 156,
       "angle": 180
     },
     {
       "key": "room7_telescope_C",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 567,
-      "y": 528,
+      "x": 496,
+      "y": 156,
       "angle": 180
     },
     {
       "key": "room7_slate_A",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 412,
-      "y": 579,
+      "x": 652.5,
+      "y": 488,
       "angle": 180
     },
     {
       "key": "room7_slate_B",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 412,
-      "y": 579,
+      "x": 652,
+      "y": 488,
       "angle": 180
     },
     {
       "key": "room7_slate_C",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 412,
-      "y": 579,
+      "x": 652.5,
+      "y": 488,
+      "angle": 180
+    },
+    {
+      "key": "room7_still_A_2",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 453,
+      "y": 754,
+      "angle": 180
+    },
+    {
+      "key": "room7_still_B_2",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 453,
+      "y": 754,
+      "angle": 180
+    },
+    {
+      "key": "room7_still_C_2",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 453,
+      "y": 754,
+      "angle": 180
+    },
+    {
+      "key": "room7_workbench_A",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 433,
+      "y": 631.5,
+      "angle": 180
+    },
+    {
+      "key": "room7_workbench_B",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 433,
+      "y": 631.5,
+      "angle": 180
+    },
+    {
+      "key": "room7_workbench_C",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 433,
+      "y": 631.5,
+      "angle": 180
+    },
+    {
+      "key": "room7_still_A_1",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 396,
+      "y": 839,
+      "angle": 180
+    },
+    {
+      "key": "room7_still_B_1",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 396,
+      "y": 839,
+      "angle": 180
+    },
+    {
+      "key": "room7_still_C_1",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 396,
+      "y": 839,
+      "angle": 180
+    },
+    {
+      "key": "room7_retort_trolley",
+      "type": "decor",
+      "atlas_name": "rooms_room7-decor",
+      "x": 122.5,
+      "y": 642,
       "angle": 180
     },
     {
       "key": "room7_vial_case",
       "type": "decor",
       "atlas_name": "rooms_room7-decor",
-      "x": 564,
-      "y": 742,
+      "x": 139,
+      "y": 821,
       "angle": 180
     }
   ],
   "award": 45,
   "hasRepair": true,
-  "sourcePsdRevision": "be8bed4aebc59cad543ecf077d85ff70262ab024667268f6b7140db3648538e1",
+  "sourcePsdRevision": "4e5039ed8d41e7fa5d7ef7099ac8d6bf9d7a94742699bd5a2effd61b49116885",
   "dialogs": [
     {
       "id": "room7_scene1",

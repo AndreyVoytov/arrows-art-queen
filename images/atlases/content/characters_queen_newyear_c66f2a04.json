@@ -1,0 +1,176 @@
+{
+  "frames": {
+    "queen_angry_newyear": {
+      "frame": {
+        "x": 686,
+        "y": 514,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_happy_newyear": {
+      "frame": {
+        "x": 343,
+        "y": 514,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_neutral_newyear": {
+      "frame": {
+        "x": 0,
+        "y": 514,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_sad_newyear": {
+      "frame": {
+        "x": 1372,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_scared_newyear": {
+      "frame": {
+        "x": 1029,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_shy_newyear": {
+      "frame": {
+        "x": 686,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_smiling_newyear": {
+      "frame": {
+        "x": 343,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "queen_thinking_newyear": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_queen_newyear_c66f2a04.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1026
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/queen_newyear"
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "frames": {
+    "room5_canopy_bed_A": {
+      "frame": {
+        "x": 706,
+        "y": 0,
+        "w": 351,
+        "h": 357
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 351,
+        "h": 357
+      },
+      "sourceSize": {
+        "w": 351,
+        "h": 357
+      }
+    },
+    "room5_canopy_bed_B": {
+      "frame": {
+        "x": 353,
+        "y": 0,
+        "w": 351,
+        "h": 357
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 351,
+        "h": 357
+      },
+      "sourceSize": {
+        "w": 351,
+        "h": 357
+      }
+    },
+    "room5_canopy_bed_C": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 351,
+        "h": 357
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 351,
+        "h": 357
+      },
+      "sourceSize": {
+        "w": 351,
+        "h": 357
+      }
+    },
+    "room5_dressing_stool": {
+      "frame": {
+        "x": 986,
+        "y": 359,
+        "w": 192,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 214
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 214
+      }
+    },
+    "room5_folding_screen": {
+      "frame": {
+        "x": 1527,
+        "y": 359,
+        "w": 245,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 245,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 245,
+        "h": 169
+      }
+    },
+    "room5_keepsake_A": {
+      "frame": {
+        "x": 397,
+        "y": 601,
+        "w": 138,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 138,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 138,
+        "h": 164
+      }
+    },
+    "room5_keepsake_B": {
+      "frame": {
+        "x": 257,
+        "y": 601,
+        "w": 138,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 138,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 138,
+        "h": 164
+      }
+    },
+    "room5_keepsake_C": {
+      "frame": {
+        "x": 117,
+        "y": 601,
+        "w": 138,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 138,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 138,
+        "h": 164
+      }
+    },
+    "room5_mirror_A": {
+      "frame": {
+        "x": 0,
+        "y": 601,
+        "w": 115,
+        "h": 168
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 168
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 168
+      }
+    },
+    "room5_mirror_B": {
+      "frame": {
+        "x": 1891,
+        "y": 359,
+        "w": 115,
+        "h": 168
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 168
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 168
+      }
+    },
+    "room5_mirror_C": {
+      "frame": {
+        "x": 1774,
+        "y": 359,
+        "w": 115,
+        "h": 168
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 168
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 168
+      }
+    },
+    "room5_peonies_A": {
+      "frame": {
+        "x": 1615,
+        "y": 601,
+        "w": 69,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 80
+      }
+    },
+    "room5_peonies_B": {
+      "frame": {
+        "x": 1472,
+        "y": 601,
+        "w": 70,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 80
+      }
+    },
+    "room5_peonies_C": {
+      "frame": {
+        "x": 1544,
+        "y": 601,
+        "w": 69,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 80
+      }
+    },
+    "room5_reading_lamp": {
+      "frame": {
+        "x": 1180,
+        "y": 359,
+        "w": 345,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 345,
+        "h": 197
+      },
+      "sourceSize": {
+        "w": 345,
+        "h": 197
+      }
+    },
+    "room5_rose_rug": {
+      "frame": {
+        "x": 1059,
+        "y": 0,
+        "w": 532,
+        "h": 314
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 532,
+        "h": 314
+      },
+      "sourceSize": {
+        "w": 532,
+        "h": 314
+      }
+    },
+    "room5_tea_table": {
+      "frame": {
+        "x": 537,
+        "y": 601,
+        "w": 252,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 252,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 252,
+        "h": 160
+      }
+    },
+    "room5_wardrobe": {
+      "frame": {
+        "x": 848,
+        "y": 359,
+        "w": 136,
+        "h": 230
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 136,
+        "h": 230
+      },
+      "sourceSize": {
+        "w": 136,
+        "h": 230
+      }
+    },
+    "room5_window_seat_A": {
+      "frame": {
+        "x": 1245,
+        "y": 601,
+        "w": 225,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 225,
+        "h": 154
+      }
+    },
+    "room5_window_seat_B": {
+      "frame": {
+        "x": 1018,
+        "y": 601,
+        "w": 225,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 225,
+        "h": 154
+      }
+    },
+    "room5_window_seat_C": {
+      "frame": {
+        "x": 791,
+        "y": 601,
+        "w": 225,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 225,
+        "h": 154
+      }
+    },
+    "room5_writing_desk_A": {
+      "frame": {
+        "x": 424,
+        "y": 359,
+        "w": 422,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 422,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 422,
+        "h": 240
+      }
+    },
+    "room5_writing_desk_B": {
+      "frame": {
+        "x": 0,
+        "y": 359,
+        "w": 422,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 422,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 422,
+        "h": 240
+      }
+    },
+    "room5_writing_desk_C": {
+      "frame": {
+        "x": 1593,
+        "y": 0,
+        "w": 422,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 422,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 422,
+        "h": 240
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room5-decor_6760001b.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 769
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room5-decor"
+  }
+}

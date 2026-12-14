@@ -1,0 +1,336 @@
+{
+  "frames": {
+    "room5_clear_eight": {
+      "frame": {
+        "x": 421,
+        "y": 291,
+        "w": 111,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 111,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 111,
+        "h": 80
+      }
+    },
+    "room5_clear_eleven": {
+      "frame": {
+        "x": 1907,
+        "y": 0,
+        "w": 140,
+        "h": 99
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 140,
+        "h": 99
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 99
+      }
+    },
+    "room5_clear_fifteen": {
+      "frame": {
+        "x": 198,
+        "y": 291,
+        "w": 101,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 101,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 101,
+        "h": 82
+      }
+    },
+    "room5_clear_five": {
+      "frame": {
+        "x": 857,
+        "y": 0,
+        "w": 319,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 319,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 319,
+        "h": 204
+      }
+    },
+    "room5_clear_four": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 290,
+        "h": 289
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 290,
+        "h": 289
+      },
+      "sourceSize": {
+        "w": 290,
+        "h": 289
+      }
+    },
+    "room5_clear_fourteen": {
+      "frame": {
+        "x": 0,
+        "y": 291,
+        "w": 196,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 196,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 196,
+        "h": 103
+      }
+    },
+    "room5_clear_nine": {
+      "frame": {
+        "x": 292,
+        "y": 0,
+        "w": 407,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 407,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 407,
+        "h": 234
+      }
+    },
+    "room5_clear_seven": {
+      "frame": {
+        "x": 301,
+        "y": 291,
+        "w": 118,
+        "h": 81
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 118,
+        "h": 81
+      }
+    },
+    "room5_clear_six": {
+      "frame": {
+        "x": 1450,
+        "y": 0,
+        "w": 232,
+        "h": 150
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 150
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 150
+      }
+    },
+    "room5_clear_sixteen": {
+      "frame": {
+        "x": 534,
+        "y": 291,
+        "w": 197,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 197,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 197,
+        "h": 78
+      }
+    },
+    "room5_clear_ten": {
+      "frame": {
+        "x": 701,
+        "y": 0,
+        "w": 154,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 154,
+        "h": 214
+      },
+      "sourceSize": {
+        "w": 154,
+        "h": 214
+      }
+    },
+    "room5_clear_thirteen": {
+      "frame": {
+        "x": 1178,
+        "y": 0,
+        "w": 170,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 170,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 170,
+        "h": 164
+      }
+    },
+    "room5_clear_twelve": {
+      "frame": {
+        "x": 852,
+        "y": 291,
+        "w": 84,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 68
+      }
+    },
+    "room5_debris_one": {
+      "frame": {
+        "x": 1684,
+        "y": 0,
+        "w": 221,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 221,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 221,
+        "h": 106
+      }
+    },
+    "room5_debris_three": {
+      "frame": {
+        "x": 733,
+        "y": 291,
+        "w": 117,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 117,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 117,
+        "h": 70
+      }
+    },
+    "room5_debris_two": {
+      "frame": {
+        "x": 1350,
+        "y": 0,
+        "w": 98,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 154
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room5-repair_6f6e1a54.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 394
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room5-repair"
+  }
+}
